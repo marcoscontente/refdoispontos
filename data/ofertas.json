@@ -3,6 +3,38 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-1323",
+      "loja": "mercadolivre",
+      "titulo": "REF: Kit Ferramentas Relojoeiro 147 Pçs Conserto Relógio Profissi",
+      "preco": 38,
+      "link": "https://meli.la/2Eh7qAo",
+      "data": "2026-11-30T22:06:23+00:00",
+      "precoDe": 158,
+      "imagem": "assets/img/ofertas/tg-1323.jpg"
+    },
+    {
+      "id": "tg-1322",
+      "loja": "mercadolivre",
+      "titulo": "REF: Caixa Maleta Estojo Porta Relógios Organizadora Luxo Top Preto",
+      "preco": 77.94,
+      "link": "https://meli.la/2UGNk5r",
+      "data": "2026-11-30T21:58:16+00:00",
+      "precoDe": 155.88,
+      "imagem": "assets/img/ofertas/tg-1322.jpg"
+    },
+    {
+      "id": "tg-1321",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Seculus Solaris 44377g0svna2 Unissex Solar Aço Azul",
+      "preco": 15,
+      "link": "https://meli.la/2L7E8FX",
+      "data": "2026-11-30T20:56:14+00:00",
+      "precoDe": 600,
+      "cupom": "CYBERMODA",
+      "parcelas": "7x de R$ 51,19 sem juros",
+      "imagem": "assets/img/ofertas/tg-1321.jpg"
+    },
+    {
       "id": "tg-1320",
       "loja": "mercadolivre",
       "titulo": "REF: Relógio Masculino Casio Digital Ae-1200whb-1bvdf Original+nf Preto Verde",
@@ -345,42 +377,6 @@
       "parcelas": "6x de R$ 45,48 sem juros",
       "asin": "B07FFBHM7F",
       "imagem": "assets/img/ofertas/tg-1289.jpg"
-    },
-    {
-      "id": "tg-1288",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relogio Casio Feminino Analogico Prateado/preto Ltp-1302pd Prateado Preto",
-      "preco": 272.55,
-      "link": "https://meli.la/2B9ezm4",
-      "data": "2026-11-30T13:29:22+00:00",
-      "precoDe": 329,
-      "cupom": "MELI464",
-      "parcelas": "12x de R$ 30,58",
-      "imagem": "assets/img/ofertas/tg-1288.jpg"
-    },
-    {
-      "id": "tg-1287",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Duro Mdv-107d-3avdf Preto Verde Inoxidável Aço Prateado Verde-escuro Preto",
-      "preco": 498,
-      "link": "https://meli.la/1FTp5vd",
-      "data": "2026-11-30T13:22:17+00:00",
-      "precoDe": 679.58,
-      "cupom": "MELIY02",
-      "parcelas": "12x de R$ 52,99",
-      "imagem": "assets/img/ofertas/tg-1287.jpg"
-    },
-    {
-      "id": "tg-1286",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Elegance 3 Stars Yn6mc019 D1nx Preto Azul",
-      "preco": 1628,
-      "link": "https://meli.la/2rA4S4U",
-      "data": "2026-11-30T13:16:12+00:00",
-      "precoDe": 2122,
-      "cupom": "MELI464",
-      "parcelas": "10x de R$ 169,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1286.jpg"
     },
     {
       "id": "tg-1282",
