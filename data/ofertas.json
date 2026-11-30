@@ -3,15 +3,396 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
-      "id": "tg-1266",
+      "id": "tg-1320",
       "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Technos Acqua Exclusivo JS25BDW/1A",
-      "preco": 759.09,
-      "link": "https://meli.la/262w6mz",
-      "data": "2026-11-29T12:12:14+00:00",
-      "precoDe": 1199,
-      "parcelas": "10x de R$ 75,91 sem juros",
-      "imagem": "assets/img/ofertas/tg-1266.jpg"
+      "titulo": "REF: Relógio Masculino Casio Digital Ae-1200whb-1bvdf Original+nf Preto Verde",
+      "preco": 269.44,
+      "link": "https://meli.la/1CUjSVD",
+      "data": "2026-11-30T18:40:23+00:00",
+      "precoDe": 489.9,
+      "parcelas": "6x de R$ 44,91 sem juros",
+      "imagem": "assets/img/ofertas/tg-1320.jpg"
+    },
+    {
+      "id": "tg-1319",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio G-Shock Masculino Carbon GA-2100-1A1DR Preto",
+      "preco": 349,
+      "link": "https://meli.la/1HAdqAC",
+      "data": "2026-11-30T18:31:16+00:00",
+      "precoDe": 899,
+      "parcelas": "12x de R$ 34,14",
+      "imagem": "assets/img/ofertas/tg-1319.jpg"
+    },
+    {
+      "id": "tg-1318",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Digital Casio Vintage Prata A158 Prata Unissex Aço Prata Prateado Cinza",
+      "preco": 166.98,
+      "link": "https://meli.la/2QbG51T",
+      "data": "2026-11-30T18:09:22+00:00",
+      "precoDe": 322.52,
+      "parcelas": "12x de R$ 16,50",
+      "imagem": "assets/img/ofertas/tg-1318.jpg"
+    },
+    {
+      "id": "tg-1317",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Analógico Masculino Mw-240-7evdf Preto Branco",
+      "preco": 140,
+      "link": "https://meli.la/2pLJzHv",
+      "data": "2026-11-30T18:02:16+00:00",
+      "precoDe": 289.99,
+      "imagem": "assets/img/ofertas/tg-1317.jpg"
+    },
+    {
+      "id": "tg-1316",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Original Masculino Mtp-b145d-4av Nota Fiscal Prata Rosa",
+      "preco": 287.1,
+      "link": "https://meli.la/2goGFop",
+      "data": "2026-11-30T17:20:32+00:00",
+      "precoDe": 319,
+      "parcelas": "6x de R$ 47,85 sem juros",
+      "imagem": "assets/img/ofertas/tg-1316.jpg"
+    },
+    {
+      "id": "tg-1315",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Vintage Prata Digital Original Fundo Negativo Prateado Preto",
+      "preco": 198.53,
+      "link": "https://meli.la/13G9Fin",
+      "data": "2026-11-30T17:12:19+00:00",
+      "precoDe": 353.87,
+      "parcelas": "6x de R$ 33,09 sem juros",
+      "imagem": "assets/img/ofertas/tg-1315.jpg"
+    },
+    {
+      "id": "tg-1314",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Mondaine Edição Especial 32888gpmvdc2 Marrom Dourado",
+      "preco": 489.93,
+      "link": "https://meli.la/1ksf9gy",
+      "data": "2026-11-30T17:04:20+00:00",
+      "precoDe": 699.9,
+      "parcelas": "12x de R$ 47,38",
+      "imagem": "assets/img/ofertas/tg-1314.jpg"
+    },
+    {
+      "id": "tg-1313",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio De Pulso Casio Youth W-218H-1AV",
+      "preco": 128.99,
+      "link": "https://meli.la/2WhXXbG",
+      "data": "2026-11-30T16:55:25+00:00",
+      "precoDe": 259,
+      "imagem": "assets/img/ofertas/tg-1313.jpg"
+    },
+    {
+      "id": "tg-1312",
+      "loja": "mercadolivre",
+      "titulo": "REF: Caixa Maleta Estojo Porta Relógios Organizadora 10 Vazios Marrom",
+      "preco": 128.99,
+      "link": "https://meli.la/288hFTy",
+      "data": "2026-11-30T16:53:21+00:00",
+      "precoDe": 189,
+      "imagem": "assets/img/ofertas/tg-1312.jpg"
+    },
+    {
+      "id": "tg-1311",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio esportivo Casio Quartz com pulseira de resina, cinza",
+      "preco": 209.53,
+      "link": "https://meli.la/2x9wEEW",
+      "data": "2026-11-30T16:47:09+00:00",
+      "precoDe": 304.68,
+      "parcelas": "12x de R$ 20,74",
+      "imagem": "assets/img/ofertas/tg-1311.jpg"
+    },
+    {
+      "id": "tg-1310",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relogio Seculus Masculino Prata 77312G0SVNA1 Long Life Aço Inoxidável Prova D'água 50M",
+      "preco": 261.99,
+      "link": "https://meli.la/1jftCw6",
+      "data": "2026-11-30T16:38:20+00:00",
+      "precoDe": 476.85,
+      "parcelas": "6x de R$ 43,67 sem juros",
+      "imagem": "assets/img/ofertas/tg-1310.jpg"
+    },
+    {
+      "id": "tg-1309",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Unissex Digital Vintage F-91wm-3adf Preto Verde Escuro Cinza",
+      "preco": 110.71,
+      "link": "https://meli.la/1tUoSE4",
+      "data": "2026-11-30T16:22:23+00:00",
+      "precoDe": 328,
+      "imagem": "assets/img/ofertas/tg-1309.jpg"
+    },
+    {
+      "id": "tg-1308",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Technos Masculino Skydiver Prata - Wt2060ae/2l Preto Laranja",
+      "preco": 687.19,
+      "link": "https://meli.la/1Hek1uy",
+      "data": "2026-11-30T16:19:25+00:00",
+      "precoDe": 800,
+      "parcelas": "10x de R$ 73,72 sem juros",
+      "imagem": "assets/img/ofertas/tg-1308.jpg"
+    },
+    {
+      "id": "tg-1307",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Seculus Automático 77369g0svnc1 40mm Couro Preto Prateado Cinza",
+      "preco": 951,
+      "link": "https://meli.la/1no3JjB",
+      "data": "2026-11-30T16:11:12+00:00",
+      "precoDe": 1190,
+      "parcelas": "10x de R$ 95,10 sem juros",
+      "imagem": "assets/img/ofertas/tg-1307.jpg"
+    },
+    {
+      "id": "tg-1306",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Masculino Analógico Collection Mtp-e735l-8avdf Preto Prateado",
+      "preco": 512,
+      "link": "https://meli.la/2yEqSD8",
+      "data": "2026-11-30T16:06:13+00:00",
+      "precoDe": 1229,
+      "cupom": "MELIY02",
+      "parcelas": "10x de R$ 56,20 sem juros",
+      "imagem": "assets/img/ofertas/tg-1306.jpg"
+    },
+    {
+      "id": "tg-1305",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Clássico Masculino Dourado Mtp-e735gl-1avdf",
+      "preco": 468,
+      "link": "https://meli.la/1PAQP8p",
+      "data": "2026-11-30T15:50:12+00:00",
+      "precoDe": 1091,
+      "parcelas": "9x de R$ 52,00 sem juros",
+      "imagem": "assets/img/ofertas/tg-1305.jpg"
+    },
+    {
+      "id": "tg-1304",
+      "loja": "mercadolivre",
+      "titulo": "REF: Casio G-shock Dw-5600ue-1 Digital 200m Masculino Original Preto",
+      "preco": 280,
+      "link": "https://meli.la/1CFZw6d",
+      "data": "2026-11-30T15:34:10+00:00",
+      "precoDe": 495.49,
+      "parcelas": "6x de R$ 46,67 sem juros",
+      "imagem": "assets/img/ofertas/tg-1304.jpg"
+    },
+    {
+      "id": "tg-1303",
+      "loja": "amazon",
+      "titulo": "REF: Invicta Relógio masculino 8932OB Pro Diver, mostrador analógico, quartzo, prata",
+      "preco": 443.52,
+      "link": "https://link.amazon/B0cLlfdKL",
+      "data": "2026-11-30T15:33:13+00:00",
+      "parcelas": "8x de R$ 55,44 sem juros",
+      "imagem": "assets/img/ofertas/tg-1303.jpg",
+      "asin": "B01KLSYGWI"
+    },
+    {
+      "id": "tg-1302",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Feminino Vintage Digital Mini Retrô Prata Prateado Cinza",
+      "preco": 194.97,
+      "link": "https://meli.la/1A9ouuK",
+      "data": "2026-11-30T15:03:24+00:00",
+      "precoDe": 379,
+      "parcelas": "12x de R$ 19,30",
+      "imagem": "assets/img/ofertas/tg-1302.jpg"
+    },
+    {
+      "id": "tg-1301",
+      "loja": "amazon",
+      "titulo": "REF: Casio Série MDV106 | Relógio analógico unissex | 200 m WR | Caixa",
+      "preco": 409.36,
+      "link": "https://link.amazon/B03cXqQ5I",
+      "data": "2026-11-30T15:03:05+00:00",
+      "parcelas": "8x de R$ 51,17 sem juros",
+      "imagem": "assets/img/ofertas/tg-1301.jpg",
+      "asin": "B00791QYMQ"
+    },
+    {
+      "id": "tg-1300",
+      "loja": "mercadolivre",
+      "titulo": "REF: Casio G-shock Dw-5600ue-1 Digital 200m Masculino Original Preto",
+      "preco": 280,
+      "link": "https://meli.la/1CFZw6d",
+      "data": "2026-11-30T14:39:44+00:00",
+      "precoDe": 495.49,
+      "parcelas": "6x de R$ 46,67 sem juros",
+      "imagem": "assets/img/ofertas/tg-1300.jpg"
+    },
+    {
+      "id": "tg-1299",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Unissex Digital Vintage F-91wm-3adf Preto Verde Escuro Cinza",
+      "preco": 110.71,
+      "link": "https://meli.la/1tUoSE4",
+      "data": "2026-11-30T14:32:32+00:00",
+      "precoDe": 328,
+      "imagem": "assets/img/ofertas/tg-1299.jpg"
+    },
+    {
+      "id": "tg-1298",
+      "loja": "amazon",
+      "titulo": "REF: Casio Série MDV106 | Relógio analógico unissex | 200 m WR | Caixa",
+      "preco": 569.91,
+      "link": "https://link.amazon/B0bip1i71",
+      "data": "2026-11-30T14:31:12+00:00",
+      "parcelas": "10x de R$ 57,00 sem juros",
+      "imagem": "assets/img/ofertas/tg-1298.jpg",
+      "asin": "B0CRHXTCVZ"
+    },
+    {
+      "id": "tg-1297",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Clássico Masculino Dourado Mtp-e735gl-1avdf",
+      "preco": 468,
+      "link": "https://meli.la/1PAQP8p",
+      "data": "2026-11-30T14:24:48+00:00",
+      "precoDe": 1091,
+      "parcelas": "9x de R$ 52,00 sem juros",
+      "imagem": "assets/img/ofertas/tg-1297.jpg"
+    },
+    {
+      "id": "tg-1295",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relogio Mondaine Masculino 32851g0mvna2 Automático Prateado Prateado Azul",
+      "preco": 759,
+      "link": "https://meli.la/12WqZiW",
+      "data": "2026-11-30T14:17:29+00:00",
+      "precoDe": 1329,
+      "cupom": "MELIY02",
+      "parcelas": "10x de R$ 80,90 sem juros",
+      "imagem": "assets/img/ofertas/tg-1295.jpg"
+    },
+    {
+      "id": "tg-1294",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Prata Aço Digital Analogi Vintage Unissex Luxo Prateado Amarelo",
+      "preco": 225.03,
+      "link": "https://meli.la/2GAu9Ex",
+      "data": "2026-11-30T14:10:31+00:00",
+      "precoDe": 526.82,
+      "cupom": "MELI5GN",
+      "parcelas": "12x de R$ 23,76",
+      "imagem": "assets/img/ofertas/tg-1294.jpg"
+    },
+    {
+      "id": "tg-1293",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Vintage Analógico Digital Azul Aq-230a-2a1mqyd Prateado Azul-celeste",
+      "preco": 279.9,
+      "link": "https://meli.la/2Lytahj",
+      "data": "2026-11-30T14:01:33+00:00",
+      "precoDe": 319.9,
+      "cupom": "MELI464",
+      "parcelas": "6x de R$ 53,32 sem juros",
+      "imagem": "assets/img/ofertas/tg-1293.jpg"
+    },
+    {
+      "id": "tg-1292",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Masculino Analógico Collection Mtp-e735l-8avdf Preto Prateado",
+      "preco": 512,
+      "link": "https://meli.la/2yEqSD8",
+      "data": "2026-11-30T13:54:15+00:00",
+      "precoDe": 1229,
+      "cupom": "MELIY02",
+      "parcelas": "10x de R$ 56,20 sem juros",
+      "imagem": "assets/img/ofertas/tg-1292.jpg"
+    },
+    {
+      "id": "tg-1291",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Masculino Mtp-e735d-1av",
+      "preco": 549.9,
+      "link": "https://meli.la/1uEnhYG",
+      "data": "2026-11-30T13:44:19+00:00",
+      "precoDe": 643.4,
+      "cupom": "MELIY02",
+      "parcelas": "12x de R$ 58,01",
+      "imagem": "assets/img/ofertas/tg-1291.jpg"
+    },
+    {
+      "id": "tg-1290",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine Masculino 32549g0mvne1 Aco Inox Prata Fundo Preto Analogico Prova Dágua 50m",
+      "preco": 173.79,
+      "link": "https://meli.la/25Gzi4U",
+      "data": "2026-11-30T13:37:20+00:00",
+      "precoDe": 289,
+      "cupom": "MELI5GN",
+      "parcelas": "12x de R$ 20,10",
+      "imagem": "assets/img/ofertas/tg-1290.jpg"
+    },
+    {
+      "id": "tg-1289",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino Expedition Scout de 40 mm – caixa preta e mostrador",
+      "preco": 272.88,
+      "link": "https://link.amazon/B05DzaO1V",
+      "data": "2026-11-30T13:30:11+00:00",
+      "precoDe": 493.78,
+      "parcelas": "6x de R$ 45,48 sem juros",
+      "imagem": "assets/img/ofertas/tg-1289.jpg",
+      "asin": "B07FFBHM7F"
+    },
+    {
+      "id": "tg-1288",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relogio Casio Feminino Analogico Prateado/preto Ltp-1302pd Prateado Preto",
+      "preco": 272.55,
+      "link": "https://meli.la/2B9ezm4",
+      "data": "2026-11-30T13:29:22+00:00",
+      "precoDe": 329,
+      "cupom": "MELI464",
+      "parcelas": "12x de R$ 30,58",
+      "imagem": "assets/img/ofertas/tg-1288.jpg"
+    },
+    {
+      "id": "tg-1287",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Duro Mdv-107d-3avdf Preto Verde Inoxidável Aço Prateado Verde-escuro Preto",
+      "preco": 498,
+      "link": "https://meli.la/1FTp5vd",
+      "data": "2026-11-30T13:22:17+00:00",
+      "precoDe": 679.58,
+      "cupom": "MELIY02",
+      "parcelas": "12x de R$ 52,99",
+      "imagem": "assets/img/ofertas/tg-1287.jpg"
+    },
+    {
+      "id": "tg-1286",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Orient Elegance 3 Stars Yn6mc019 D1nx Preto Azul",
+      "preco": 1628,
+      "link": "https://meli.la/2rA4S4U",
+      "data": "2026-11-30T13:16:12+00:00",
+      "precoDe": 2122,
+      "cupom": "MELI464",
+      "parcelas": "10x de R$ 169,80 sem juros",
+      "imagem": "assets/img/ofertas/tg-1286.jpg"
+    },
+    {
+      "id": "tg-1282",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino Expedition Gallatin de 45 mm",
+      "preco": 394.27,
+      "link": "https://link.amazon/B0iu1wkc3",
+      "data": "2026-11-30T12:59:43+00:00",
+      "precoDe": 767.49,
+      "parcelas": "7x de R$ 56,35 sem juros",
+      "imagem": "assets/img/ofertas/tg-1282.jpg",
+      "asin": "B07WP5XP8S"
     },
     {
       "id": "tg-1265",
@@ -21,8 +402,8 @@
       "link": "https://link.amazon/B0j4q0s3j",
       "data": "2026-11-28T20:36:01+00:00",
       "parcelas": "6x de R$ 52,97 sem juros",
-      "imagem": "assets/img/ofertas/tg-1265.jpg",
-      "asin": "B0CYCNCG9N"
+      "asin": "B0CYCNCG9N",
+      "imagem": "assets/img/ofertas/tg-1265.jpg"
     },
     {
       "id": "tg-1264",
@@ -32,42 +413,8 @@
       "link": "https://link.amazon/B02T4E7c8",
       "data": "2026-11-28T20:06:02+00:00",
       "parcelas": "10x de R$ 51,77 sem juros",
-      "imagem": "assets/img/ofertas/tg-1264.jpg",
-      "asin": "B071K5ZV2K"
-    },
-    {
-      "id": "tg-1263",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos 2115NAX/0P Masculino Pulseira Couro Preto 50m",
-      "preco": 280,
-      "link": "https://meli.la/1SzQp2D",
-      "data": "2026-11-28T19:43:41+00:00",
-      "precoDe": 499,
-      "cupom": "MODAPROMO",
-      "parcelas": "6x de R$ 53,32 sem juros",
-      "imagem": "assets/img/ofertas/tg-1263.jpg"
-    },
-    {
-      "id": "tg-1262",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relogio Casio Masculinoo Standar W-218h-1bvdf",
-      "preco": 133,
-      "link": "https://meli.la/33WZ3xL",
-      "data": "2026-11-28T19:39:59+00:00",
-      "precoDe": 215.75,
-      "cupom": "MODAPROMO",
-      "imagem": "assets/img/ofertas/tg-1262.jpg"
-    },
-    {
-      "id": "tg-1261",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Masculino Digital Illuminator W-218h-3avdf Correia Preta",
-      "preco": 129,
-      "link": "https://meli.la/1ZC36Ts",
-      "data": "2026-11-28T19:34:40+00:00",
-      "precoDe": 215.65,
-      "cupom": "MODAPROMO",
-      "imagem": "assets/img/ofertas/tg-1261.jpg"
+      "asin": "B071K5ZV2K",
+      "imagem": "assets/img/ofertas/tg-1264.jpg"
     },
     {
       "id": "tg-1260",
@@ -77,90 +424,8 @@
       "link": "https://link.amazon/B04Wjz8Rs",
       "data": "2026-11-28T19:34:14+00:00",
       "parcelas": "9x de R$ 54,96 sem juros",
-      "imagem": "assets/img/ofertas/tg-1260.jpg",
-      "asin": "B072L3ZW39"
-    },
-    {
-      "id": "tg-1259",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Ga-2100wd-1adr",
-      "preco": 380,
-      "link": "https://meli.la/1rwMKvM",
-      "data": "2026-11-28T19:30:33+00:00",
-      "precoDe": 599,
-      "cupom": "MODAPROMO",
-      "parcelas": "7x de R$ 56,43 sem juros",
-      "imagem": "assets/img/ofertas/tg-1259.jpg"
-    },
-    {
-      "id": "tg-1258",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Riviera Feminino Bicolor Prata E Dourado 2015CEP/1K Aço",
-      "preco": 412,
-      "link": "https://meli.la/1vQq857",
-      "data": "2026-11-28T19:26:35+00:00",
-      "precoDe": 799,
-      "cupom": "MODAPROMO",
-      "parcelas": "8x de R$ 56,12 sem juros",
-      "imagem": "assets/img/ofertas/tg-1258.jpg"
-    },
-    {
-      "id": "tg-1257",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Vintage unissex AQ-230A-7DMQ, analógico e digital, prateado, mostrador branco, pulseira de aço",
-      "preco": 193,
-      "link": "https://meli.la/2NaGeCf",
-      "data": "2026-11-28T19:22:40+00:00",
-      "cupom": "MODAPROMO",
-      "imagem": "assets/img/ofertas/tg-1257.jpg"
-    },
-    {
-      "id": "tg-1256",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Masculino Solar Verde Militar Aço Resistente Água 50m",
-      "preco": 543,
-      "link": "https://meli.la/1AAtnrd",
-      "data": "2026-11-28T19:19:15+00:00",
-      "precoDe": 594.23,
-      "cupom": "MODAPROMO",
-      "parcelas": "10x de R$ 55,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1256.jpg"
-    },
-    {
-      "id": "tg-1255",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Technos Acqua Exclusivo JS25BDW/1A",
-      "preco": 684,
-      "link": "https://meli.la/262w6mz",
-      "data": "2026-11-28T19:14:20+00:00",
-      "precoDe": 1199,
-      "cupom": "MODAPROMO",
-      "parcelas": "10x de R$ 75,91 sem juros",
-      "imagem": "assets/img/ofertas/tg-1255.jpg"
-    },
-    {
-      "id": "tg-1254",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio de Pulso Technos Masculino 2115MYS/1V Casual em Aço Inoxidável Prova D´Agua 50 Metros",
-      "preco": 259,
-      "link": "https://meli.la/1Vvk8h6",
-      "data": "2026-11-28T19:10:58+00:00",
-      "precoDe": 499,
-      "cupom": "MODAPROMO",
-      "parcelas": "6x de R$ 45,67 sem juros",
-      "imagem": "assets/img/ofertas/tg-1254.jpg"
-    },
-    {
-      "id": "tg-1253",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Masculino Fundo Azul Pulseira Couro Calendário MPSC1018D1PX",
-      "preco": 360,
-      "link": "https://meli.la/1P2LQ6U",
-      "data": "2026-11-28T19:06:44+00:00",
-      "precoDe": 594.63,
-      "cupom": "MODAPROMO",
-      "parcelas": "7x de R$ 53,57 sem juros",
-      "imagem": "assets/img/ofertas/tg-1253.jpg"
+      "asin": "B072L3ZW39",
+      "imagem": "assets/img/ofertas/tg-1260.jpg"
     },
     {
       "id": "tg-1252",
@@ -171,90 +436,8 @@
       "data": "2026-11-28T19:03:36+00:00",
       "precoDe": 399.65,
       "parcelas": "6x de R$ 56,74 sem juros",
-      "imagem": "assets/img/ofertas/tg-1252.jpg",
-      "asin": "B0FK2LPF59"
-    },
-    {
-      "id": "tg-1251",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio De Pulso Casio Youth W-218H-1AV",
-      "preco": 122,
-      "link": "https://meli.la/2WhXXbG",
-      "data": "2026-11-28T19:03:07+00:00",
-      "precoDe": 227.44,
-      "cupom": "MODAPROMO",
-      "imagem": "assets/img/ofertas/tg-1251.jpg"
-    },
-    {
-      "id": "tg-1250",
-      "loja": "mercadolivre",
-      "titulo": "REF: Kit Technos Masculino Steel Grafite - 2115ncd/k1f",
-      "preco": 289,
-      "link": "https://meli.la/2r6qiLq",
-      "data": "2026-11-28T18:58:17+00:00",
-      "precoDe": 539,
-      "cupom": "MODAPROMO",
-      "parcelas": "6x de R$ 54,98 sem juros",
-      "imagem": "assets/img/ofertas/tg-1250.jpg"
-    },
-    {
-      "id": "tg-1249",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio de pulso Orient MBSS1155A com correia de aço inoxidável cor prata - fundo",
-      "preco": 243,
-      "link": "https://meli.la/1iekKJD",
-      "data": "2026-11-28T18:54:58+00:00",
-      "precoDe": 395.72,
-      "cupom": "MODAPROMO",
-      "parcelas": "6x de R$ 47,67 sem juros",
-      "imagem": "assets/img/ofertas/tg-1249.jpg"
-    },
-    {
-      "id": "tg-1248",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Masculino Steel Marrom - 2115ubp/0m",
-      "preco": 289,
-      "link": "https://meli.la/1XsbVue",
-      "data": "2026-11-28T18:51:05+00:00",
-      "precoDe": 599,
-      "cupom": "MODAPROMO",
-      "parcelas": "6x de R$ 54,98 sem juros",
-      "imagem": "assets/img/ofertas/tg-1248.jpg"
-    },
-    {
-      "id": "tg-1247",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Masculino G-shock Digital Preto Dw-5600bb-1dr Preto",
-      "preco": 302,
-      "link": "https://meli.la/13XoEjH",
-      "data": "2026-11-28T18:46:43+00:00",
-      "precoDe": 599,
-      "cupom": "MODAPROMO",
-      "parcelas": "12x de R$ 29,54",
-      "imagem": "assets/img/ofertas/tg-1247.jpg"
-    },
-    {
-      "id": "tg-1246",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio G-Shock Masculino Carbon GA-2100-1A1DR Preto",
-      "preco": 329,
-      "link": "https://meli.la/1HAdqAC",
-      "data": "2026-11-28T18:41:21+00:00",
-      "precoDe": 899,
-      "cupom": "MODAPROMO",
-      "parcelas": "12x de R$ 34,14",
-      "imagem": "assets/img/ofertas/tg-1246.jpg"
-    },
-    {
-      "id": "tg-1245",
-      "loja": "mercadolivre",
-      "titulo": "REF: Caixa Maleta Estojo Porta Relógios Organizadora Luxo Top Preto",
-      "preco": 60.56,
-      "link": "https://meli.la/16a3d31",
-      "data": "2026-11-28T18:37:37+00:00",
-      "precoDe": 139.99,
-      "cupom": "MODAPROMO",
-      "imagem": "assets/img/ofertas/tg-1245.jpg"
+      "asin": "B0FK2LPF59",
+      "imagem": "assets/img/ofertas/tg-1252.jpg"
     },
     {
       "id": "tg-1244",
@@ -265,42 +448,8 @@
       "data": "2026-11-28T18:32:37+00:00",
       "precoDe": 1048.9,
       "parcelas": "10x de R$ 99,59 sem juros",
-      "imagem": "assets/img/ofertas/tg-1244.jpg",
-      "asin": "B005DKHDPC"
-    },
-    {
-      "id": "tg-1243",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Masculino Digital Preto de Resina W-59-1VQ",
-      "preco": 105,
-      "link": "https://meli.la/2QfXboM",
-      "data": "2026-11-28T18:31:43+00:00",
-      "precoDe": 299.9,
-      "imagem": "assets/img/ofertas/tg-1243.jpg"
-    },
-    {
-      "id": "tg-1242",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio De Pulso Digital Casio Com Pulseira De Resina Cor Preto - Fundo Display",
-      "preco": 208,
-      "link": "https://meli.la/2S6esMM",
-      "data": "2026-11-28T18:27:23+00:00",
-      "precoDe": 510.9,
-      "cupom": "MODAPROMO",
-      "parcelas": "6x de R$ 37,33 sem juros",
-      "imagem": "assets/img/ofertas/tg-1242.jpg"
-    },
-    {
-      "id": "tg-1241",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio AE-1200WHD-1 Masculino Word Time Prata Quadrado Cor da correia Prateado",
-      "preco": 254,
-      "link": "https://meli.la/1y1nRCQ",
-      "data": "2026-11-28T18:23:12+00:00",
-      "precoDe": 310,
-      "cupom": "MODAPROMO",
-      "parcelas": "6x de R$ 35,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-1241.jpg"
+      "asin": "B005DKHDPC",
+      "imagem": "assets/img/ofertas/tg-1244.jpg"
     },
     {
       "id": "tg-1240",
@@ -310,8 +459,8 @@
       "link": "https://link.amazon/B0g18zQsU",
       "data": "2026-11-28T18:01:35+00:00",
       "parcelas": "10x de R$ 108,41 sem juros",
-      "imagem": "assets/img/ofertas/tg-1240.jpg",
-      "asin": "B09LJ1ZN59"
+      "asin": "B09LJ1ZN59",
+      "imagem": "assets/img/ofertas/tg-1240.jpg"
     },
     {
       "id": "tg-1239",
@@ -397,18 +546,6 @@
       "imagem": "assets/img/ofertas/tg-1233.jpg"
     },
     {
-      "id": "tg-1232",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio G-shock Ga-2100-1a1dr Masculino Preto Carbon Preto",
-      "preco": 324.63,
-      "link": "https://meli.la/1oLerpM",
-      "data": "2026-11-28T16:05:32+00:00",
-      "precoDe": 1099,
-      "cupom": "ZOQMELI",
-      "parcelas": "12x de R$ 34,14",
-      "imagem": "assets/img/ofertas/tg-1232.jpg"
-    },
-    {
       "id": "tg-1231",
       "loja": "amazon",
       "titulo": "REF: Relógio Timex Cavatina de Expansão",
@@ -421,53 +558,6 @@
       "imagem": "assets/img/ofertas/tg-1231.jpg"
     },
     {
-      "id": "tg-1230",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Orient Heritage 3 Stars Yn6ss001 N1sx Prateado Marrom-claro",
-      "preco": 1368,
-      "link": "https://meli.la/17vVaEf",
-      "data": "2026-11-28T15:59:46+00:00",
-      "precoDe": 1997,
-      "cupom": "MELIT94",
-      "parcelas": "10x de R$ 159,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1230.jpg"
-    },
-    {
-      "id": "tg-1229",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Automático 3 Estrelas Heritage Yn6ss019 N1sx",
-      "preco": 1368,
-      "link": "https://meli.la/16grwgc",
-      "data": "2026-11-28T15:56:14+00:00",
-      "cupom": "MELIT94",
-      "parcelas": "10x de R$ 159,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1229.jpg"
-    },
-    {
-      "id": "tg-1228",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Automático Orient Heritage 3 Estrelas YN6SS019 Aço Inoxidável Preto",
-      "preco": 1368,
-      "link": "https://meli.la/1s1pJXt",
-      "data": "2026-11-28T15:52:12+00:00",
-      "precoDe": 1997,
-      "cupom": "MELIT94",
-      "parcelas": "10x de R$ 159,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1228.jpg"
-    },
-    {
-      "id": "tg-1227",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Heritage Automático Masculino de Aço Prateado com Mostrador Prata",
-      "preco": 1258.56,
-      "link": "https://meli.la/2BrPBkW",
-      "data": "2026-11-28T15:47:57+00:00",
-      "precoDe": 1997,
-      "cupom": "MELIT94",
-      "parcelas": "10x de R$ 159,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1227.jpg"
-    },
-    {
       "id": "tg-1226",
       "loja": "amazon",
       "titulo": "REF: Relógio Masculino Digital Casio AQ-230A-7DMQ Prata",
@@ -478,54 +568,6 @@
       "parcelas": "6x de R$ 35,84 sem juros",
       "asin": "B000LCV6KK",
       "imagem": "assets/img/ofertas/tg-1226.jpg"
-    },
-    {
-      "id": "tg-1225",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Submariner 39 Yn6ss023 D1sx Prateado Azul",
-      "preco": 1442.56,
-      "link": "https://meli.la/2LnhVrh",
-      "data": "2026-11-28T15:43:55+00:00",
-      "precoDe": 2247,
-      "cupom": "MELIT94",
-      "parcelas": "10x de R$ 179,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1225.jpg"
-    },
-    {
-      "id": "tg-1224",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Submariner 39 Yn6ss023 P1sx Prateado Preto",
-      "preco": 1568,
-      "link": "https://meli.la/2ADJ4FP",
-      "data": "2026-11-28T15:39:26+00:00",
-      "precoDe": 2247,
-      "cupom": "MELIT94",
-      "parcelas": "10x de R$ 179,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1224.jpg"
-    },
-    {
-      "id": "tg-1223",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Submariner Automático 39mm Safira YN6SS023 A1SX",
-      "preco": 1568,
-      "link": "https://meli.la/24GEnLa",
-      "data": "2026-11-28T15:35:08+00:00",
-      "precoDe": 2247,
-      "cupom": "MELIT94",
-      "parcelas": "10x de R$ 179,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1223.jpg"
-    },
-    {
-      "id": "tg-1222",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio de pulso digital Casio DW-5600UBB-1D com corria de resina",
-      "preco": 259,
-      "link": "https://meli.la/1bUXwHs",
-      "data": "2026-11-28T15:30:48+00:00",
-      "precoDe": 479,
-      "cupom": "ZOQMELI",
-      "parcelas": "6x de R$ 46,50 sem juros",
-      "imagem": "assets/img/ofertas/tg-1222.jpg"
     },
     {
       "id": "tg-1221",
@@ -642,64 +684,6 @@
       "parcelas": "6x de R$ 47,68 sem juros",
       "asin": "B071RN6K8C",
       "imagem": "assets/img/ofertas/tg-1207.jpg"
-    },
-    {
-      "id": "tg-1205",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio feminino Legacy de 36 mm",
-      "preco": 523.76,
-      "link": "https://link.amazon/B0aiAV50M",
-      "data": "2026-11-28T13:32:16+00:00",
-      "precoDe": 659.71,
-      "parcelas": "10x de R$ 52,43 sem juros",
-      "asin": "B0FQPK7S68",
-      "imagem": "assets/img/ofertas/tg-1205.jpg"
-    },
-    {
-      "id": "tg-1204",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio masculino Expedition Scout de 40 mm – caixa preta e mostrador",
-      "preco": 272.73,
-      "link": "https://link.amazon/B0fhtD4lo",
-      "data": "2026-11-28T13:29:09+00:00",
-      "precoDe": 493.78,
-      "parcelas": "6x de R$ 45,48 sem juros",
-      "asin": "B07FFBHM7F",
-      "imagem": "assets/img/ofertas/tg-1204.jpg"
-    },
-    {
-      "id": "tg-1203",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio Easy Reader com pulseira de couro de 38 mm",
-      "preco": 278.72,
-      "link": "https://link.amazon/B069vnnm8",
-      "data": "2026-11-28T13:25:54+00:00",
-      "parcelas": "6x de R$ 46,47 sem juros",
-      "asin": "B0977QVRJS",
-      "imagem": "assets/img/ofertas/tg-1203.jpg"
-    },
-    {
-      "id": "tg-1143",
-      "loja": "amazon",
-      "titulo": "REF: Citizen Relógio masculino clássico cronógrafo de quartzo, aço inoxidável",
-      "preco": 1505.9,
-      "link": "https://link.amazon/B02hBVf1j",
-      "data": "2026-11-27T16:06:41+00:00",
-      "precoDe": 1606.76,
-      "parcelas": "10x de R$ 150,59 sem juros",
-      "asin": "B079MGVL1T",
-      "imagem": "assets/img/ofertas/tg-1143.jpg"
-    },
-    {
-      "id": "tg-1142",
-      "loja": "amazon",
-      "titulo": "REF: Invicta Relógio masculino 8932OB Pro Diver, mostrador analógico, quartzo, prata",
-      "preco": 460.51,
-      "link": "https://link.amazon/B0980dKjD",
-      "data": "2026-11-27T15:46:19+00:00",
-      "parcelas": "9x de R$ 51,23 sem juros",
-      "asin": "B014MN9RCM",
-      "imagem": "assets/img/ofertas/tg-1142.jpg"
     }
   ]
 }
