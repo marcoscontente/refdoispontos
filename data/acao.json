@@ -1,18 +1,15 @@
 {
   "ativa": true,
-  "codigo": "REF:003",
-  "nome": "Orient Strap Monster",
-  "complemento": "Orient Solartech MBSS1492-D2SX",
-  "descricao": "1 relógio, 3 personalidades. Movimento solar, caixa de 40 mm e 100 m de resistência à água, com kit de 3 pulseiras: aço original, NATO khaki e couro marrom.",
+  "codigo": "REF:005",
+  "nome": "Casio “Oak”",
+  "complemento": "Casio G-Shock GA-2100-1A1",
+  "descricao": "Octógono icônico, total black. Caixa com Carbon Core Guard, ana-digi com ponteiros e display, 200 m de resistência à água, hora mundial com 31 fusos e luz LED dupla.",
   "detalhes": [
-    { "rotulo": "1 a 4 cotas", "valor": "R$ 8,00" },
-    { "rotulo": "5 a 9 cotas", "valor": "R$ 7,50" },
-    { "rotulo": "10+ cotas", "valor": "R$ 7,00" }
+    { "rotulo": "1 a 10 cotas", "valor": "R$ 6,00" },
+    { "rotulo": "11+ cotas", "valor": "R$ 5,00" }
   ],
-  "imagem": "assets/img/acao/ref-003.webp",
-  "imagemAlt": "Arte da ação REF:003: Orient Solartech MBSS1492-D2SX com pulseiras de aço, NATO khaki e couro marrom",
+  "imagem": "assets/img/acao/ref-005.webp",
+  "imagemAlt": "Arte da ação REF:005: Casio G-Shock GA-2100-1A1 todo preto, o “Casioak”",
   "prazo": "",
-  "link": "https://rd.app/s/ref003-orient-solartech-ref-mbss1492-d2sx/3614466",
-  "botaoLink": "Conferir a ação",
   "botao": "Entrar no grupo da ação"
 }
