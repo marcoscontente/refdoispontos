@@ -3,6 +3,360 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-1502",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio De Mergulho 1975watches Diver Comando S2 Militar Verde/marrom/preto Preto",
+      "preco": 950,
+      "link": "https://meli.la/2XZHvMf",
+      "data": "2026-12-04T15:51:13+00:00",
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 99,00 sem juros",
+      "imagem": "assets/img/ofertas/tg-1502.jpg"
+    },
+    {
+      "id": "tg-1501",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Field Militar 1975watches Marrom/ Verde/ Preta Jateado Marrom-escuro",
+      "preco": 859,
+      "link": "https://meli.la/2y8K4m1",
+      "data": "2026-12-04T15:48:11+00:00",
+      "cupom": "6OMELI",
+      "parcelas": "12x de R$ 88,87",
+      "imagem": "assets/img/ofertas/tg-1501.jpg"
+    },
+    {
+      "id": "tg-1500",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Technos Masculino Executive Quadrado 2115udr/1a Azul Prateado Azul-escuro",
+      "preco": 520,
+      "link": "https://meli.la/1Vzxf7H",
+      "data": "2026-12-04T15:44:28+00:00",
+      "precoDe": 560,
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 56,00 sem juros",
+      "imagem": "assets/img/ofertas/tg-1500.jpg"
+    },
+    {
+      "id": "tg-1499",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Automático Masculino Tuguir Eternity Tge40022 Prata  Prata Prateado Azul-claro",
+      "preco": 815,
+      "link": "https://meli.la/2MD5u7H",
+      "data": "2026-12-04T15:40:29+00:00",
+      "precoDe": 899.99,
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 85,50 sem juros",
+      "imagem": "assets/img/ofertas/tg-1499.jpg"
+    },
+    {
+      "id": "tg-1498",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Feminino Technos Riviera Bicolor Aço Inoxidável Prata 28mm",
+      "preco": 378.96,
+      "link": "https://meli.la/24VXxt6",
+      "data": "2026-12-04T15:37:18+00:00",
+      "precoDe": 669.18,
+      "cupom": "6OMELI",
+      "parcelas": "8x de R$ 52,37 sem juros",
+      "imagem": "assets/img/ofertas/tg-1498.jpg"
+    },
+    {
+      "id": "tg-1497",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Condor Masculino Social Retangular Tank Romano Cour Marrom Dourado Branco",
+      "preco": 209.89,
+      "link": "https://meli.la/12iCa2X",
+      "data": "2026-12-04T15:32:50+00:00",
+      "precoDe": 380,
+      "cupom": "WJMELI",
+      "parcelas": "12x de R$ 22,76",
+      "imagem": "assets/img/ofertas/tg-1497.jpg"
+    },
+    {
+      "id": "tg-1496",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine Masculino Prateado Quadrado Couro Marrom Marrom Prateado Branco",
+      "preco": 269.73,
+      "link": "https://meli.la/269ajHm",
+      "data": "2026-12-04T15:29:12+00:00",
+      "precoDe": 304.98,
+      "cupom": "WJMELI",
+      "parcelas": "6x de R$ 48,29 sem juros",
+      "imagem": "assets/img/ofertas/tg-1496.jpg"
+    },
+    {
+      "id": "tg-1495",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mormaii Masculino Casual Preto Verde Mopc21jallv/8v",
+      "preco": 159,
+      "link": "https://meli.la/2iMsrH1",
+      "data": "2026-12-04T15:26:26+00:00",
+      "precoDe": 329,
+      "cupom": "WJMELI",
+      "parcelas": "12x de R$ 17,69",
+      "imagem": "assets/img/ofertas/tg-1495.jpg"
+    },
+    {
+      "id": "tg-1494",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Mormaii Verde Com Preto Nylon Mopc21jb/6v Verde-musgo Preto Verde",
+      "preco": 215.71,
+      "link": "https://meli.la/1jQyYoZ",
+      "data": "2026-12-04T15:22:57+00:00",
+      "precoDe": 270,
+      "cupom": "WJMELI",
+      "parcelas": "6x de R$ 39,29 sem juros",
+      "imagem": "assets/img/ofertas/tg-1494.jpg"
+    },
+    {
+      "id": "tg-1493",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Seculus Prata Prova Dágua Analógico Aço Inoxidável Long Life Fundo Branco Original",
+      "preco": 255,
+      "link": "https://meli.la/21E9Cjt",
+      "data": "2026-12-04T15:19:20+00:00",
+      "precoDe": 353.78,
+      "cupom": "WJMELI",
+      "parcelas": "12x de R$ 26,90",
+      "imagem": "assets/img/ofertas/tg-1493.jpg"
+    },
+    {
+      "id": "tg-1492",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio De Pulso Champion Ch30368g Com Corria De Nylon Cor Verde - Fondo Cinza",
+      "preco": 206.85,
+      "link": "https://meli.la/2wiz1mU",
+      "data": "2026-12-04T15:16:16+00:00",
+      "precoDe": 349,
+      "cupom": "WJMELI",
+      "parcelas": "6x de R$ 37,81 sem juros",
+      "imagem": "assets/img/ofertas/tg-1492.jpg"
+    },
+    {
+      "id": "tg-1491",
+      "loja": "mercadolivre",
+      "titulo": "REF: Caixa Maleta Porta Relógio Estojo Organizadora 2 Lugares Preto",
+      "preco": 500,
+      "link": "https://meli.la/2te9Gis",
+      "data": "2026-12-04T14:53:29+00:00",
+      "cupom": "MIMOTOP25",
+      "imagem": "assets/img/ofertas/tg-1491.jpg"
+    },
+    {
+      "id": "tg-1490",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Retangular Technos Linha Slim Azul Cx Aço Pul Couro",
+      "preco": 489.28,
+      "link": "https://meli.la/1VYDYh7",
+      "data": "2026-12-04T14:50:16+00:00",
+      "precoDe": 891,
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 52,93 sem juros",
+      "imagem": "assets/img/ofertas/tg-1490.jpg"
+    },
+    {
+      "id": "tg-1489",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Orient Submariner Automático 39mm Safira YN6SS023 A1SX",
+      "preco": 1562.16,
+      "link": "https://meli.la/1YBZYCa",
+      "data": "2026-12-04T14:46:10+00:00",
+      "precoDe": 1798,
+      "cupom": "MELIQJ",
+      "parcelas": "10x de R$ 179,80 sem juros",
+      "imagem": "assets/img/ofertas/tg-1489.jpg"
+    },
+    {
+      "id": "tg-1488",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Orient Automatico Pepsi F49ss026nh Fundo Azul Aço Inoxidável",
+      "preco": 898.2,
+      "link": "https://meli.la/11qgSEK",
+      "data": "2026-12-04T14:43:10+00:00",
+      "precoDe": 1372,
+      "cupom": "MELIQJ",
+      "parcelas": "10x de R$ 109,80 sem juros",
+      "imagem": "assets/img/ofertas/tg-1488.jpg"
+    },
+    {
+      "id": "tg-1487",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio masculino Casio MTP-1384l-1a em aço - ouro rosa",
+      "preco": 529.05,
+      "link": "https://meli.la/2keR4sD",
+      "data": "2026-12-04T14:39:41+00:00",
+      "precoDe": 599,
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 56,90 sem juros",
+      "imagem": "assets/img/ofertas/tg-1487.jpg"
+    },
+    {
+      "id": "tg-1486",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio G-shock Feminino Gm-s2110b-8adr Correia Cinza-escuro Bisel Preto Fundo Preto",
+      "preco": 1194.05,
+      "link": "https://meli.la/17TTz9o",
+      "data": "2026-12-04T14:32:12+00:00",
+      "cupom": "6OMELI",
+      "parcelas": "12x de R$ 119,80",
+      "imagem": "assets/img/ofertas/tg-1486.jpg"
+    },
+    {
+      "id": "tg-1485",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Technos Masculino Skydiver Prata - Wt2060ab/1y Prata Amarelo",
+      "preco": 716,
+      "link": "https://meli.la/2gLqX7e",
+      "data": "2026-12-04T14:25:16+00:00",
+      "precoDe": 840,
+      "cupom": "6OMELI",
+      "parcelas": "12x de R$ 65,47",
+      "imagem": "assets/img/ofertas/tg-1485.jpg"
+    },
+    {
+      "id": "tg-1484",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Mondaine Slim Prateado Couro Marrom Marrom-escuro Prateado Preto",
+      "preco": 303.95,
+      "link": "https://meli.la/1efK8yi",
+      "data": "2026-12-04T14:13:12+00:00",
+      "precoDe": 341,
+      "cupom": "WJMELI",
+      "parcelas": "6x de R$ 53,99 sem juros",
+      "imagem": "assets/img/ofertas/tg-1484.jpg"
+    },
+    {
+      "id": "tg-1483",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio De Pulso Casio Couro Azul  44.7mm Mtp-e321rl-2avdf Azul Rose",
+      "preco": 659,
+      "link": "https://meli.la/2EBQ18m",
+      "data": "2026-12-04T13:58:32+00:00",
+      "precoDe": 949,
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 69,90 sem juros",
+      "imagem": "assets/img/ofertas/tg-1483.jpg"
+    },
+    {
+      "id": "tg-1482",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Illumitator Sport World Map AE-1200whl - 5avdf Preto Marrom Digital",
+      "preco": 389,
+      "link": "https://meli.la/11jEiXf",
+      "data": "2026-12-04T13:56:32+00:00",
+      "cupom": "6OMELI",
+      "parcelas": "12x de R$ 41,48",
+      "imagem": "assets/img/ofertas/tg-1482.jpg"
+    },
+    {
+      "id": "tg-1481",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Standard Mtp-b190l-2bvdf Analógico",
+      "preco": 460,
+      "link": "https://meli.la/2xkiA8P",
+      "data": "2026-12-04T13:54:14+00:00",
+      "precoDe": 589,
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 50,00 sem juros",
+      "imagem": "assets/img/ofertas/tg-1481.jpg"
+    },
+    {
+      "id": "tg-1480",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masc Automático Ed. 70 Anos Mondaine 32993g0mvna6 Prateado Azul-claro",
+      "preco": 659,
+      "link": "https://meli.la/1WPGmk4",
+      "data": "2026-12-04T13:52:09+00:00",
+      "precoDe": 959.9,
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 69,90 sem juros",
+      "imagem": "assets/img/ofertas/tg-1480.jpg"
+    },
+    {
+      "id": "tg-1479",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Feminino Orient Tank Eternal Lgsc0017 E3nx Dourado Verde",
+      "preco": 958,
+      "link": "https://meli.la/2cQSKNK",
+      "data": "2026-12-04T13:50:23+00:00",
+      "precoDe": 1247,
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 99,80 sem juros",
+      "imagem": "assets/img/ofertas/tg-1479.jpg"
+    },
+    {
+      "id": "tg-1478",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Orient Automático Preta YN6PN007 P2PX Nylon 100m Mergulho",
+      "preco": 1398,
+      "link": "https://meli.la/2mk6Cfx",
+      "data": "2026-12-04T13:47:57+00:00",
+      "precoDe": 1872,
+      "cupom": "MELIQJ",
+      "parcelas": "10x de R$ 149,80 sem juros",
+      "imagem": "assets/img/ofertas/tg-1478.jpg"
+    },
+    {
+      "id": "tg-1477",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Orient Esportivo Automático com Pulseira Verde-Musgo",
+      "preco": 1298,
+      "link": "https://meli.la/2xAmweV",
+      "data": "2026-12-04T13:46:17+00:00",
+      "precoDe": 1747,
+      "cupom": "MELIQJ",
+      "parcelas": "10x de R$ 139,80 sem juros",
+      "imagem": "assets/img/ofertas/tg-1477.jpg"
+    },
+    {
+      "id": "tg-1476",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Orient Tank Eternal Gbsc0003 P3px Preto Prateado",
+      "preco": 918,
+      "link": "https://meli.la/23sXgG3",
+      "data": "2026-12-04T13:44:06+00:00",
+      "precoDe": 1197,
+      "cupom": "6OMELI",
+      "parcelas": "10x de R$ 95,80 sem juros",
+      "imagem": "assets/img/ofertas/tg-1476.jpg"
+    },
+    {
+      "id": "tg-1475",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Seculus Masculino Ref: 44237g0svna1 Automático",
+      "preco": 746,
+      "link": "https://meli.la/1VBrYHP",
+      "data": "2026-12-04T13:43:21+00:00",
+      "precoDe": 1299,
+      "cupom": "6OMELI",
+      "parcelas": "12x de R$ 76,01",
+      "imagem": "assets/img/ofertas/tg-1475.jpg"
+    },
+    {
+      "id": "tg-1474",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Orient Solartech Diver Masculino Azul 200m Aço Inoxidável MBSS1471 D1SX",
+      "preco": 998,
+      "link": "https://meli.la/16xbVq5",
+      "data": "2026-12-04T13:41:59+00:00",
+      "precoDe": 1372,
+      "cupom": "MELIQJ",
+      "parcelas": "10x de R$ 109,80 sem juros",
+      "imagem": "assets/img/ofertas/tg-1474.jpg"
+    },
+    {
+      "id": "tg-1473",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Orient Automático YN6SS001 D1SX Pulseira Aço Prata Masculino",
+      "preco": 1498,
+      "link": "https://meli.la/2cPxjQ7",
+      "data": "2026-12-04T13:39:21+00:00",
+      "precoDe": 2497,
+      "cupom": "MELIQJ",
+      "parcelas": "10x de R$ 159,80 sem juros",
+      "imagem": "assets/img/ofertas/tg-1473.jpg"
+    },
+    {
       "id": "tg-1452",
       "loja": "amazon",
       "titulo": "REF: Casio Relógio masculino A700W-1ACF clássico mostrador digital quartzo prata, Prata, 35.5 mm, Digital",
@@ -11,8 +365,8 @@
       "data": "2026-12-03T22:47:30+00:00",
       "precoDe": 348.27,
       "parcelas": "6x de R$ 51,40 sem juros",
-      "imagem": "assets/img/ofertas/tg-1452.jpg",
-      "asin": "B07RRNH1GQ"
+      "asin": "B07RRNH1GQ",
+      "imagem": "assets/img/ofertas/tg-1452.jpg"
     },
     {
       "id": "tg-1451",
@@ -23,8 +377,8 @@
       "data": "2026-12-03T22:27:25+00:00",
       "precoDe": 199,
       "parcelas": "5x de R$ 35,85 sem juros",
-      "imagem": "assets/img/ofertas/tg-1451.jpg",
-      "asin": "B001ZYD23C"
+      "asin": "B001ZYD23C",
+      "imagem": "assets/img/ofertas/tg-1451.jpg"
     },
     {
       "id": "tg-1450",
@@ -34,8 +388,8 @@
       "link": "https://link.amazon/B0hnxRAAi",
       "data": "2026-12-03T22:07:34+00:00",
       "parcelas": "6x de R$ 54,36 sem juros",
-      "imagem": "assets/img/ofertas/tg-1450.jpg",
-      "asin": "B07WTMJPVG"
+      "asin": "B07WTMJPVG",
+      "imagem": "assets/img/ofertas/tg-1450.jpg"
     },
     {
       "id": "tg-1449",
@@ -46,8 +400,8 @@
       "data": "2026-12-03T21:47:27+00:00",
       "precoDe": 721.44,
       "parcelas": "10x de R$ 52,91 sem juros",
-      "imagem": "assets/img/ofertas/tg-1449.jpg",
-      "asin": "B0FQPK7S68"
+      "asin": "B0FQPK7S68",
+      "imagem": "assets/img/ofertas/tg-1449.jpg"
     },
     {
       "id": "tg-1448",
@@ -57,8 +411,8 @@
       "link": "https://link.amazon/B07Vv7z02",
       "data": "2026-12-03T21:26:29+00:00",
       "parcelas": "9x de R$ 52,24 sem juros",
-      "imagem": "assets/img/ofertas/tg-1448.jpg",
-      "asin": "B00J23ZAEW"
+      "asin": "B00J23ZAEW",
+      "imagem": "assets/img/ofertas/tg-1448.jpg"
     },
     {
       "id": "tg-1447",
@@ -68,8 +422,8 @@
       "link": "https://link.amazon/B0dfJ6Id9",
       "data": "2026-12-03T21:06:31+00:00",
       "parcelas": "8x de R$ 50,12 sem juros",
-      "imagem": "assets/img/ofertas/tg-1447.jpg",
-      "asin": "B09RTP5NK7"
+      "asin": "B09RTP5NK7",
+      "imagem": "assets/img/ofertas/tg-1447.jpg"
     },
     {
       "id": "tg-1446",
@@ -79,8 +433,8 @@
       "link": "https://link.amazon/B0fifT7Q0",
       "data": "2026-12-03T20:45:25+00:00",
       "parcelas": "6x de R$ 41,40 sem juros",
-      "imagem": "assets/img/ofertas/tg-1446.jpg",
-      "asin": "B015ZXPRFY"
+      "asin": "B015ZXPRFY",
+      "imagem": "assets/img/ofertas/tg-1446.jpg"
     },
     {
       "id": "tg-1445",
@@ -91,8 +445,8 @@
       "data": "2026-12-03T20:25:20+00:00",
       "precoDe": 483.91,
       "parcelas": "6x de R$ 37,23 sem juros",
-      "imagem": "assets/img/ofertas/tg-1445.jpg",
-      "asin": "B00OXV6PI8"
+      "asin": "B00OXV6PI8",
+      "imagem": "assets/img/ofertas/tg-1445.jpg"
     },
     {
       "id": "tg-1444",
@@ -102,8 +456,8 @@
       "link": "https://link.amazon/B07r71DgI",
       "data": "2026-12-03T20:04:42+00:00",
       "parcelas": "6x de R$ 49,85 sem juros",
-      "imagem": "assets/img/ofertas/tg-1444.jpg",
-      "asin": "B00020J1BC"
+      "asin": "B00020J1BC",
+      "imagem": "assets/img/ofertas/tg-1444.jpg"
     },
     {
       "id": "tg-1443",
@@ -113,8 +467,8 @@
       "link": "https://link.amazon/B0eq7XqMm",
       "data": "2026-12-03T19:43:35+00:00",
       "parcelas": "8x de R$ 53,55 sem juros",
-      "imagem": "assets/img/ofertas/tg-1443.jpg",
-      "asin": "B000GX8WAG"
+      "asin": "B000GX8WAG",
+      "imagem": "assets/img/ofertas/tg-1443.jpg"
     },
     {
       "id": "tg-1442",
@@ -124,8 +478,8 @@
       "link": "https://link.amazon/B0hBPAVAo",
       "data": "2026-12-03T19:23:13+00:00",
       "parcelas": "6x de R$ 46,43 sem juros",
-      "imagem": "assets/img/ofertas/tg-1442.jpg",
-      "asin": "B0C4VSWBHJ"
+      "asin": "B0C4VSWBHJ",
+      "imagem": "assets/img/ofertas/tg-1442.jpg"
     },
     {
       "id": "tg-1441",
@@ -135,356 +489,8 @@
       "link": "https://link.amazon/B0gf6RROD",
       "data": "2026-12-03T19:03:18+00:00",
       "parcelas": "6x de R$ 53,04 sem juros",
-      "imagem": "assets/img/ofertas/tg-1441.jpg",
-      "asin": "B0HNWX14YX"
-    },
-    {
-      "id": "tg-1440",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Masculino Digital Preto Prova Dagua 10 Atm Esportivo Vintage Alarme AE-1200WH-1AVDF",
-      "preco": 210,
-      "link": "https://meli.la/2S6esMM",
-      "data": "2026-12-03T18:39:23+00:00",
-      "precoDe": 510.9,
-      "parcelas": "6x de R$ 35,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-1440.jpg"
-    },
-    {
-      "id": "tg-1438",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Masculino G-shock Anadigi Preto Ga-2100-1a1dr Preto",
-      "preco": 374,
-      "link": "https://meli.la/2pA9k7Q",
-      "data": "2026-12-03T15:48:09+00:00",
-      "precoDe": 999.99,
-      "cupom": "EEMELI",
-      "parcelas": "8x de R$ 55,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-1438.jpg"
-    },
-    {
-      "id": "tg-1437",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio G-shock Masculino Digital Dw-5600uhr-1dr",
-      "preco": 254.99,
-      "link": "https://meli.la/1aiQtm2",
-      "data": "2026-12-03T15:45:00+00:00",
-      "precoDe": 709,
-      "cupom": "EEMELI",
-      "parcelas": "12x de R$ 29,35",
-      "imagem": "assets/img/ofertas/tg-1437.jpg"
-    },
-    {
-      "id": "tg-1436",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Masculino G-shock Digital Preto Dw-5600bb-1dr Preto",
-      "preco": 254.15,
-      "link": "https://meli.la/2ph1sZ1",
-      "data": "2026-12-03T15:43:22+00:00",
-      "precoDe": 599,
-      "cupom": "EEMELI",
-      "parcelas": "12x de R$ 29,25",
-      "imagem": "assets/img/ofertas/tg-1436.jpg"
-    },
-    {
-      "id": "tg-1435",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Orient Sport Exclusivo Mpsc1019p1nx",
-      "preco": 514.51,
-      "link": "https://meli.la/2AkvWZC",
-      "data": "2026-12-03T15:39:42+00:00",
-      "precoDe": 799,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 59,92 sem juros",
-      "imagem": "assets/img/ofertas/tg-1435.jpg"
-    },
-    {
-      "id": "tg-1434",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Solartech Mbss1548 E1sx",
-      "preco": 518,
-      "link": "https://meli.la/2Qjq8QK",
-      "data": "2026-12-03T15:39:32+00:00",
-      "precoDe": 865.79,
-      "parcelas": "10x de R$ 51,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1434.jpg"
-    },
-    {
-      "id": "tg-1433",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Duro Aço Preto Mdv-107d-1a1 Diver 200m Prateado Preto Prateado",
-      "preco": 532.2,
-      "link": "https://meli.la/1cHmo3o",
-      "data": "2026-12-03T15:35:43+00:00",
-      "precoDe": 899.9,
-      "cupom": "IKMELI",
-      "parcelas": "12x de R$ 55,33",
-      "imagem": "assets/img/ofertas/tg-1433.jpg"
-    },
-    {
-      "id": "tg-1432",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Technos Acqua Exclusivo JS25BDU/1K",
-      "preco": 784.7,
-      "link": "https://meli.la/2xt8xwG",
-      "data": "2026-12-03T15:35:34+00:00",
-      "precoDe": 1199,
-      "parcelas": "10x de R$ 78,47 sem juros",
-      "imagem": "assets/img/ofertas/tg-1432.jpg"
-    },
-    {
-      "id": "tg-1431",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio masculino Casio MTP-B210d-7avdf - branco",
-      "preco": 395,
-      "link": "https://meli.la/2By5A5p",
-      "data": "2026-12-03T15:31:52+00:00",
-      "precoDe": 499,
-      "cupom": "IKMELI",
-      "parcelas": "9x de R$ 52,67 sem juros",
-      "imagem": "assets/img/ofertas/tg-1431.jpg"
-    },
-    {
-      "id": "tg-1430",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Masculino Solar Azul MBSS1493 D1SX Aço Inoxidável",
-      "preco": 658,
-      "link": "https://meli.la/26TDCh6",
-      "data": "2026-12-03T15:31:42+00:00",
-      "precoDe": 872.5,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 69,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1430.jpg"
-    },
-    {
-      "id": "tg-1429",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Technos Heritage Aço Inoxidável Safira Prateado Azul-claro",
-      "preco": 951.8,
-      "link": "https://meli.la/2YDqjvf",
-      "data": "2026-12-03T15:27:09+00:00",
-      "precoDe": 1044,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 99,18 sem juros",
-      "imagem": "assets/img/ofertas/tg-1429.jpg"
-    },
-    {
-      "id": "tg-1428",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Masculino Grandtech Prata Cronografo 100m Prateado Cinza",
-      "preco": 490,
-      "link": "https://meli.la/1LDqDpa",
-      "data": "2026-12-03T15:26:59+00:00",
-      "precoDe": 890.13,
-      "parcelas": "9x de R$ 54,44 sem juros",
-      "imagem": "assets/img/ofertas/tg-1428.jpg"
-    },
-    {
-      "id": "tg-1427",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Masculino Heritage Prata Gm17af/1b Tank Safa Prateado Branco",
-      "preco": 950,
-      "link": "https://meli.la/2yn4SKP",
-      "data": "2026-12-03T15:23:39+00:00",
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 99,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-1427.jpg"
-    },
-    {
-      "id": "tg-1426",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Masculino Ts Carbon Cronógrafo Os1abp/1n Correia Grafite Bisel Preto Fundo Vermelho",
-      "preco": 557.99,
-      "link": "https://meli.la/15bExpe",
-      "data": "2026-12-03T15:23:30+00:00",
-      "precoDe": 1140,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 59,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1426.jpg"
-    },
-    {
-      "id": "tg-1425",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Solartech Elite Elegance Mbscc072 P1px",
-      "preco": 1359,
-      "link": "https://meli.la/2hoW81K",
-      "data": "2026-12-03T15:17:45+00:00",
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 139,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1425.jpg"
-    },
-    {
-      "id": "tg-1424",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio AE-1200WHD-1 Masculino Word Time Prata Quadrado Cor da correia Prateado",
-      "preco": 100,
-      "link": "https://meli.la/1coX44A",
-      "data": "2026-12-03T15:17:35+00:00",
-      "precoDe": 452.96,
-      "cupom": "CYBERMODA",
-      "imagem": "assets/img/ofertas/tg-1424.jpg"
-    },
-    {
-      "id": "tg-1423",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Masculino de Aço Inoxidável Prata, Fundo Azul, com Calendário e Resistente",
-      "preco": 392.93,
-      "link": "https://meli.la/1zXqLb1",
-      "data": "2026-12-03T15:13:27+00:00",
-      "precoDe": 744.99,
-      "cupom": "IKMELI",
-      "parcelas": "8x de R$ 54,12 sem juros",
-      "imagem": "assets/img/ofertas/tg-1423.jpg"
-    },
-    {
-      "id": "tg-1422",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Mondaine Automático 32850g0mvnc2 Edição 70 Anos Preto Prateado Branco",
-      "preco": 855,
-      "link": "https://meli.la/23QzX5q",
-      "data": "2026-12-03T15:07:14+00:00",
-      "precoDe": 1099,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 89,50 sem juros",
-      "imagem": "assets/img/ofertas/tg-1422.jpg"
-    },
-    {
-      "id": "tg-1421",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Submariner Automático 39mm Safira YN6SS023 A1SX",
-      "preco": 1798,
-      "link": "https://meli.la/1YBZYCa",
-      "data": "2026-12-03T15:00:16+00:00",
-      "parcelas": "10x de R$ 179,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1421.jpg"
-    },
-    {
-      "id": "tg-1420",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relogio Mondaine 70 Anos Automático Safira Aço 32850gpmvdc1 Marrom-escuro Dourado",
-      "preco": 951.31,
-      "link": "https://meli.la/2M9pn61",
-      "data": "2026-12-03T14:52:17+00:00",
-      "precoDe": 1598,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 99,13 sem juros",
-      "imagem": "assets/img/ofertas/tg-1420.jpg"
-    },
-    {
-      "id": "tg-1419",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masc Automático Ed. 70 Anos Mondaine 32993g0mvna6 Prateado Azul-claro",
-      "preco": 659,
-      "link": "https://meli.la/1WPGmk4",
-      "data": "2026-12-03T14:37:10+00:00",
-      "precoDe": 1119,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 69,90 sem juros",
-      "imagem": "assets/img/ofertas/tg-1419.jpg"
-    },
-    {
-      "id": "tg-1418",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio G-shock Ga-2100-1adr Carbon Core Guard Cor da correia Preto Cor do bisel",
-      "preco": 384.75,
-      "link": "https://meli.la/1ZH26pB",
-      "data": "2026-12-03T14:30:12+00:00",
-      "precoDe": 819,
-      "cupom": "IKMELI",
-      "imagem": "assets/img/ofertas/tg-1418.jpg"
-    },
-    {
-      "id": "tg-1417",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Aço Masculino Automático Edição 70 Anos Mondaine",
-      "preco": 577.89,
-      "link": "https://meli.la/29x2uWb",
-      "data": "2026-12-03T14:21:12+00:00",
-      "precoDe": 1120,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 61,79 sem juros",
-      "imagem": "assets/img/ofertas/tg-1417.jpg"
-    },
-    {
-      "id": "tg-1416",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relogio Mondaine Masculino 32851g0mvna2 Automático Prateado Prateado Azul",
-      "preco": 769,
-      "link": "https://meli.la/29SxmPY",
-      "data": "2026-12-03T14:04:09+00:00",
-      "precoDe": 1329,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 80,90 sem juros",
-      "imagem": "assets/img/ofertas/tg-1416.jpg"
-    },
-    {
-      "id": "tg-1415",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Solartech MBSSC274 P1SX Cronógrafo em Aço inoxidável Panda 43MM",
-      "preco": 898,
-      "link": "https://meli.la/2p1pSBu",
-      "data": "2026-12-03T13:58:11+00:00",
-      "precoDe": 1535,
-      "parcelas": "10x de R$ 89,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1415.jpg"
-    },
-    {
-      "id": "tg-1414",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Orient Tank Eternal Gbsc0003 P3px Preto Prateado",
-      "preco": 918,
-      "link": "https://meli.la/23sXgG3",
-      "data": "2026-12-03T13:48:14+00:00",
-      "precoDe": 1197,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 95,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1414.jpg"
-    },
-    {
-      "id": "tg-1413",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Casio MDV de Mergulho em Aço Inoxidável com Bisel Azul e Vermelho",
-      "preco": 495,
-      "link": "https://meli.la/1Vef6Am",
-      "data": "2026-12-03T13:33:12+00:00",
-      "precoDe": 699,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 53,50 sem juros",
-      "imagem": "assets/img/ofertas/tg-1413.jpg"
-    },
-    {
-      "id": "tg-1412",
-      "loja": "mercadolivre",
-      "titulo": "REF: RELOGIO ORIENT MASCULINO ANALOGICO PRATEADO MBSS1155A D2SX",
-      "preco": 100,
-      "link": "https://meli.la/2otwgs4",
-      "data": "2026-12-03T13:27:14+00:00",
-      "precoDe": 399,
-      "cupom": "CYBERMODA",
-      "parcelas": "6x de R$ 49,83 sem juros",
-      "imagem": "assets/img/ofertas/tg-1412.jpg"
-    },
-    {
-      "id": "tg-1411",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Masculino Analógico de Aço Inoxidável Prateado",
-      "preco": 433.8,
-      "link": "https://meli.la/1guEZtL",
-      "data": "2026-12-03T13:17:24+00:00",
-      "precoDe": 482,
-      "cupom": "IKMELI",
-      "imagem": "assets/img/ofertas/tg-1411.jpg"
-    },
-    {
-      "id": "tg-1410",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Masculino Eternal Tank Saphire Gbsc1013 B3px",
-      "preco": 818,
-      "link": "https://meli.la/1akgNv3",
-      "data": "2026-12-03T13:00:16+00:00",
-      "precoDe": 1114,
-      "cupom": "IKMELI",
-      "parcelas": "10x de R$ 85,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-1410.jpg"
+      "asin": "B0HNWX14YX",
+      "imagem": "assets/img/ofertas/tg-1441.jpg"
     },
     {
       "id": "tg-1404",
