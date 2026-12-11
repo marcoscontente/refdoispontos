@@ -1,0 +1,61 @@
+/* Componente "Ofertas recentes": filtro por loja + aviso de associado + lista de cartões com rolagem.
+   O mesmo HTML (scripts/ofertas.mjs) e o mesmo CSS na home, em /promos e em doações.
+   Classes com prefixo of- para não se misturar com style.css e promos.css.
+   Cada página só ajusta as três cores do entorno (o fundo é dela):
+     --of-tinta  texto e borda do filtro, aviso e dica
+     --of-borda  borda da caixa da lista
+     --of-ativo  texto do botão escolhido do filtro (fica sobre --of-tinta) */
+/* :where() deixa os valores padrão sem peso: a cor que a página definir sempre vale,
+   não importa a ordem em que os CSS carregam. */
+:where(.ofertas-lista){--of-tinta:#123536;--of-borda:rgba(18,53,54,.18);--of-ativo:#FFFFFF}
+.ofertas-lista{
+  --of-display:'Archivo Black','Arial Black',sans-serif;--of-texto:'Montserrat',system-ui,sans-serif;
+  font-family:var(--of-texto)}
+
+/* Filtro por loja (troca em assets/js/ofertas.js) */
+.of-filtro{display:flex;width:max-content;max-width:100%;margin:0 0 14px;overflow-x:auto;scrollbar-width:none;
+  border:1px solid var(--of-tinta);border-radius:2px}
+.of-filtro[hidden]{display:none}
+.of-filtro button{appearance:none;flex:none;border:0;margin:0;padding:0 14px;min-height:40px;background:transparent;
+  color:var(--of-tinta);font:600 11px/1 var(--of-texto);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;cursor:pointer}
+.of-filtro button[aria-selected="true"]{background:var(--of-tinta);color:var(--of-ativo)}
+.of-filtro button:focus-visible{outline:3px solid var(--of-tinta);outline-offset:2px}
+
+.of-aviso,.of-dica{margin:0 0 6px;color:var(--of-tinta);font:600 11px/1.5 var(--of-texto);letter-spacing:.12em;text-transform:uppercase}
+.of-dica{opacity:.7}
+.of-aviso:last-of-type{margin-bottom:16px}
+
+/* Lista: N cartões visíveis (data-visiveis), o resto rola dentro da caixa */
+.of-trilho{display:grid;gap:8px;padding:8px;border:1px solid var(--of-borda);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.of-trilho:focus-visible{outline:3px solid var(--of-tinta);outline-offset:3px}
+.of-trilho>[hidden]{display:none!important}
+
+/* Cartão: 16px nos quatro lados e altura pelo conteúdo, então preço "de", "Apareceu por" e o valor sempre aparecem */
+.of-cartao{display:grid;grid-template-columns:44% 1fr;gap:16px;align-items:center;padding:16px;
+  background:#FFFFFF;border:1px solid rgba(18,53,54,.18);color:#242424;text-decoration:none}
+.of-cartao:active{transform:scale(.99)}
+.of-foto{position:relative;aspect-ratio:1/1;background:#FFFFFF;display:grid;place-items:center;overflow:hidden}
+.of-foto img{width:100%;height:100%;object-fit:contain}
+.of-selo{position:absolute;top:0;left:0;background:#893126;color:#FFFFFF;font:13px/1.2 var(--of-display);padding:4px 7px}
+.of-texto{display:block;min-width:0}
+.of-loja,.of-por{display:block;font:600 10px/1.5 var(--of-texto);text-transform:uppercase;white-space:nowrap}
+.of-loja{color:#123536;letter-spacing:.06em;overflow:hidden;text-overflow:ellipsis}
+.of-titulo{margin:4px 0 8px;font-size:15px;font-weight:800;line-height:1.25;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.of-de{display:block;font-size:13px;text-decoration:line-through;opacity:.7;margin-bottom:6px;white-space:nowrap}
+.of-por{color:#893126;letter-spacing:.08em}
+.of-preco{display:block;font:clamp(17px,5.4vw,22px)/1.1 var(--of-display);white-space:nowrap;color:#893126}
+
+/* Último cartão da lista: leva para a página de ofertas ou para o grupo */
+.of-cartao.of-fim{display:flex;flex-direction:column;justify-content:center;padding:20px;background:#123536;border-color:#123536;color:#FFFFFF}
+.of-fim strong{font:22px/1 var(--of-display);font-weight:400;text-transform:uppercase;margin-bottom:12px}
+.of-fim span{font:600 11px/1.4 var(--of-texto);letter-spacing:.12em;text-transform:uppercase}
+
+@media (min-width:768px){
+  .of-trilho{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px}
+  .of-preco{font-size:22px}
+  .of-cartao.of-fim{grid-column:1/-1}
+}
+@media (min-width:1100px){
+  .of-trilho{grid-template-columns:repeat(3,minmax(0,1fr))}
+}

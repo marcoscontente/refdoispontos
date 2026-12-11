@@ -146,30 +146,7 @@ function montarGrupos(grupos, acao) {
   );
 }
 
-// "2026-11-15T17:36:27+00:00" → hoje / ontem / há N dias, no horário de quem abre a página.
-function quando(iso) {
-  const dias = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date(iso).setHours(0, 0, 0, 0)) / 864e5);
-  return dias <= 0 ? 'hoje' : dias === 1 ? 'ontem' : `há ${dias} dias`;
-}
-
-// Ofertas (já no HTML, com o filtro por loja em filtro-lojas.js): data relativa e,
-// na Amazon, registro no Pixel no clique, sem trocar o link.
-function prepararOfertas() {
-  document.querySelectorAll('#ofertas time[datetime]').forEach((t) => { t.textContent = quando(t.dateTime); });
-  document.querySelectorAll('#ofertas a[data-loja="amazon"]').forEach((a) => {
-    a.addEventListener('click', () => {
-      if (window.REF && window.REF.evento) {
-        window.REF.evento('ViewContent', {
-          content_category: 'amazon', content_ids: [a.dataset.id],
-          content_name: a.querySelector('.titulo')?.textContent || '',
-        });
-      }
-    });
-  });
-}
-
 async function iniciar() {
-  prepararOfertas();
   // Cada bloco é independente: um JSON com erro não derruba os outros.
   const [site, grupos, acao] = await Promise.allSettled(
     ['site', 'grupos', 'acao'].map(carregar));

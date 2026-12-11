@@ -33,8 +33,8 @@
   window.addEventListener('resize', ajustarTitulo);
 
   // O relógio do anúncio sobe para o topo: utm_content=REF_OM1v2_... casa com o código "om1".
-  const lista = document.getElementById('cards');
-  if (utm) {
+  const lista = document.getElementById('cards'); // só nos cartões fixos da campanha
+  if (utm && lista) {
     const partes = utm.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
     const doAnuncio = [...lista.children].find((c) =>
       (c.dataset.anuncios || '').split(' ').filter(Boolean)
@@ -42,25 +42,9 @@
     if (doAnuncio) lista.prepend(doAnuncio);
   }
 
-  // Lista de ofertas recentes: os cartões já vêm escritos no HTML por scripts/gerar-campanhas.mjs
-  // (Amazon com link direto e a tag da REF:; Mercado Livre abrindo a página da oferta).
-  // Aqui só a data relativa e os parâmetros do anúncio (filtro e caixa com rolagem: filtro-lojas.js).
-  const quando = (iso) => {
-    const dias = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date(iso).setHours(0, 0, 0, 0)) / 864e5);
-    return dias <= 0 ? 'hoje' : dias === 1 ? 'ontem' : `há ${dias} dias`;
-  };
-  document.querySelectorAll('.card.oferta time[datetime]').forEach((t) => { t.textContent = quando(t.dateTime); });
+  // Lista de ofertas recentes: tudo em assets/js/ofertas.js (componente igual ao da home).
 
-  // Os parâmetros do anúncio seguem para a página da oferta (só links internos; o da Amazon não muda).
-  const utms = new URLSearchParams();
-  new URLSearchParams(location.search).forEach((v, k) => { if (k.startsWith('utm_')) utms.set(k, v); });
-  if ([...utms].length) {
-    document.querySelectorAll('.card.oferta[href*="promos/oferta/"]').forEach((a) => {
-      a.href += `&${utms}`;
-    });
-  }
-
-  // Clique na oferta da Amazon: registra no Pixel sem trocar o link nem segurar a navegação.
+  // Cartão fixo da campanha com link da Amazon: registra no Pixel sem trocar o link nem segurar a navegação.
   document.querySelectorAll('a.card[data-loja="amazon"]').forEach((a) => {
     a.addEventListener('click', () => {
       const dados = { content_category: 'amazon', content_name: a.querySelector('.model')?.textContent || '' };

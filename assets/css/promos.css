@@ -155,19 +155,11 @@ body{padding-bottom:150px}
 body .hero .cta:not(.tg),body .sticky .cta:not(.tg){background:#25D366;color:#06301F;box-shadow:0 10px 24px rgba(37,211,102,.22)}
 body .hero .cta.tg,body .sticky .cta.tg{color:#04263A}
 
-/* Lista de ofertas recentes: 6 cartões visíveis, o resto rola dentro da caixa (altura definida em promos.js) */
+/* Ofertas recentes: componente de assets/css/ofertas.css (o mesmo da home); aqui só as cores do entorno */
+.ofertas-lista{--of-tinta:var(--paper);--of-borda:var(--line);--of-ativo:var(--bg)}
 .dica{margin:-8px 0 14px}
-.cards.rolagem{position:relative;overflow-y:auto;-webkit-overflow-scrolling:touch;
-  border:1px solid var(--line);border-radius:22px;padding:8px;gap:8px}
 a.card{color:inherit;text-decoration:none}
 a.card:active{transform:scale(.99)}
-.card.oferta{height:204px}
-.card.oferta .shot{background:#fff;aspect-ratio:1/1}
-.card.oferta .shot img{filter:none}
-.card.oferta .model{font-family:var(--text);font-weight:700;font-size:15px;line-height:1.25;
-  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.card.oferta .de{font-size:13px;color:var(--paper-dim);text-decoration:line-through;margin-bottom:6px}
-.card.oferta .price{font-size:26px}
 
 /* Página de uma oferta (/promos/oferta/?id=...) */
 .item{padding:8px 0 28px}
@@ -211,7 +203,6 @@ a.card:active{transform:scale(.99)}
   .theme-blackfriday .selo{right:28px;top:28px;width:108px;height:108px;font-size:15px}
 
   .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .cards.rolagem{padding:12px;gap:12px}
   .steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
   .trust{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px}
   .trust li{font-size:16px}
@@ -308,13 +299,3 @@ legend .opcional{font-size:12px}
 @media (min-width:768px){ .form{padding:30px 30px 26px} }
 .aviso-amazon{margin:0 0 14px}
 
-/* Filtro por loja das ofertas (troca em filtro-lojas.js) e o aviso de associado da loja escolhida */
-.filtro-lojas{display:flex;gap:6px;margin:4px 0 12px;overflow-x:auto;scrollbar-width:none}
-.filtro-lojas[hidden]{display:none}
-.filtro-lojas button{appearance:none;flex:none;font:inherit;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
-  padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--paper-dim);cursor:pointer;transition:background .15s,color .15s}
-.filtro-lojas button:hover{color:var(--paper)}
-.filtro-lojas button[aria-selected="true"]{background:var(--paper);border-color:var(--paper);color:var(--bg)}
-.filtro-lojas button:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
-.aviso-loja{font-size:12px;color:var(--paper-dim);font-style:italic;margin:0 0 6px}
-.cards>[hidden]{display:none!important}

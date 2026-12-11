@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { barra, PAGINAS_A_MAO } from './barra.mjs';
 import { linkAmazon } from './amazon.mjs';
+import { listaOfertas, AVISO_AMAZON, REL_AMAZON } from './ofertas.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DOMINIO = 'https://refdoispontos.com';
@@ -19,16 +20,6 @@ const FONTES = {
 const WHATSAPP = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.9 9.9 0 0 0 12.04 2zm5.8 14.13c-.24.68-1.4 1.3-1.94 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2.01.89 2.16.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.58 1.97 1.09.97 2 1.27 2.29 1.42.29.14.46.12.63-.07.17-.2.72-.84.92-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>';
 
 const TELEGRAM = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>';
-
-const LOJAS = { amazon: 'Amazon', mercadolivre: 'Mercado Livre' };
-
-// Aviso obrigatório do Amazon Associados, igual em todas as páginas (não alterar o texto).
-const AVISO_AMAZON = 'Como Associado da Amazon, a REF: ganha com compras qualificadas.';
-// Aviso de cada loja no filtro de ofertas. Loja nova: entra em LOJAS e aqui (com "da"/"do").
-const ASSOCIADO = { amazon: 'da Amazon', mercadolivre: 'do Mercado Livre' };
-const avisoLoja = (loja) => (loja === 'amazon' ? AVISO_AMAZON
-  : `Como Associado ${ASSOCIADO[loja] || LOJAS[loja] || loja}, a REF: ganha com compras qualificadas.`);
-const REL_AMAZON = 'target="_blank" rel="sponsored nofollow noopener"';
 
 const e = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -50,84 +41,16 @@ function cartao(item, i, raiz) {
       ${fecha}`;
 }
 
-// ---- Ofertas lidas do canal (data/ofertas.json), escritas no HTML ----
-
-const real = (n) => n.toLocaleString('pt-BR', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
-const diaMes = (iso) => new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: '2-digit', timeZone: 'America/Sao_Paulo' }).format(new Date(iso));
-// A data vai pronta (23/11); promos.js e app.js trocam por "hoje", "ontem", "há N dias".
-const quando = (o) => `<time datetime="${e(o.data)}">${diaMes(o.data)}</time>`;
-
-// Ofertas que podem entrar no site, da mais nova para a mais antiga.
-// Amazon só com ASIN: sem ele não há como escrever o link com a tag, então o card não entra.
-function ofertasValidas(dados, loja) {
-  return (dados?.ofertas || [])
-    .filter((o) => !o.exemplo && o.imagem && (!loja || o.loja === loja))
-    .filter((o) => o.loja !== 'amazon' || /^[A-Z0-9]{10}$/.test(o.asin || ''))
-    .sort((a, b) => (a.data < b.data ? 1 : -1));
-}
-
-// Ofertas separadas por loja, cada uma da mais nova para a mais antiga (até "quantas" por loja).
-// Ordem do filtro: Amazon, Mercado Livre e depois as lojas novas.
-function ofertasPorLoja(dados, quantas) {
-  const porLoja = {};
-  for (const o of ofertasValidas(dados)) (porLoja[o.loja] ||= []).push(o);
-  return [...new Set(['amazon', 'mercadolivre', ...Object.keys(porLoja)])]
-    .filter((l) => porLoja[l]?.length)
-    .map((loja) => ({ loja, ofertas: porLoja[loja].slice(0, quantas) }));
-}
-
-// Botões do filtro (Amazon / Mercado Livre / …) e o aviso da loja escolhida.
-// A troca é feita por assets/js/filtro-lojas.js; sem JavaScript fica a primeira loja.
-function filtroLojas(grupos, alvo) {
-  if (!grupos.length) return '';
-  const botoes = grupos.map(({ loja }, i) =>
-    `<button type="button" role="tab" data-loja="${e(loja)}" data-aviso="${e(avisoLoja(loja))}" aria-selected="${i === 0}">${e(LOJAS[loja] || loja)}</button>`).join('');
-  return `<div class="filtro-lojas" role="tablist" aria-label="Loja" data-alvo="${alvo}"${grupos.length < 2 ? ' hidden' : ''}>${botoes}</div>
-        <p class="aviso-loja" id="aviso-loja" aria-live="polite">${e(avisoLoja(grupos[0].loja))}</p>`;
-}
-
-// Destino do cartão: Amazon direto na loja (com a tag); Mercado Livre segue para a página da oferta.
-function destinoOferta(o, raiz, extra = '') {
-  if (o.loja === 'amazon') return `href="${linkAmazon(o.asin)}" ${REL_AMAZON}`;
-  return `href="${raiz}promos/oferta/?id=${encodeURIComponent(o.id)}${extra}"`;
-}
-
-function cartaoOferta(o, raiz, oculto = false) {
-  return `      <a class="card oferta" ${destinoOferta(o, raiz)} data-loja="${e(o.loja)}" data-id="${e(o.id)}"${oculto ? ' hidden' : ''}>
-        <div class="shot"><img class="fit" src="${raiz}${e(o.imagem)}" alt="" loading="lazy"></div>
-        <div>
-          <div class="micro brand">${LOJAS[o.loja] || e(o.loja)} · ${quando(o)}</div>
-          <div class="model">${e(o.titulo)}</div>${o.precoDe > o.preco ? `
-          <div class="de">de R$ ${real(o.precoDe)}</div>` : ''}
-          <span class="tag">APARECEU POR</span>
-          <div class="price"><small>R$</small>${real(o.preco)}</div>
-        </div>
-      </a>`;
-}
-
-// Bloco "Ofertas recentes" da home (index.html, entre <!-- ofertas --> e <!-- /ofertas -->),
-// com o filtro por loja. A Amazon vai com o link direto e a tag da REF: escritos aqui no HTML.
+// Home: título da seção + o componente de ofertas.
 function blocoOfertasHome(dados) {
-  const brl = (n) => `R$ ${n.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-  const grupos = ofertasPorLoja(dados, 30);
-  const cartoes = grupos.flatMap(({ loja, ofertas }, g) => ofertas.map((o) => {
-    const pct = o.precoDe > o.preco ? Math.round((1 - o.preco / o.precoDe) * 100) : 0;
-    return `          <a class="oferta" ${destinoOferta(o, '', '&de=home')} data-loja="${e(loja)}" data-id="${e(o.id)}"${g ? ' hidden' : ''}>
-            <span class="foto"><img src="${e(o.imagem)}" alt="" loading="lazy">${pct > 0 ? `<span class="selo">-${pct}%</span>` : ''}</span>
-            <span class="texto"><span class="micro loja">${e(LOJAS[loja] || loja)} · ${quando(o)}</span><span class="titulo">${e(o.titulo)}</span>${o.precoDe > o.preco ? `<span class="preco-de">de ${brl(o.precoDe)}</span>` : ''}<span class="micro por">Apareceu por</span><span class="preco">${brl(o.preco)}</span></span>
-          </a>`;
-  }));
   return `      <section class="ofertas" id="ofertas" aria-labelledby="ofertas-titulo">
         <div class="cabeca">
           <h2 class="display-2" id="ofertas-titulo">Ofertas<br>recentes</h2>
         </div>
-        ${filtroLojas(grupos, 'trilho')}
-        <div class="trilho" id="trilho" tabindex="0" aria-label="Ofertas, role a lista" data-visiveis="6">
-${cartoes.join('\n')}${cartoes.length ? '\n' : ''}          <a class="oferta fim" href="promos/">
-            <strong>Ver todos os achados</strong>
-            <span class="micro">Abrir a página REF: PROMOS →</span>
-          </a>
-        </div>
+        ${listaOfertas(dados, {
+          raiz: '', id: 'trilho', extra: '&de=home', minimo: 1,
+          fim: { titulo: 'Ver todos os achados', texto: 'Abrir a página REF: PROMOS →', href: 'promos/' },
+        })}
       </section>`;
 }
 
@@ -195,16 +118,16 @@ function pagina(c, dados) {
     : '';
   // Página com ofertas recentes: as últimas do canal vão escritas no HTML (lista com rolagem).
   // Com menos de 3, ficam os cartões fixos da campanha.
-  const grupos = c.ofertas ? ofertasPorLoja(dados, Number(c.ofertas)) : [];
-  const usarOfertas = grupos.reduce((n, g) => n + g.ofertas.length, 0) >= 3;
-  const cartoes = usarOfertas
-    ? grupos.flatMap(({ ofertas }, g) => ofertas.map((o) => cartaoOferta(o, raiz, g > 0))).join('\n')
-    : c.itens.map((it, i) => cartao(it, i, raiz)).join('\n');
-  const topoLista = usarOfertas
-    ? `${filtroLojas(grupos, 'cards')}
-    <p class="micro dica" id="dica">Role a lista e toque para ver</p>`
-    : `<p class="disclaimer aviso-amazon">${AVISO_AMAZON}</p>
-    <p class="micro dica" id="dica" hidden></p>`;
+  // Página com ofertas recentes: o componente de ofertas (scripts/ofertas.mjs), igual ao da home.
+  // Com menos de 3 ofertas, ficam os cartões fixos da campanha.
+  const ofertasHtml = c.ofertas ? listaOfertas(dados, {
+    raiz, id: 'ofertas-lista', quantas: Number(c.ofertas), dica: true,
+    fim: { titulo: 'As próximas chegam no grupo', texto: 'Entrar no REF: PROMOS →', href: `${raiz}g/promos/?o=campanha` },
+  }) : '';
+  const listaAchados = ofertasHtml || `<p class="disclaimer aviso-amazon">${AVISO_AMAZON}</p>
+    <div class="cards" id="cards">
+${c.itens.map((it, i) => cartao(it, i, raiz)).join('\n')}
+    </div>`;
   const selo = c.selo?.length ? `\n    <div class="selo">${c.selo.map(e).join('<br>')}</div>` : '';
 
   return `<!doctype html>
@@ -229,6 +152,7 @@ function pagina(c, dados) {
 <link href="https://fonts.googleapis.com/css2?${fontes}&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${raiz}assets/css/promos.css">
 <link rel="stylesheet" href="${raiz}assets/css/barra.css">
+<link rel="stylesheet" href="${raiz}assets/css/ofertas.css">
 <link rel="preload" as="image" href="${raiz}${e(c.itens[0].imagem)}">
 <script src="${raiz}assets/js/pixel.js"></script>
 </head>
@@ -248,12 +172,9 @@ ${barra(raiz, 'promos')}
   </div>
 
   <section id="achados">
-    <div class="micro">${c.ofertas ? 'Direto do grupo' : 'Prova, não promessa'}</div>
-    <h2>${c.ofertas ? 'Últimos achados<br>do grupo' : 'Achados que já<br>passaram pelo grupo'}</h2>
-    ${topoLista}
-    <div class="cards${usarOfertas ? ' rolagem' : ''}" id="cards"${usarOfertas ? ' data-visiveis="6"' : ''}>
-${cartoes}
-    </div>
+    <div class="micro">${ofertasHtml ? 'Direto do grupo' : 'Prova, não promessa'}</div>
+    <h2>${ofertasHtml ? 'Últimos achados<br>do grupo' : 'Achados que já<br>passaram pelo grupo'}</h2>
+    ${listaAchados}
     <p class="disclaimer">Valores de ofertas já publicadas no grupo. Preço, estoque e cupons mudam a qualquer momento.</p>
   </section>
 
@@ -300,7 +221,7 @@ ${cartoes}
 </div>
 
 <script src="${raiz}assets/js/grupos.js"></script>
-<script src="${raiz}assets/js/filtro-lojas.js"></script>
+<script src="${raiz}assets/js/ofertas.js"></script>
 <script src="${raiz}assets/js/promos.js"></script>
 </body>
 </html>
@@ -354,16 +275,10 @@ for (const p of PAGINAS_A_MAO) {
   const caminho = join(RAIZ, 'doacoes/index.html');
   const html = await readFile(caminho, 'utf8');
   if (!html.includes('<!-- achados -->')) throw new Error('doacoes/index.html sem os marcadores <!-- achados -->');
-  const grupos = ofertasPorLoja(ofertas, 30);
-  const bloco = grupos.reduce((n, g) => n + g.ofertas.length, 0) >= 3
-    ? `    ${filtroLojas(grupos, 'cards')}
-    <p class="micro dica" id="dica">Role a lista e toque para ver</p>
-    <div class="cards rolagem" id="cards" data-visiveis="6">
-${grupos.flatMap(({ ofertas: lista }, g) => lista.map((o) => cartaoOferta(o, '../', g > 0))).join('\n')}
-    </div>`
-    : `    <p class="disclaimer aviso-amazon">${AVISO_AMAZON}</p>
-    <p class="micro dica" id="dica" hidden></p>
-    <div class="cards" id="cards"></div>`;
+  const bloco = listaOfertas(ofertas, {
+    raiz: '../', id: 'ofertas-lista', dica: true,
+    fim: { titulo: 'As próximas chegam no grupo', texto: 'Entrar no REF: PROMOS →', href: '../g/promos/' },
+  }) || `<p class="disclaimer aviso-amazon">${AVISO_AMAZON}</p>`;
   const novo = html.replace(/<!-- achados -->[\s\S]*?<!-- \/achados -->/, () => `<!-- achados -->\n${bloco}\n<!-- /achados -->`);
   if (novo !== html) await writeFile(caminho, novo);
   console.log('doacoes/index.html (achados)');
