@@ -1,7 +1,5 @@
 // REF: mobile page. Todo o conteúdo vem de data/*.json — edite lá, não aqui.
 
-const BRL = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
-const LOJAS = { amazon: 'Amazon', mercadolivre: 'Mercado Livre' };
 const $ = (id) => document.getElementById(id);
 
 function el(tag, attrs = {}, ...filhos) {
@@ -154,87 +152,11 @@ function quando(iso) {
   return dias <= 0 ? 'hoje' : dias === 1 ? 'ontem' : `há ${dias} dias`;
 }
 
-// Cada cartão abre a página da oferta (promos/oferta/), que leva para os grupos.
-function cartaoOferta(o) {
-  const foto = el('span', { class: 'foto' },
-    o.imagem
-      ? el('img', { src: o.imagem, alt: '', loading: 'lazy' })
-      : el('span', { class: 'micro vazio' }, 'Foto'));
-  if (o.precoDe > o.preco) {
-    const pct = Math.round((1 - o.preco / o.precoDe) * 100);
-    foto.append(el('span', { class: 'selo' }, `-${pct}%`));
-  }
-  if (o.exemplo) foto.append(el('span', { class: 'micro exemplo' }, 'Exemplo'));
-
-  const destino = o.exemplo ? 'g/promos/' : `promos/oferta/?id=${encodeURIComponent(o.id)}&de=home`;
-  return el('a', { class: 'oferta', href: destino },
-    foto,
-    el('span', { class: 'texto' },
-      el('span', { class: 'micro loja' }, `${LOJAS[o.loja] || o.loja} · ${quando(o.data)}`),
-      el('span', { class: 'titulo' }, o.titulo),
-      o.precoDe > o.preco ? el('span', { class: 'preco-de' }, `de ${BRL.format(o.precoDe)}`) : null,
-      el('span', { class: 'micro por' }, 'Apareceu por'),
-      el('span', { class: 'preco' }, BRL.format(o.preco))));
-}
-
-const OFERTAS_POR_LOJA = 30; // quantas entram na lista de cada loja
-const OFERTAS_VISIVEIS = 6;  // quantas cabem na caixa sem rolar
-
-function montarOfertas(dados) {
-  const porLoja = {};
-  [...dados.ofertas]
-    .sort((a, b) => (a.data < b.data ? 1 : -1))
-    .forEach((o) => {
-      (porLoja[o.loja] ||= []);
-      if (porLoja[o.loja].length < OFERTAS_POR_LOJA) porLoja[o.loja].push(o);
-    });
-
-  // A Amazon tem o próprio bloco, escrito no HTML com o link direto (scripts/gerar-campanhas.mjs):
-  // link da Amazon montado aqui pelo JavaScript não conta para o Amazon Associados.
-  const lojas = Object.keys(LOJAS).filter((l) => l !== 'amazon' && porLoja[l]?.length);
-  if (!lojas.length) return;
-
-  const trilho = $('trilho');
-  const abas = $('abas');
-
-  // A caixa mostra 6 cartões inteiros; os outros rolam dentro dela.
-  function ajustarCaixa() {
-    const setimo = trilho.children[OFERTAS_VISIVEIS];
-    if (!setimo) { trilho.style.maxHeight = ''; return; }
-    const estilo = getComputedStyle(trilho);
-    trilho.style.maxHeight =
-      `${setimo.offsetTop - trilho.children[0].offsetTop - (parseFloat(estilo.rowGap) || 0) + 2 * parseFloat(estilo.paddingTop)}px`;
-  }
-
-  function mostrar(loja) {
-    trilho.replaceChildren(
-      ...porLoja[loja].map(cartaoOferta),
-      el('a', { class: 'oferta fim', href: 'g/promos/' },
-        el('strong', {}, 'Todas as ofertas estão no grupo'),
-        el('span', { class: 'micro' }, 'Entrar no REF:PROMOS →')));
-    trilho.scrollTop = 0;
-    for (const b of abas.children) b.setAttribute('aria-selected', String(b.dataset.loja === loja));
-    ajustarCaixa();
-  }
-
-  abas.replaceChildren(
-    ...lojas.map((l) => {
-      const b = el('button', { type: 'button', role: 'tab', 'data-loja': l }, LOJAS[l]);
-      b.addEventListener('click', () => mostrar(l));
-      return b;
-    })
-  );
-  abas.hidden = lojas.length < 2;
-
-  $('ofertas').hidden = false; // antes de medir: seção escondida não tem altura
-  mostrar(lojas[0]);
-  window.addEventListener('resize', ajustarCaixa);
-}
-
-// Bloco da Amazon (já no HTML): data relativa e registro no Pixel no clique, sem trocar o link.
-function prepararAmazon() {
-  document.querySelectorAll('#ofertas-amazon time[datetime]').forEach((t) => { t.textContent = quando(t.dateTime); });
-  document.querySelectorAll('#ofertas-amazon a[data-loja="amazon"]').forEach((a) => {
+// Ofertas (já no HTML, com o filtro por loja em filtro-lojas.js): data relativa e,
+// na Amazon, registro no Pixel no clique, sem trocar o link.
+function prepararOfertas() {
+  document.querySelectorAll('#ofertas time[datetime]').forEach((t) => { t.textContent = quando(t.dateTime); });
+  document.querySelectorAll('#ofertas a[data-loja="amazon"]').forEach((a) => {
     a.addEventListener('click', () => {
       if (window.REF && window.REF.evento) {
         window.REF.evento('ViewContent', {
@@ -247,18 +169,17 @@ function prepararAmazon() {
 }
 
 async function iniciar() {
-  prepararAmazon();
+  prepararOfertas();
   // Cada bloco é independente: um JSON com erro não derruba os outros.
-  const [site, grupos, acao, ofertas] = await Promise.allSettled(
-    ['site', 'grupos', 'acao', 'ofertas'].map(carregar));
-  const falhas = [site, grupos, acao, ofertas].filter((r) => r.status === 'rejected');
+  const [site, grupos, acao] = await Promise.allSettled(
+    ['site', 'grupos', 'acao'].map(carregar));
+  const falhas = [site, grupos, acao].filter((r) => r.status === 'rejected');
   falhas.forEach((f) => console.error('[REF:]', f.reason));
 
   const acaoDados = acao.status === 'fulfilled' ? acao.value : { ativa: false };
   if (site.status === 'fulfilled') montarSite(site.value);
   montarAcao(acaoDados);
   if (grupos.status === 'fulfilled') montarGrupos(grupos.value, acaoDados);
-  if (ofertas.status === 'fulfilled') montarOfertas(ofertas.value);
 }
 
 iniciar();

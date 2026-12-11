@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:ital,wght@0,500;0,600;0,800;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=65642c94">
+  <link rel="stylesheet" href="assets/css/style.css?v=b11ce896">
   <link rel="stylesheet" href="assets/css/barra.css?v=56892dd6">
   <script src="assets/js/pixel.js?v=f8343567"></script>
 </head>
@@ -60,13 +60,14 @@
         <a class="btn btn-branco" id="acao-botao" href="g/acao/"></a>
       </section>
 
-<!-- amazon -->
-      <section class="ofertas" id="ofertas-amazon" aria-labelledby="amazon-titulo">
+<!-- ofertas -->
+      <section class="ofertas" id="ofertas" aria-labelledby="ofertas-titulo">
         <div class="cabeca">
-          <h2 class="display-2" id="amazon-titulo">Ofertas recentes<br>da Amazon</h2>
+          <h2 class="display-2" id="ofertas-titulo">Ofertas<br>recentes</h2>
         </div>
-        <p class="micro aviso-amazon">Como Associado da Amazon, a REF: ganha com compras qualificadas.</p>
-        <div class="trilho">
+        <div class="filtro-lojas" role="tablist" aria-label="Loja" data-alvo="trilho"><button type="button" role="tab" data-loja="amazon" data-aviso="Como Associado da Amazon, a REF: ganha com compras qualificadas." aria-selected="true">Amazon</button><button type="button" role="tab" data-loja="mercadolivre" data-aviso="Como Associado do Mercado Livre, a REF: ganha com compras qualificadas." aria-selected="false">Mercado Livre</button></div>
+        <p class="aviso-loja" id="aviso-loja" aria-live="polite">Como Associado da Amazon, a REF: ganha com compras qualificadas.</p>
+        <div class="trilho" id="trilho" tabindex="0" aria-label="Ofertas, role a lista" data-visiveis="6">
           <a class="oferta" href="https://www.amazon.com.br/dp/B07WS1NM23?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1773">
             <span class="foto"><img src="assets/img/ofertas/tg-1773.jpg" alt="" loading="lazy"><span class="selo">-40%</span></span>
             <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T20:15:17+00:00">10/12</time></span><span class="titulo">REF: Timex Relógio feminino Weekender de 31 mm</span><span class="preco-de">de R$ 500,59</span><span class="micro por">Apareceu por</span><span class="preco">R$ 299,16</span></span>
@@ -91,21 +92,229 @@
             <span class="foto"><img src="assets/img/ofertas/tg-1762.jpg" alt="" loading="lazy"></span>
             <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T17:45:42+00:00">10/12</time></span><span class="titulo">REF: Corgeut Relógio masculino mecânico automático de luxo 6013-NY, movimento japonês, à prova d'água 100</span><span class="micro por">Apareceu por</span><span class="preco">R$ 699,00</span></span>
           </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B07WSQMBSC?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1761">
+            <span class="foto"><img src="assets/img/ofertas/tg-1761.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T17:13:34+00:00">10/12</time></span><span class="titulo">REF: Bertucci A-1r Field Comfort</span><span class="micro por">Apareceu por</span><span class="preco">R$ 321,79</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B07BHY7X98?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1760">
+            <span class="foto"><img src="assets/img/ofertas/tg-1760.jpg" alt="" loading="lazy"><span class="selo">-13%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T16:42:42+00:00">10/12</time></span><span class="titulo">REF: Timex Relógio casual TW2R70700D7, cinzento, tira</span><span class="preco-de">de R$ 897,13</span><span class="micro por">Apareceu por</span><span class="preco">R$ 776,73</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B09L5B4LB8?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1759">
+            <span class="foto"><img src="assets/img/ofertas/tg-1759.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T16:08:34+00:00">10/12</time></span><span class="titulo">REF: Timex Men's Waterbury Classic Chrono 40mm Stainless Steel Quartz Dress Watch with Leather Strap</span><span class="micro por">Apareceu por</span><span class="preco">R$ 1.171,81</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B000BUYRLC?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1758">
+            <span class="foto"><img src="assets/img/ofertas/tg-1758.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T15:38:17+00:00">10/12</time></span><span class="titulo">REF: Invicta Relógio feminino de aço inoxidável Wildflower Collection</span><span class="micro por">Apareceu por</span><span class="preco">R$ 349,31</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0DJDJBL6R?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1757">
+            <span class="foto"><img src="assets/img/ofertas/tg-1757.jpg" alt="" loading="lazy"><span class="selo">-38%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T15:08:14+00:00">10/12</time></span><span class="titulo">REF: INVICTA Mostrador de ouro dourado de aço inoxidável de 19,50 mm, quartzo PC21J Angel</span><span class="preco-de">de R$ 334,34</span><span class="micro por">Apareceu por</span><span class="preco">R$ 208,52</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0DWGHLLPD?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1756">
+            <span class="foto"><img src="assets/img/ofertas/tg-1756.jpg" alt="" loading="lazy"><span class="selo">-14%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T14:37:44+00:00">10/12</time></span><span class="titulo">REF: Timex Men's Waterbury Classic Chrono 40mm Stainless Steel Quartz Dress Watch with Leather Strap</span><span class="preco-de">de R$ 1.938,91</span><span class="micro por">Apareceu por</span><span class="preco">R$ 1.672,82</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B071RN6K8C?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1755">
+            <span class="foto"><img src="assets/img/ofertas/tg-1755.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T14:07:01+00:00">10/12</time></span><span class="titulo">REF: Timex Relógio masculino Expedition Scout de 40 mm – caixa preta e mostrador</span><span class="micro por">Apareceu por</span><span class="preco">R$ 295,99</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0CK2LVTVK?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1754">
+            <span class="foto"><img src="assets/img/ofertas/tg-1754.jpg" alt="" loading="lazy"><span class="selo">-33%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-10T13:36:27+00:00">10/12</time></span><span class="titulo">REF: Invicta Relógio masculino vintage de 30 mm de couro, preto (modelo: 46857), Preto, Tendência</span><span class="preco-de">de R$ 399,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 265,54</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B071RN6K8C?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1698">
+            <span class="foto"><img src="assets/img/ofertas/tg-1698.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-08T16:57:54+00:00">08/12</time></span><span class="titulo">REF: Timex Relógio masculino Expedition Scout de 40 mm – caixa preta e mostrador</span><span class="micro por">Apareceu por</span><span class="preco">R$ 343,91</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0D73S6HTW?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1693">
+            <span class="foto"><img src="assets/img/ofertas/tg-1693.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-08T16:37:22+00:00">08/12</time></span><span class="titulo">REF: Relógio Masculino Cadola Giulia Calendar | CD-1043-22</span><span class="micro por">Apareceu por</span><span class="preco">R$ 1.190,00</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0DCBZC9CF?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1688">
+            <span class="foto"><img src="assets/img/ofertas/tg-1688.jpg" alt="" loading="lazy"><span class="selo">-8%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-08T16:16:39+00:00">08/12</time></span><span class="titulo">REF: DUXOT Relógio masculino de 40 mm Bastia Automatic Noronha edição limitada com pulseira</span><span class="preco-de">de R$ 1.699,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 1.556,31</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0HNX9Y4B2?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1680">
+            <span class="foto"><img src="assets/img/ofertas/tg-1680.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-08T15:55:13+00:00">08/12</time></span><span class="titulo">REF: BERTUCCI® Relógio de campo - A-1R Field™ - Mostrador preto, pulseira de nylon cáqui</span><span class="micro por">Apareceu por</span><span class="preco">R$ 323,28</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0HNXB8KQJ?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1675">
+            <span class="foto"><img src="assets/img/ofertas/tg-1675.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-08T15:35:17+00:00">08/12</time></span><span class="titulo">REF: Relógio de campo Bertucci - A-1R Field™ - Mostrador preto, pulseira de nylon verde</span><span class="micro por">Apareceu por</span><span class="preco">R$ 273,82</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B00A2EQH2E?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1665">
+            <span class="foto"><img src="assets/img/ofertas/tg-1665.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-08T15:15:19+00:00">08/12</time></span><span class="titulo">REF: Relógio Masculino Digital Casio Multifunção AE1200WH1BVDF - Preto</span><span class="micro por">Apareceu por</span><span class="preco">R$ 217,54</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B00A2EPT8W?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1662">
+            <span class="foto"><img src="assets/img/ofertas/tg-1662.jpg" alt="" loading="lazy"><span class="selo">-15%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-08T14:54:52+00:00">08/12</time></span><span class="titulo">REF: CASIO Relógio digital de quartzo AE-1200WH-1A, Preto/preto, tira</span><span class="preco-de">de R$ 259,90</span><span class="micro por">Apareceu por</span><span class="preco">R$ 222,21</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B00FBO16YE?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1660">
+            <span class="foto"><img src="assets/img/ofertas/tg-1660.jpg" alt="" loading="lazy"><span class="selo">-10%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-08T14:33:12+00:00">08/12</time></span><span class="titulo">REF: Casio Relógio feminino retrô digital dourado tamanho médio LA-680WGA-9DF, Preto, Vestido</span><span class="preco-de">de R$ 309,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 278,08</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0006AAS7E?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1656">
+            <span class="foto"><img src="assets/img/ofertas/tg-1656.jpg" alt="" loading="lazy"><span class="selo">-9%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-08T14:02:11+00:00">08/12</time></span><span class="titulo">REF: Invicta Relógio automático masculino 3044 de aço inoxidável Pro Diver</span><span class="preco-de">de R$ 477,98</span><span class="micro por">Apareceu por</span><span class="preco">R$ 434,98</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0HC41MHQJ?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1625">
+            <span class="foto"><img src="assets/img/ofertas/tg-1625.jpg" alt="" loading="lazy"><span class="selo">-23%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-07T15:28:30+00:00">07/12</time></span><span class="titulo">REF: Relógio Mondaine M1 Cronógrafo 33055g0mvna1 Edição 1954</span><span class="preco-de">de R$ 1.058,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 819,81</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B01L9BVC6Y?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1624">
+            <span class="foto"><img src="assets/img/ofertas/tg-1624.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-07T14:57:43+00:00">07/12</time></span><span class="titulo">REF: Casio Série MRW200H | Relógio analógico masculino | Design esportivo | Resistência à água</span><span class="micro por">Apareceu por</span><span class="preco">R$ 253,90</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B000FGDE70?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1622">
+            <span class="foto"><img src="assets/img/ofertas/tg-1622.jpg" alt="" loading="lazy"><span class="selo">-26%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-07T14:26:55+00:00">07/12</time></span><span class="titulo">REF: Timex Expedition Camper Men's 39 mm Watch</span><span class="preco-de">de R$ 528,27</span><span class="micro por">Apareceu por</span><span class="preco">R$ 390,90</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B00020J1BC?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1619">
+            <span class="foto"><img src="assets/img/ofertas/tg-1619.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-07T13:54:25+00:00">07/12</time></span><span class="titulo">REF: Relógio Masculino Timex Classic, Digital, 34 mm</span><span class="micro por">Apareceu por</span><span class="preco">R$ 299,00</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B0858MRMZV?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1610">
+            <span class="foto"><img src="assets/img/ofertas/tg-1610.jpg" alt="" loading="lazy"><span class="selo">-22%</span></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-07T13:23:31+00:00">07/12</time></span><span class="titulo">REF: Relógio de quartzo Casio com temporizador, para pesca, com pulseira de resina</span><span class="preco-de">de R$ 301,68</span><span class="micro por">Apareceu por</span><span class="preco">R$ 234,90</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B00A2EPT8W?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1601">
+            <span class="foto"><img src="assets/img/ofertas/tg-1601.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-07T12:57:09+00:00">07/12</time></span><span class="titulo">REF: CASIO Relógio digital de quartzo AE-1200WH-1A, Preto/preto, tira</span><span class="micro por">Apareceu por</span><span class="preco">R$ 210,00</span></span>
+          </a>
+          <a class="oferta" href="https://www.amazon.com.br/dp/B00A2EQH2E?tag=refdoispont0c-20" target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-id="tg-1594">
+            <span class="foto"><img src="assets/img/ofertas/tg-1594.jpg" alt="" loading="lazy"></span>
+            <span class="texto"><span class="micro loja">Amazon · <time datetime="2026-12-07T12:37:13+00:00">07/12</time></span><span class="titulo">REF: Relógio Masculino Digital Casio Multifunção AE1200WH1BVDF - Preto</span><span class="micro por">Apareceu por</span><span class="preco">R$ 217,54</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1778&de=home" data-loja="mercadolivre" data-id="tg-1778" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1778.jpg" alt="" loading="lazy"><span class="selo">-36%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T21:36:34+00:00">10/12</time></span><span class="titulo">REF: Relógio Technos Golf Preto Analógico Resistente Água Diâmetro 4.4cm</span><span class="preco-de">de R$ 502,89</span><span class="micro por">Apareceu por</span><span class="preco">R$ 319,90</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1777&de=home" data-loja="mercadolivre" data-id="tg-1777" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1777.jpg" alt="" loading="lazy"><span class="selo">-31%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T21:15:57+00:00">10/12</time></span><span class="titulo">REF: Relógio Timex Masculino Digital Clássic T78587</span><span class="preco-de">de R$ 407,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 279,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1776&de=home" data-loja="mercadolivre" data-id="tg-1776" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1776.jpg" alt="" loading="lazy"><span class="selo">-57%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T20:55:46+00:00">10/12</time></span><span class="titulo">REF: Relógio Mondaine Masculino Prata Fundo Azul Analógico Social E Casual Elegante Moderno Luxo Prova</span><span class="preco-de">de R$ 448,88</span><span class="micro por">Apareceu por</span><span class="preco">R$ 192,90</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1775&de=home" data-loja="mercadolivre" data-id="tg-1775" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1775.jpg" alt="" loading="lazy"><span class="selo">-11%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T20:35:33+00:00">10/12</time></span><span class="titulo">REF: Relógio Technos Skydiver Wt2060am/2v Azul 40mm</span><span class="preco-de">de R$ 798,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 708,10</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1774&de=home" data-loja="mercadolivre" data-id="tg-1774" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1774.jpg" alt="" loading="lazy"><span class="selo">-52%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T20:20:39+00:00">10/12</time></span><span class="titulo">REF: Relógio Masculino Skydiver Technos Wt2050aen/1p 40mm 150m Inox</span><span class="preco-de">de R$ 1.180,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 572,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1772&de=home" data-loja="mercadolivre" data-id="tg-1772" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1772.jpg" alt="" loading="lazy"><span class="selo">-55%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T19:54:25+00:00">10/12</time></span><span class="titulo">REF: Porta Caixa Estojo Para 6 Relógios E 3 Óculos Organizador Preto</span><span class="preco-de">de R$ 169,90</span><span class="micro por">Apareceu por</span><span class="preco">R$ 76,99</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1770&de=home" data-loja="mercadolivre" data-id="tg-1770" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1770.jpg" alt="" loading="lazy"><span class="selo">-47%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T19:33:33+00:00">10/12</time></span><span class="titulo">REF: Kit Relojoeiro 149pcs Ferramentas Reparo Conserto Relógios</span><span class="preco-de">de R$ 138,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 73,62</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1768&de=home" data-loja="mercadolivre" data-id="tg-1768" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1768.jpg" alt="" loading="lazy"><span class="selo">-47%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T19:12:16+00:00">10/12</time></span><span class="titulo">REF: Caixa Maleta Porta Relógios 12 Lugares Couro Sintético Luxo Preto</span><span class="preco-de">de R$ 149,90</span><span class="micro por">Apareceu por</span><span class="preco">R$ 78,86</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1767&de=home" data-loja="mercadolivre" data-id="tg-1767" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1767.jpg" alt="" loading="lazy"><span class="selo">-52%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T18:51:15+00:00">10/12</time></span><span class="titulo">REF: Caixa Maleta Porta Relógio Estojo Organizadora 5 Lugares Preto</span><span class="preco-de">de R$ 119,90</span><span class="micro por">Apareceu por</span><span class="preco">R$ 57,13</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1765&de=home" data-loja="mercadolivre" data-id="tg-1765" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1765.jpg" alt="" loading="lazy"><span class="selo">-41%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T18:31:14+00:00">10/12</time></span><span class="titulo">REF: Relógio Casio MTP-B190D-1BVCF em aço retrô prateado e preto</span><span class="preco-de">de R$ 699,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 414,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1753&de=home" data-loja="mercadolivre" data-id="tg-1753" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1753.jpg" alt="" loading="lazy"><span class="selo">-49%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T13:30:37+00:00">10/12</time></span><span class="titulo">REF: Relógio Technos Masculino Steel 2115mxu/0p Caixa de Aço Prata Mostrador Preto Pulseira de Couro</span><span class="preco-de">de R$ 400,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 205,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1752&de=home" data-loja="mercadolivre" data-id="tg-1752" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1752.jpg" alt="" loading="lazy"><span class="selo">-37%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T13:20:30+00:00">10/12</time></span><span class="titulo">REF: Relógio Champion Masculino Prata Quadrado Grande Cn21345t Correia Prateado Bisel Prateado Fundo Preto</span><span class="preco-de">de R$ 398,90</span><span class="micro por">Apareceu por</span><span class="preco">R$ 250,85</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1751&de=home" data-loja="mercadolivre" data-id="tg-1751" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1751.jpg" alt="" loading="lazy"><span class="selo">-61%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T13:10:15+00:00">10/12</time></span><span class="titulo">REF: Relógio Casio Masculino Analógico Branco Mtp-b195d-7avdf Prateado Branco</span><span class="preco-de">de R$ 1.479,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 569,99</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1750&de=home" data-loja="mercadolivre" data-id="tg-1750" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1750.jpg" alt="" loading="lazy"><span class="selo">-28%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:57:14+00:00">10/12</time></span><span class="titulo">REF: Relógio Mormaii Masculino Militar Bege Nylon Mo2115bq/2x Bege</span><span class="preco-de">de R$ 459,90</span><span class="micro por">Apareceu por</span><span class="preco">R$ 329,90</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1748&de=home" data-loja="mercadolivre" data-id="tg-1748" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1748.jpg" alt="" loading="lazy"><span class="selo">-26%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:49:37+00:00">10/12</time></span><span class="titulo">REF: Relógio Orient Solartech Elite Land Mbscc074 D1dx 39mm Azul Prateado</span><span class="preco-de">de R$ 1.872,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 1.378,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1747&de=home" data-loja="mercadolivre" data-id="tg-1747" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1747.jpg" alt="" loading="lazy"><span class="selo">-25%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:44:29+00:00">10/12</time></span><span class="titulo">REF: Relógio Orient Masculino Automático 3 Estrelas Superior YN6SS041 U1SX Roxo Degradê Aço Inox 39mm</span><span class="preco-de">de R$ 2.497,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 1.878,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1746&de=home" data-loja="mercadolivre" data-id="tg-1746" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1746.jpg" alt="" loading="lazy"><span class="selo">-28%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:39:38+00:00">10/12</time></span><span class="titulo">REF: Relógio Masculino Orient Solartech Neo Sports Exclusivo Couro Legítimo MBSC1052E2NB</span><span class="preco-de">de R$ 1.199,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 862,35</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1745&de=home" data-loja="mercadolivre" data-id="tg-1745" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1745.jpg" alt="" loading="lazy"><span class="selo">-44%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:37:21+00:00">10/12</time></span><span class="titulo">REF: Relógio Seculus Automatico Masculino Azul Claro 44237g0svna6 Prateado Azul-claro Azul Caixa de 42mm</span><span class="preco-de">de R$ 1.598,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 893,30</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1744&de=home" data-loja="mercadolivre" data-id="tg-1744" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1744.jpg" alt="" loading="lazy"><span class="selo">-33%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:29:38+00:00">10/12</time></span><span class="titulo">REF: Relógio Technos Masculino Steel Marrom - 2115ubp/0m</span><span class="preco-de">de R$ 599,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 399,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1743&de=home" data-loja="mercadolivre" data-id="tg-1743" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1743.jpg" alt="" loading="lazy"><span class="selo">-31%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:21:52+00:00">10/12</time></span><span class="titulo">REF: Relógio Orient Solartech MBSSC274 S1SX Cronógrafo em Aço inoxidável Panda 43MM</span><span class="preco-de">de R$ 1.122,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 776,16</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1742&de=home" data-loja="mercadolivre" data-id="tg-1742" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1742.jpg" alt="" loading="lazy"><span class="selo">-42%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:20:40+00:00">10/12</time></span><span class="titulo">REF: Relógio Technos Slim Tank Aço Unissex Gl22bh/1r Prateado Vermelho</span><span class="preco-de">de R$ 1.114,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 649,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1741&de=home" data-loja="mercadolivre" data-id="tg-1741" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1741.jpg" alt="" loading="lazy"><span class="selo">-57%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:18:59+00:00">10/12</time></span><span class="titulo">REF: Relógio Automático Mondaine Couro 99944gpmvkc2 Calendário Marrom-escuro Ocre</span><span class="preco-de">de R$ 1.950,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 842,40</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1740&de=home" data-loja="mercadolivre" data-id="tg-1740" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1740.jpg" alt="" loading="lazy"><span class="selo">-20%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:14:10+00:00">10/12</time></span><span class="titulo">REF: Relógio Masculino Orient Solartech Neosports Mbss1548 D1sx Prateado Azul</span><span class="preco-de">de R$ 647,50</span><span class="micro por">Apareceu por</span><span class="preco">R$ 518,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1739&de=home" data-loja="mercadolivre" data-id="tg-1739" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1739.jpg" alt="" loading="lazy"><span class="selo">-20%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-10T12:13:37+00:00">10/12</time></span><span class="titulo">REF: Relógio Casio MTP-B190D-1BVCF em aço retrô prateado e preto</span><span class="preco-de">de R$ 482,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 383,80</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1737&de=home" data-loja="mercadolivre" data-id="tg-1737" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1737.jpg" alt="" loading="lazy"><span class="selo">-5%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-09T14:50:40+00:00">09/12</time></span><span class="titulo">REF: Relógio Mormaii Masculino Militar Pulseira Nude Mo2115bq/2x Bege Prateado</span><span class="preco-de">de R$ 370,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 350,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1736&de=home" data-loja="mercadolivre" data-id="tg-1736" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1736.jpg" alt="" loading="lazy"><span class="selo">-65%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-09T14:30:13+00:00">09/12</time></span><span class="titulo">REF: Relógio Mormaii Steel Analógico Masculino de Aço Inoxidável Prateado com Fundo Azul</span><span class="preco-de">de R$ 699,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 246,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1735&de=home" data-loja="mercadolivre" data-id="tg-1735" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1735.jpg" alt="" loading="lazy"><span class="selo">-21%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-09T14:15:24+00:00">09/12</time></span><span class="titulo">REF: Relógio Casio Tank Standard Mtp-b215d-1avdf Prateado Preto</span><span class="preco-de">de R$ 749,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 589,00</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1734&de=home" data-loja="mercadolivre" data-id="tg-1734" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1734.jpg" alt="" loading="lazy"><span class="selo">-49%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-09T14:05:23+00:00">09/12</time></span><span class="titulo">REF: Relógio Mormaii Masculino Casual Preto Verde Mopc21jallv/8v</span><span class="preco-de">de R$ 329,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 167,53</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1733&de=home" data-loja="mercadolivre" data-id="tg-1733" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1733.jpg" alt="" loading="lazy"><span class="selo">-13%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-09T14:04:28+00:00">09/12</time></span><span class="titulo">REF: Relógio Technos Classico Executive Quadrado Inox Prateado Prateado Azul-aço</span><span class="preco-de">de R$ 590,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 510,50</span></span>
+          </a>
+          <a class="oferta" href="promos/oferta/?id=tg-1732&de=home" data-loja="mercadolivre" data-id="tg-1732" hidden>
+            <span class="foto"><img src="assets/img/ofertas/tg-1732.jpg" alt="" loading="lazy"><span class="selo">-24%</span></span>
+            <span class="texto"><span class="micro loja">Mercado Livre · <time datetime="2026-12-09T13:53:25+00:00">09/12</time></span><span class="titulo">REF: Relógio Masculino Orient Tank Eternal Gbsc0003 P3px Preto Prateado</span><span class="preco-de">de R$ 1.197,00</span><span class="micro por">Apareceu por</span><span class="preco">R$ 908,00</span></span>
+          </a>
           <a class="oferta fim" href="promos/">
             <strong>Ver todos os achados</strong>
             <span class="micro">Abrir a página REF: PROMOS →</span>
           </a>
         </div>
       </section>
-<!-- /amazon -->
-
-      <section class="ofertas" id="ofertas" hidden aria-labelledby="ofertas-titulo">
-        <div class="cabeca">
-          <h2 class="display-2" id="ofertas-titulo">Ofertas<br>recentes</h2>
-          <div class="abas" id="abas" role="tablist" aria-label="Loja"></div>
-        </div>
-        <div class="trilho" id="trilho" tabindex="0" aria-label="Ofertas, role a lista"></div>
-      </section>
+<!-- /ofertas -->
 
       <section class="grupos" id="grupos" aria-labelledby="grupos-titulo">
         <p class="micro">WhatsApp e Telegram</p>
@@ -139,6 +348,7 @@
     </footer>
 
   </div>
-  <script src="assets/js/app.js?v=74d51da9" defer></script>
+  <script src="assets/js/filtro-lojas.js?v=bfdebc9d" defer></script>
+  <script src="assets/js/app.js?v=2fdc2060" defer></script>
 </body>
 </html>

@@ -307,3 +307,14 @@ legend .opcional{font-size:12px}
 .form .cta.enviar{background:#123536;color:#FAF9F6}
 @media (min-width:768px){ .form{padding:30px 30px 26px} }
 .aviso-amazon{margin:0 0 14px}
+
+/* Filtro por loja das ofertas (troca em filtro-lojas.js) e o aviso de associado da loja escolhida */
+.filtro-lojas{display:flex;gap:6px;margin:4px 0 12px;overflow-x:auto;scrollbar-width:none}
+.filtro-lojas[hidden]{display:none}
+.filtro-lojas button{appearance:none;flex:none;font:inherit;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--paper-dim);cursor:pointer;transition:background .15s,color .15s}
+.filtro-lojas button:hover{color:var(--paper)}
+.filtro-lojas button[aria-selected="true"]{background:var(--paper);border-color:var(--paper);color:var(--bg)}
+.filtro-lojas button:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+.aviso-loja{font-size:12px;color:var(--paper-dim);font-style:italic;margin:0 0 6px}
+.cards>[hidden]{display:none!important}

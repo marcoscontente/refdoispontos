@@ -187,10 +187,20 @@ summary:focus-visible,
   margin-bottom: 20px;
 }
 
-.abas { display: flex; gap: 0; border: 1px solid var(--ref-teal); border-radius: 2px; }
-.abas button { white-space: nowrap; }
+.abas, .filtro-lojas { display: flex; gap: 0; border: 1px solid var(--ref-teal); border-radius: 2px; }
+.abas button, .filtro-lojas button { white-space: nowrap; }
 
-.abas button {
+/* Filtro por loja das ofertas (troca em filtro-lojas.js) e o aviso de associado da loja escolhida */
+.filtro-lojas { width: max-content; max-width: calc(100% - 2 * var(--margem)); margin: 0 var(--margem) 14px; overflow-x: auto; }
+.filtro-lojas[hidden] { display: none; }
+.aviso-loja {
+  padding: 0 var(--margem); margin: 0 0 16px; color: var(--ref-teal);
+  font-family: var(--ref-font-text); font-size: 11px; font-weight: 600;
+  letter-spacing: var(--ref-micro-tracking); text-transform: uppercase;
+}
+.trilho > [hidden] { display: none !important; }
+
+.abas button, .filtro-lojas button {
   appearance: none;
   border: 0;
   margin: 0;
@@ -206,7 +216,7 @@ summary:focus-visible,
   cursor: pointer;
 }
 
-.abas button[aria-selected="true"] { background: var(--ref-teal); color: var(--ref-white); }
+.abas button[aria-selected="true"], .filtro-lojas button[aria-selected="true"] { background: var(--ref-teal); color: var(--ref-white); }
 
 /* Lista de ofertas: 6 cartões visíveis, o resto rola dentro da caixa (altura definida em app.js) */
 .trilho {

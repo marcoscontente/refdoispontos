@@ -44,7 +44,7 @@
 
   // Lista de ofertas recentes: os cartões já vêm escritos no HTML por scripts/gerar-campanhas.mjs
   // (Amazon com link direto e a tag da REF:; Mercado Livre abrindo a página da oferta).
-  // Aqui só a data relativa, os parâmetros do anúncio e a altura da caixa com rolagem.
+  // Aqui só a data relativa e os parâmetros do anúncio (filtro e caixa com rolagem: filtro-lojas.js).
   const quando = (iso) => {
     const dias = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date(iso).setHours(0, 0, 0, 0)) / 864e5);
     return dias <= 0 ? 'hoje' : dias === 1 ? 'ontem' : `há ${dias} dias`;
@@ -69,21 +69,6 @@
       if (window.REF.evento) window.REF.evento('ViewContent', dados);
     });
   });
-
-  if (lista.classList.contains('rolagem')) {
-    // A caixa mostra 6 cartões inteiros; os outros rolam dentro dela.
-    const VISIVEIS = 6;
-    const ajustarCaixa = () => {
-      const setimo = lista.children[VISIVEIS];
-      if (!setimo) { lista.style.maxHeight = ''; return; }
-      const estilo = getComputedStyle(lista);
-      const sobra = parseFloat(estilo.rowGap) || 0;
-      lista.style.maxHeight =
-        `${setimo.offsetTop - lista.children[0].offsetTop - sobra + 2 * parseFloat(estilo.paddingTop)}px`;
-    };
-    ajustarCaixa();
-    window.addEventListener('resize', ajustarCaixa);
-  }
 
   // Foto larga (relógio deitado) aparece inteira; foto que falha vira o nome do modelo.
   document.querySelectorAll('.shot img').forEach((img) => {
