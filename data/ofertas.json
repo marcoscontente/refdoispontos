@@ -3,6 +3,17 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-1817",
+      "loja": "amazon",
+      "titulo": "REF: Invicta Relógio Masculino de Aço Inoxidável 40 mm",
+      "preco": 428.98,
+      "link": "https://link.amazon/B0dT41INi",
+      "data": "2026-12-11T13:40:51+00:00",
+      "parcelas": "8x de R$ 53,64 sem juros",
+      "imagem": "assets/img/ofertas/tg-1817.jpg",
+      "asin": "B0F7WVV48X"
+    },
+    {
       "id": "tg-1816",
       "loja": "mercadolivre",
       "titulo": "REF: Relógio Masculino Orient Solartech ST Elite Sea com Pulseira Prateada e Fundo Off White",
@@ -46,8 +57,8 @@
       "data": "2026-12-11T13:09:12+00:00",
       "precoDe": 477.98,
       "parcelas": "8x de R$ 55,33 sem juros",
-      "imagem": "assets/img/ofertas/tg-1813.jpg",
-      "asin": "B0006AAS7E"
+      "asin": "B0006AAS7E",
+      "imagem": "assets/img/ofertas/tg-1813.jpg"
     },
     {
       "id": "tg-1812",
@@ -237,8 +248,8 @@
       "data": "2026-12-11T12:38:30+00:00",
       "precoDe": 334.34,
       "parcelas": "6x de R$ 33,38 sem juros",
-      "imagem": "assets/img/ofertas/tg-1796.jpg",
-      "asin": "B0DJDJBL6R"
+      "asin": "B0DJDJBL6R",
+      "imagem": "assets/img/ofertas/tg-1796.jpg"
     },
     {
       "id": "tg-1795",
@@ -391,8 +402,8 @@
       "link": "https://link.amazon/B0dNNDpyd",
       "data": "2026-12-11T12:07:26+00:00",
       "parcelas": "6x de R$ 44,29 sem juros",
-      "imagem": "assets/img/ofertas/tg-1781.jpg",
-      "asin": "B0CK2LVTVK"
+      "asin": "B0CK2LVTVK",
+      "imagem": "assets/img/ofertas/tg-1781.jpg"
     },
     {
       "id": "tg-1773",
@@ -692,17 +703,6 @@
       "parcelas": "7x de R$ 55,86 sem juros",
       "asin": "B000FGDE70",
       "imagem": "assets/img/ofertas/tg-1622.jpg"
-    },
-    {
-      "id": "tg-1619",
-      "loja": "amazon",
-      "titulo": "REF: Relógio Masculino Timex Classic, Digital, 34 mm",
-      "preco": 299,
-      "link": "https://link.amazon/B07lUGLF6",
-      "data": "2026-12-07T13:54:25+00:00",
-      "parcelas": "6x de R$ 49,85 sem juros",
-      "imagem": "assets/img/ofertas/tg-1619.jpg",
-      "asin": "B00020J1BC"
     }
   ]
 }
