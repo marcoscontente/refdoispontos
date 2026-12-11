@@ -165,7 +165,7 @@ ${barra(raiz, 'promos')}
   <div class="hero">
     <div class="micro" id="eyebrow">${e(c.chamada)}</div>
     <h1 id="title">${c.linhas.map((l) => `<span>${e(l)}</span>`).join('')}</h1>
-    <p class="lead" id="lead">${e(c.texto)}</p>
+    <p class="lead" id="lead">${e(c.texto).replace(/\n/g, '<br>')}</p>
     ${botao('hero')}
     ${telegram('hero')}
     <p class="cta-note">Você recebe os achados no WhatsApp ou no Telegram e compra direto na Amazon ou no Mercado Livre.</p>${selo}
