@@ -3,6 +3,258 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-1954",
+      "loja": "amazon",
+      "titulo": "REF: Citizen Men's Eco-Drive Weekender Sport Casual",
+      "preco": 2407,
+      "link": "https://link.amazon/B0hAXvDxM",
+      "data": "2026-12-13T20:56:46+00:00",
+      "parcelas": "12x de R$ 200,62 sem juros",
+      "imagem": "assets/img/ofertas/tg-1954.jpg",
+      "asin": "B099SXGTPV"
+    },
+    {
+      "id": "tg-1953",
+      "loja": "amazon",
+      "titulo": "REF: Citizen Relógio masculino Eco-Drive Star Wars Darth Vader banhado a íon preto com pulseira",
+      "preco": 3022.16,
+      "link": "https://link.amazon/B0fjYwFzK",
+      "data": "2026-12-13T20:34:45+00:00",
+      "parcelas": "12x de R$ 251,92 sem juros",
+      "imagem": "assets/img/ofertas/tg-1953.jpg",
+      "asin": "B0C8LM2Z3T"
+    },
+    {
+      "id": "tg-1952",
+      "loja": "amazon",
+      "titulo": "REF: Seiko Relógio masculino SNXG47 5 automático de aço inoxidável com mostrador branco, Branco, Relógio",
+      "preco": 1900,
+      "link": "https://link.amazon/B0b5LUQXx",
+      "data": "2026-12-13T20:14:49+00:00",
+      "parcelas": "12x de R$ 158,37 sem juros",
+      "imagem": "assets/img/ofertas/tg-1952.jpg",
+      "asin": "B00070FHEM"
+    },
+    {
+      "id": "tg-1951",
+      "loja": "amazon",
+      "titulo": "REF: Seiko Relógio masculino com cronógrafo SSB429P1, prata, Prata, pulseira",
+      "preco": 2297,
+      "link": "https://link.amazon/B09t23rMO",
+      "data": "2026-12-13T19:54:54+00:00",
+      "parcelas": "12x de R$ 191,49 sem juros",
+      "imagem": "assets/img/ofertas/tg-1951.jpg",
+      "asin": "B0C788664V"
+    },
+    {
+      "id": "tg-1950",
+      "loja": "amazon",
+      "titulo": "REF: Casio POP Bio-Based Renewable Band LED Backlight Daily Alarm Digital Watch",
+      "preco": 201.2,
+      "link": "https://link.amazon/B04nhkQRC",
+      "data": "2026-12-13T19:33:46+00:00",
+      "precoDe": 284.37,
+      "parcelas": "6x de R$ 33,55 sem juros",
+      "imagem": "assets/img/ofertas/tg-1950.jpg",
+      "asin": "B0C4WGB7QQ"
+    },
+    {
+      "id": "tg-1949",
+      "loja": "amazon",
+      "titulo": "REF: Casio Relógio Masculino AE-1300WH-8AVCF Iluminador Mostrador Digital Quartzo Preto",
+      "preco": 315.06,
+      "link": "https://link.amazon/B02BNq3uN",
+      "data": "2026-12-13T19:13:53+00:00",
+      "parcelas": "6x de R$ 52,51 sem juros",
+      "imagem": "assets/img/ofertas/tg-1949.jpg",
+      "asin": "B00IYUYAFY"
+    },
+    {
+      "id": "tg-1948",
+      "loja": "amazon",
+      "titulo": "REF: Casio WS1600H Series | Men’s Watch | Sports Design | Stopwatch | Countdown Timer",
+      "preco": 262.97,
+      "link": "https://link.amazon/B07UNg975",
+      "data": "2026-12-13T18:53:55+00:00",
+      "precoDe": 289.66,
+      "parcelas": "6x de R$ 43,87 sem juros",
+      "imagem": "assets/img/ofertas/tg-1948.jpg",
+      "asin": "B0C4VSWBHJ"
+    },
+    {
+      "id": "tg-1947",
+      "loja": "amazon",
+      "titulo": "REF: Casio Série MW240 | Relógio masculino de quartzo | 50M WR | Caixa grande",
+      "preco": 255.58,
+      "link": "https://link.amazon/B0aqW7P96",
+      "data": "2026-12-13T18:33:03+00:00",
+      "precoDe": 313.45,
+      "parcelas": "6x de R$ 42,63 sem juros",
+      "imagem": "assets/img/ofertas/tg-1947.jpg",
+      "asin": "B0CRG1NL43"
+    },
+    {
+      "id": "tg-1946",
+      "loja": "amazon",
+      "titulo": "REF: INVICTA Pro Diver Mostrador masculino verde de aço inoxidável de 48 mm, preto, tira",
+      "preco": 297.64,
+      "link": "https://link.amazon/B00KMmwqa",
+      "data": "2026-12-13T18:13:08+00:00",
+      "precoDe": 326.06,
+      "parcelas": "6x de R$ 49,64 sem juros",
+      "imagem": "assets/img/ofertas/tg-1946.jpg",
+      "asin": "B0CV2V1CSP"
+    },
+    {
+      "id": "tg-1945",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino Expedition Scout de 40 mm – caixa preta e mostrador",
+      "preco": 295.99,
+      "link": "https://link.amazon/B05Kxq705",
+      "data": "2026-12-13T17:53:02+00:00",
+      "parcelas": "6x de R$ 49,34 sem juros",
+      "imagem": "assets/img/ofertas/tg-1945.jpg",
+      "asin": "B071RN6K8C"
+    },
+    {
+      "id": "tg-1944",
+      "loja": "amazon",
+      "titulo": "REF: Casio MRW200H Series | Unisex Analog Watch | 100M WR | Stainless Steel Case",
+      "preco": 223.9,
+      "link": "https://link.amazon/B03CMx2gQ",
+      "data": "2026-12-13T17:32:59+00:00",
+      "precoDe": 243.18,
+      "parcelas": "6x de R$ 37,35 sem juros",
+      "imagem": "assets/img/ofertas/tg-1944.jpg",
+      "asin": "B00BS8U8PU"
+    },
+    {
+      "id": "tg-1943",
+      "loja": "amazon",
+      "titulo": "REF: Casio Relógio digital masculino W59-1V clássico preto, Preto, OneSize, Relógio de quartzo, digital",
+      "preco": 103.49,
+      "link": "https://link.amazon/B07hTnos8",
+      "data": "2026-12-13T17:12:05+00:00",
+      "precoDe": 149,
+      "parcelas": "3x de R$ 34,51 sem juros",
+      "imagem": "assets/img/ofertas/tg-1943.jpg",
+      "asin": "9792252916"
+    },
+    {
+      "id": "tg-1942",
+      "loja": "amazon",
+      "titulo": "REF: Relógio Feminino Digital Casio Vintage",
+      "preco": 177,
+      "link": "https://link.amazon/B0dovTIJI",
+      "data": "2026-12-13T16:51:15+00:00",
+      "precoDe": 199,
+      "parcelas": "5x de R$ 35,40 sem juros",
+      "imagem": "assets/img/ofertas/tg-1942.jpg",
+      "asin": "B008PXXCC2"
+    },
+    {
+      "id": "tg-1941",
+      "loja": "amazon",
+      "titulo": "REF: Casio Relógio analógico masculino vintage clássico de aço inoxidável com mostrador diurno e data",
+      "preco": 499.75,
+      "link": "https://link.amazon/B05jNBJPJ",
+      "data": "2026-12-13T16:31:07+00:00",
+      "parcelas": "9x de R$ 55,59 sem juros",
+      "imagem": "assets/img/ofertas/tg-1941.jpg",
+      "asin": "B00J23ZAEW"
+    },
+    {
+      "id": "tg-1940",
+      "loja": "amazon",
+      "titulo": "REF: Relógio de quartzo Casio com temporizador, para pesca, com pulseira de resina",
+      "preco": 243.04,
+      "link": "https://link.amazon/B0d7q78Mh",
+      "data": "2026-12-13T16:10:00+00:00",
+      "precoDe": 297.58,
+      "parcelas": "6x de R$ 40,54 sem juros",
+      "imagem": "assets/img/ofertas/tg-1940.jpg",
+      "asin": "B0858F5ZPV"
+    },
+    {
+      "id": "tg-1939",
+      "loja": "amazon",
+      "titulo": "REF: Relógio Masculino Cadola Giulia Calendar | CD-1043-22",
+      "preco": 1190,
+      "link": "https://link.amazon/B0elSngPU",
+      "data": "2026-12-13T15:50:00+00:00",
+      "parcelas": "12x de R$ 99,24 sem juros",
+      "imagem": "assets/img/ofertas/tg-1939.jpg",
+      "asin": "B0D73S6HTW"
+    },
+    {
+      "id": "tg-1938",
+      "loja": "amazon",
+      "titulo": "REF: Timex Men's Dress 42mm Watch",
+      "preco": 463.24,
+      "link": "https://link.amazon/B0eF3qBWQ",
+      "data": "2026-12-13T15:28:00+00:00",
+      "parcelas": "9x de R$ 51,48 sem juros",
+      "imagem": "assets/img/ofertas/tg-1938.jpg",
+      "asin": "B0DFQGFZGQ"
+    },
+    {
+      "id": "tg-1937",
+      "loja": "amazon",
+      "titulo": "REF: Timex Expedition Camper Men's 39 mm Watch",
+      "preco": 390.9,
+      "link": "https://link.amazon/B04auosue",
+      "data": "2026-12-13T15:05:25+00:00",
+      "precoDe": 528.27,
+      "parcelas": "7x de R$ 55,86 sem juros",
+      "imagem": "assets/img/ofertas/tg-1937.jpg",
+      "asin": "B000FGDE70"
+    },
+    {
+      "id": "tg-1936",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino Expedition Scout de 40 mm – caixa preta e mostrador",
+      "preco": 295.99,
+      "link": "https://link.amazon/B0a1JS0il",
+      "data": "2026-12-13T14:44:27+00:00",
+      "parcelas": "6x de R$ 49,34 sem juros",
+      "imagem": "assets/img/ofertas/tg-1936.jpg",
+      "asin": "B071RN6K8C"
+    },
+    {
+      "id": "tg-1935",
+      "loja": "amazon",
+      "titulo": "REF: Relógio CASIO masculino couro cronografo BMS-300L-5AVDF",
+      "preco": 999,
+      "link": "https://link.amazon/B040q3MGW",
+      "data": "2026-12-13T14:24:29+00:00",
+      "parcelas": "12x de R$ 83,25 sem juros",
+      "imagem": "assets/img/ofertas/tg-1935.jpg",
+      "asin": "B0GVFGXHDR"
+    },
+    {
+      "id": "tg-1934",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio casual TW2R70700D7, cinzento, tira",
+      "preco": 827.03,
+      "link": "https://link.amazon/B014ehdYz",
+      "data": "2026-12-13T14:04:14+00:00",
+      "precoDe": 897.13,
+      "parcelas": "10x de R$ 82,73 sem juros",
+      "imagem": "assets/img/ofertas/tg-1934.jpg",
+      "asin": "B07BHY7X98"
+    },
+    {
+      "id": "tg-1933",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino Expedition Sierra de quartzo de 40 mm",
+      "preco": 975.21,
+      "link": "https://link.amazon/B0fIVsh2u",
+      "data": "2026-12-13T13:43:28+00:00",
+      "parcelas": "10x de R$ 97,53 sem juros",
+      "imagem": "assets/img/ofertas/tg-1933.jpg",
+      "asin": "B0F2C988QN"
+    },
+    {
       "id": "tg-1932",
       "loja": "amazon",
       "titulo": "REF: Casio Relógio: Prata MTD-135D-2AVDF, Prata",
@@ -10,8 +262,8 @@
       "link": "https://link.amazon/B04n1ooKY",
       "data": "2026-12-12T22:51:31+00:00",
       "parcelas": "11x de R$ 53,40 sem juros",
-      "imagem": "assets/img/ofertas/tg-1932.jpg",
-      "asin": "B0DRPSN7B1"
+      "asin": "B0DRPSN7B1",
+      "imagem": "assets/img/ofertas/tg-1932.jpg"
     },
     {
       "id": "tg-1931",
@@ -21,8 +273,8 @@
       "link": "https://link.amazon/B076KFCMH",
       "data": "2026-12-12T22:20:49+00:00",
       "parcelas": "9x de R$ 53,37 sem juros",
-      "imagem": "assets/img/ofertas/tg-1931.jpg",
-      "asin": "B004FG8BY2"
+      "asin": "B004FG8BY2",
+      "imagem": "assets/img/ofertas/tg-1931.jpg"
     },
     {
       "id": "tg-1930",
@@ -32,8 +284,8 @@
       "link": "https://link.amazon/B0dPUIVCZ",
       "data": "2026-12-12T21:46:39+00:00",
       "parcelas": "8x de R$ 54,52 sem juros",
-      "imagem": "assets/img/ofertas/tg-1930.jpg",
-      "asin": "B0F7WVV48X"
+      "asin": "B0F7WVV48X",
+      "imagem": "assets/img/ofertas/tg-1930.jpg"
     },
     {
       "id": "tg-1929",
@@ -66,8 +318,8 @@
       "link": "https://link.amazon/B06q3zn9g",
       "data": "2026-12-12T21:15:26+00:00",
       "parcelas": "6x de R$ 52,17 sem juros",
-      "imagem": "assets/img/ofertas/tg-1926.jpg",
-      "asin": "B0DFQKD67C"
+      "asin": "B0DFQKD67C",
+      "imagem": "assets/img/ofertas/tg-1926.jpg"
     },
     {
       "id": "tg-1925",
@@ -98,8 +350,8 @@
       "link": "https://link.amazon/B0cNJQgMz",
       "data": "2026-12-12T20:44:27+00:00",
       "parcelas": "10x de R$ 54,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-1923.jpg",
-      "asin": "B079J38TJY"
+      "asin": "B079J38TJY",
+      "imagem": "assets/img/ofertas/tg-1923.jpg"
     },
     {
       "id": "tg-1921",
@@ -109,8 +361,8 @@
       "link": "https://link.amazon/B03sHVIjI",
       "data": "2026-12-12T20:14:27+00:00",
       "parcelas": "9x de R$ 51,67 sem juros",
-      "imagem": "assets/img/ofertas/tg-1921.jpg",
-      "asin": "B000GX8WAG"
+      "asin": "B000GX8WAG",
+      "imagem": "assets/img/ofertas/tg-1921.jpg"
     },
     {
       "id": "tg-1920",
@@ -121,8 +373,8 @@
       "data": "2026-12-12T19:14:10+00:00",
       "precoDe": 528.27,
       "parcelas": "7x de R$ 55,86 sem juros",
-      "imagem": "assets/img/ofertas/tg-1920.jpg",
-      "asin": "B000FGDE70"
+      "asin": "B000FGDE70",
+      "imagem": "assets/img/ofertas/tg-1920.jpg"
     },
     {
       "id": "tg-1919",
@@ -132,86 +384,8 @@
       "link": "https://link.amazon/B01zQP1fU",
       "data": "2026-12-12T18:44:13+00:00",
       "parcelas": "8x de R$ 56,10 sem juros",
-      "imagem": "assets/img/ofertas/tg-1919.jpg",
-      "asin": "B08RHGRWVJ"
-    },
-    {
-      "id": "tg-1918",
-      "loja": "amazon",
-      "titulo": "REF: Timex Men's Dress 42mm Watch",
-      "preco": 463.24,
-      "link": "https://link.amazon/B0hKQo6ev",
-      "data": "2026-12-12T18:14:14+00:00",
-      "parcelas": "9x de R$ 51,48 sem juros",
-      "imagem": "assets/img/ofertas/tg-1918.jpg",
-      "asin": "B0DFQGFZGQ"
-    },
-    {
-      "id": "tg-1917",
-      "loja": "amazon",
-      "titulo": "REF: INVICTA Mostrador masculino Pro Diver 43 mm, aço inoxidável, dourado, preto, quartzo PC32",
-      "preco": 456.43,
-      "link": "https://link.amazon/B03NlvhEF",
-      "data": "2026-12-12T17:44:18+00:00",
-      "parcelas": "9x de R$ 50,75 sem juros",
-      "imagem": "assets/img/ofertas/tg-1917.jpg",
-      "asin": "B0DJCLYSTF"
-    },
-    {
-      "id": "tg-1916",
-      "loja": "amazon",
-      "titulo": "REF: Casio Série MDV106 | Relógio analógico unissex | 200 m WR | Caixa",
-      "preco": 684.75,
-      "link": "https://link.amazon/B0giwzXGO",
-      "data": "2026-12-12T17:14:19+00:00",
-      "parcelas": "10x de R$ 68,52 sem juros",
-      "imagem": "assets/img/ofertas/tg-1916.jpg",
-      "asin": "B083VMXGR4"
-    },
-    {
-      "id": "tg-1915",
-      "loja": "amazon",
-      "titulo": "REF: Invicta Relógio masculino 1326 Invicta II cronógrafo, mostrador preto, aço inoxidável em dois tons",
-      "preco": 420.25,
-      "link": "https://link.amazon/B037nfrCE",
-      "data": "2026-12-12T16:43:14+00:00",
-      "precoDe": 486.41,
-      "parcelas": "8x de R$ 52,54 sem juros",
-      "imagem": "assets/img/ofertas/tg-1915.jpg",
-      "asin": "B002PAPT22"
-    },
-    {
-      "id": "tg-1914",
-      "loja": "amazon",
-      "titulo": "REF: Casio MRW-230H Series",
-      "preco": 303.94,
-      "link": "https://link.amazon/B0hWRDJJh",
-      "data": "2026-12-12T16:12:43+00:00",
-      "parcelas": "6x de R$ 50,69 sem juros",
-      "imagem": "assets/img/ofertas/tg-1914.jpg",
-      "asin": "B0DY32Q2VS"
-    },
-    {
-      "id": "tg-1913",
-      "loja": "amazon",
-      "titulo": "REF: Invicta Relógio automático masculino 3044 de aço inoxidável Pro Diver",
-      "preco": 454.94,
-      "link": "https://link.amazon/B00zb8pSX",
-      "data": "2026-12-12T15:39:44+00:00",
-      "parcelas": "9x de R$ 50,62 sem juros",
-      "imagem": "assets/img/ofertas/tg-1913.jpg",
-      "asin": "B0006AAS7E"
-    },
-    {
-      "id": "tg-1911",
-      "loja": "amazon",
-      "titulo": "REF: Invicta Relógio masculino vintage de 30 mm, couro quartzo, marrom escuro (modelo: 46859), Marrom",
-      "preco": 327.35,
-      "link": "https://link.amazon/B0g1aQgwO",
-      "data": "2026-12-12T15:08:14+00:00",
-      "parcelas": "6x de R$ 54,60 sem juros",
-      "imagem": "assets/img/ofertas/tg-1911.jpg",
-      "asin": "B0CK2L6X2M"
+      "asin": "B08RHGRWVJ",
+      "imagem": "assets/img/ofertas/tg-1919.jpg"
     },
     {
       "id": "tg-1909",
@@ -521,178 +695,6 @@
       "cupom": "MELICOMPRAAI",
       "parcelas": "10x de R$ 121,71 sem juros",
       "imagem": "assets/img/ofertas/tg-1884.jpg"
-    },
-    {
-      "id": "tg-1846",
-      "loja": "amazon",
-      "titulo": "REF: Relógio de campo Bertucci - A-1R Field™ - Mostrador preto, pulseira de nylon verde",
-      "preco": 273.82,
-      "link": "https://link.amazon/B06KnLuqL",
-      "data": "2026-12-11T21:52:04+00:00",
-      "parcelas": "6x de R$ 45,67 sem juros",
-      "imagem": "assets/img/ofertas/tg-1846.jpg",
-      "asin": "B0HNXB8KQJ"
-    },
-    {
-      "id": "tg-1845",
-      "loja": "amazon",
-      "titulo": "REF: Relógio masculino Timex Expedition Acadia",
-      "preco": 341.98,
-      "link": "https://link.amazon/B04HxjJgy",
-      "data": "2026-12-11T21:21:45+00:00",
-      "precoDe": 414.75,
-      "parcelas": "6x de R$ 57,03 sem juros",
-      "imagem": "assets/img/ofertas/tg-1845.jpg",
-      "asin": "B000SZNSVA"
-    },
-    {
-      "id": "tg-1843",
-      "loja": "amazon",
-      "titulo": "REF: Invicta Relógio digital masculino Pro Diver",
-      "preco": 351.78,
-      "link": "https://link.amazon/B0iPN8BTT",
-      "data": "2026-12-11T20:51:05+00:00",
-      "parcelas": "7x de R$ 50,28 sem juros",
-      "imagem": "assets/img/ofertas/tg-1843.jpg",
-      "asin": "B0FXH2VV4S"
-    },
-    {
-      "id": "tg-1841",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio masculino Expedition Metal Field de 39 mm",
-      "preco": 537.58,
-      "link": "https://link.amazon/B06cfBK8h",
-      "data": "2026-12-11T20:20:46+00:00",
-      "parcelas": "10x de R$ 53,83 sem juros",
-      "imagem": "assets/img/ofertas/tg-1841.jpg",
-      "asin": "B0H4X9L4TH"
-    },
-    {
-      "id": "tg-1839",
-      "loja": "amazon",
-      "titulo": "REF: Casio Herren Analog Quarz mit Edelstahl Armbanduhr",
-      "preco": 294.5,
-      "link": "https://link.amazon/B0icdsgrs",
-      "data": "2026-12-11T19:50:47+00:00",
-      "parcelas": "6x de R$ 49,10 sem juros",
-      "imagem": "assets/img/ofertas/tg-1839.jpg",
-      "asin": "B00JOBHGQW"
-    },
-    {
-      "id": "tg-1837",
-      "loja": "amazon",
-      "titulo": "REF: Relógio Masculino Timex South Street Sport, Conjunto com Caixa, 36 mm",
-      "preco": 365.9,
-      "link": "https://link.amazon/B0bLoXzus",
-      "data": "2026-12-11T19:20:05+00:00",
-      "parcelas": "7x de R$ 52,28 sem juros",
-      "imagem": "assets/img/ofertas/tg-1837.jpg",
-      "asin": "B001RNOAM8"
-    },
-    {
-      "id": "tg-1835",
-      "loja": "amazon",
-      "titulo": "REF: Casio Relógio Masculino Analógico, Pulseira em Couro Marrom, Caixa Dourada com Mostrador Champagne, WR",
-      "preco": 369,
-      "link": "https://link.amazon/B020NTt8K",
-      "data": "2026-12-11T18:48:58+00:00",
-      "parcelas": "7x de R$ 52,74 sem juros",
-      "imagem": "assets/img/ofertas/tg-1835.jpg",
-      "asin": "B0D9MBJDSN"
-    },
-    {
-      "id": "tg-1833",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio masculino Expedition Gallatin de 45 mm",
-      "preco": 352.01,
-      "link": "https://link.amazon/B08MOQQix",
-      "data": "2026-12-11T18:17:04+00:00",
-      "precoDe": 767.49,
-      "parcelas": "7x de R$ 50,33 sem juros",
-      "imagem": "assets/img/ofertas/tg-1833.jpg",
-      "asin": "B07WP5XP8S"
-    },
-    {
-      "id": "tg-1831",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio feminino Legacy de 36 mm",
-      "preco": 571.22,
-      "link": "https://link.amazon/B040P4Wyq",
-      "data": "2026-12-11T17:45:52+00:00",
-      "precoDe": 767.87,
-      "parcelas": "10x de R$ 57,14 sem juros",
-      "imagem": "assets/img/ofertas/tg-1831.jpg",
-      "asin": "B0FQPK7S68"
-    },
-    {
-      "id": "tg-1829",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio Easy Reader com pulseira de couro de 38 mm",
-      "preco": 299.93,
-      "link": "https://link.amazon/B0afAYnbI",
-      "data": "2026-12-11T17:16:00+00:00",
-      "parcelas": "6x de R$ 50,03 sem juros",
-      "imagem": "assets/img/ofertas/tg-1829.jpg",
-      "asin": "B0977QVRJS"
-    },
-    {
-      "id": "tg-1827",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio Expedition Scout de 36 mm",
-      "preco": 338.22,
-      "link": "https://link.amazon/B0b2p5bjL",
-      "data": "2026-12-11T16:46:07+00:00",
-      "precoDe": 504.69,
-      "parcelas": "6x de R$ 56,37 sem juros",
-      "imagem": "assets/img/ofertas/tg-1827.jpg",
-      "asin": "B079D3KBWL"
-    },
-    {
-      "id": "tg-1826",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio masculino Expedition Metal Field de 37 mm",
-      "preco": 446.9,
-      "link": "https://link.amazon/B05VucwFj",
-      "data": "2026-12-11T16:15:49+00:00",
-      "precoDe": 471.26,
-      "parcelas": "8x de R$ 55,88 sem juros",
-      "imagem": "assets/img/ofertas/tg-1826.jpg",
-      "asin": "B004VRD6FY"
-    },
-    {
-      "id": "tg-1824",
-      "loja": "amazon",
-      "titulo": "REF: Timex Weekender 38mm Unisex Analog Watch | INDIGLO Backlight | Adjustable Durable Nylon Fabric",
-      "preco": 371.9,
-      "link": "https://link.amazon/B0d3AtkGo",
-      "data": "2026-12-11T15:44:39+00:00",
-      "precoDe": 429.27,
-      "parcelas": "7x de R$ 53,18 sem juros",
-      "imagem": "assets/img/ofertas/tg-1824.jpg",
-      "asin": "B004VR9HP2"
-    },
-    {
-      "id": "tg-1821",
-      "loja": "amazon",
-      "titulo": "REF: Relógio masculino Timex Expedition Acadia",
-      "preco": 341.98,
-      "link": "https://link.amazon/B0g8Wk3r8",
-      "data": "2026-12-11T15:14:01+00:00",
-      "precoDe": 414.75,
-      "parcelas": "6x de R$ 57,03 sem juros",
-      "imagem": "assets/img/ofertas/tg-1821.jpg",
-      "asin": "B000SZNSVA"
-    },
-    {
-      "id": "tg-1819",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio masculino Expedition Scout de 40 mm – caixa preta e mostrador",
-      "preco": 295.99,
-      "link": "https://link.amazon/B07X8mrtP",
-      "data": "2026-12-11T14:42:55+00:00",
-      "parcelas": "6x de R$ 49,34 sem juros",
-      "imagem": "assets/img/ofertas/tg-1819.jpg",
-      "asin": "B071RN6K8C"
     }
   ]
 }
