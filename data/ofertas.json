@@ -3,6 +3,52 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2228",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Seculus Gmt 77377g0svnq4 Safira 41mm",
+      "preco": 1138,
+      "link": "https://meli.la/1nUjtRo",
+      "data": "2026-12-20T22:43:15+00:00",
+      "precoDe": 1198,
+      "parcelas": "10x de R$ 113,81 sem juros",
+      "imagem": "assets/img/ofertas/tg-2228.jpg"
+    },
+    {
+      "id": "tg-2226",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio G-shock Masculino Digital Dw-5600uhr-1dr",
+      "preco": 312.67,
+      "link": "https://meli.la/1aiQtm2",
+      "data": "2026-12-20T16:34:13+00:00",
+      "precoDe": 709,
+      "cupom": "MELI36",
+      "imagem": "assets/img/ofertas/tg-2226.jpg"
+    },
+    {
+      "id": "tg-2225",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Casio Gshock Grande 45 Milímetros Carbono Digital Azul Resina Funcionalidades Mostrador Negativo",
+      "preco": 639.8,
+      "link": "https://meli.la/1zCKwvD",
+      "data": "2026-12-20T16:03:40+00:00",
+      "precoDe": 1029,
+      "cupom": "MELI36",
+      "parcelas": "10x de R$ 71,09 sem juros",
+      "imagem": "assets/img/ofertas/tg-2225.jpg"
+    },
+    {
+      "id": "tg-2224",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio G-Shock Masculino Carbon GA-2100-1A1DR Preto",
+      "preco": 354.35,
+      "link": "https://meli.la/1HAdqAC",
+      "data": "2026-12-20T15:33:14+00:00",
+      "precoDe": 899,
+      "cupom": "MELI36",
+      "parcelas": "12x de R$ 38,52",
+      "imagem": "assets/img/ofertas/tg-2224.jpg"
+    },
+    {
       "id": "tg-2223",
       "loja": "mercadolivre",
       "titulo": "REF: Relógio Technos Golf Preto Analógico Resistente Água Diâmetro 4.4cm",
@@ -111,8 +157,8 @@
       "link": "https://link.amazon/B0fCWNjQ9",
       "data": "2026-12-19T19:49:57+00:00",
       "precoDe": 940.36,
-      "imagem": "assets/img/ofertas/tg-2213.jpg",
-      "asin": "B001E96DHA"
+      "asin": "B001E96DHA",
+      "imagem": "assets/img/ofertas/tg-2213.jpg"
     },
     {
       "id": "tg-2212",
@@ -146,8 +192,8 @@
       "link": "https://link.amazon/B07JzqRwf",
       "data": "2026-12-19T18:48:40+00:00",
       "precoDe": 369.58,
-      "imagem": "assets/img/ofertas/tg-2210.jpg",
-      "asin": "B0FK2J2C2W"
+      "asin": "B0FK2J2C2W",
+      "imagem": "assets/img/ofertas/tg-2210.jpg"
     },
     {
       "id": "tg-2209",
@@ -179,8 +225,8 @@
       "preco": 339.43,
       "link": "https://link.amazon/B06bBtf4e",
       "data": "2026-12-19T17:48:41+00:00",
-      "imagem": "assets/img/ofertas/tg-2207.jpg",
-      "asin": "B003QFZUOC"
+      "asin": "B003QFZUOC",
+      "imagem": "assets/img/ofertas/tg-2207.jpg"
     },
     {
       "id": "tg-2206",
@@ -212,8 +258,8 @@
       "preco": 365.9,
       "link": "https://link.amazon/B0bjOJRFr",
       "data": "2026-12-19T15:46:42+00:00",
-      "imagem": "assets/img/ofertas/tg-2204.jpg",
-      "asin": "B001RNOAM8"
+      "asin": "B001RNOAM8",
+      "imagem": "assets/img/ofertas/tg-2204.jpg"
     },
     {
       "id": "tg-2203",
@@ -390,17 +436,6 @@
       "imagem": "assets/img/ofertas/tg-2187.jpg"
     },
     {
-      "id": "tg-2186",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Masculino Steel Marrom - 2115ubp/0m",
-      "preco": 419,
-      "link": "https://meli.la/1XsbVue",
-      "data": "2026-12-19T12:17:11+00:00",
-      "precoDe": 599,
-      "parcelas": "8x de R$ 52,38 sem juros",
-      "imagem": "assets/img/ofertas/tg-2186.jpg"
-    },
-    {
       "id": "tg-2185",
       "loja": "amazon",
       "titulo": "REF: Timex Expedition Camper Relógio masculino de 39 mm, Verde, One Size, Relógio analógico clássico",
@@ -533,40 +568,6 @@
       "precoDe": 256.25,
       "asin": "B0BK23YLS4",
       "imagem": "assets/img/ofertas/tg-2172.jpg"
-    },
-    {
-      "id": "tg-2171",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Masculino Mtp-e735d-7av Prateado Original",
-      "preco": 552.6,
-      "link": "https://meli.la/2YmVYg6",
-      "data": "2026-12-18T16:57:11+00:00",
-      "precoDe": 614,
-      "parcelas": "10x de R$ 61,40 sem juros",
-      "imagem": "assets/img/ofertas/tg-2171.jpg"
-    },
-    {
-      "id": "tg-2170",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Mondaine Casual Analógico Prata Prata Azul",
-      "preco": 209,
-      "link": "https://meli.la/2WqmNCv",
-      "data": "2026-12-18T16:56:47+00:00",
-      "precoDe": 250,
-      "cupom": "MELIJAB",
-      "parcelas": "6x de R$ 38,17 sem juros",
-      "imagem": "assets/img/ofertas/tg-2170.jpg"
-    },
-    {
-      "id": "tg-2169",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Seculus Automático Fundo Transparente 77313G0SVNA1 Miyota Calendário Preto",
-      "preco": 910,
-      "link": "https://meli.la/2aj5TGM",
-      "data": "2026-12-18T16:41:11+00:00",
-      "precoDe": 1199,
-      "parcelas": "10x de R$ 91,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-2169.jpg"
     },
     {
       "id": "tg-2167",
