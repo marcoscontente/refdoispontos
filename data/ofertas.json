@@ -3,6 +3,38 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2321",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino de 42 mm, pulseira preta, mostrador preto, caixa prateada, Preto",
+      "preco": 453.14,
+      "link": "https://link.amazon/B0cP9AeLM",
+      "data": "2026-12-22T17:46:20+00:00",
+      "imagem": "assets/img/ofertas/tg-2321.jpg",
+      "asin": "B0DFQGFZGQ"
+    },
+    {
+      "id": "tg-2320",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Seculus Masculino Aço Prateado Com Calendário",
+      "preco": 204,
+      "link": "https://meli.la/2wTZKKD",
+      "data": "2026-12-22T17:02:22+00:00",
+      "precoDe": 389.88,
+      "parcelas": "6x de R$ 34,00 sem juros",
+      "imagem": "assets/img/ofertas/tg-2320.jpg"
+    },
+    {
+      "id": "tg-2319",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino Expedition Galatin alimentado por energia solar, Preto/laranja",
+      "preco": 318.79,
+      "link": "https://link.amazon/B0i4kHj2p",
+      "data": "2026-12-22T16:44:10+00:00",
+      "precoDe": 347.98,
+      "imagem": "assets/img/ofertas/tg-2319.jpg",
+      "asin": "B07WP5XP8S"
+    },
+    {
       "id": "tg-2318",
       "loja": "mercadolivre",
       "titulo": "REF: Relógio Mondaine Masculino Analógico 99834g0mvne1 Prateado Fundo Preto Pulseira Aço Inoxidável Brilha No Escuro",
@@ -32,8 +64,8 @@
       "link": "https://link.amazon/B04BE8RaW",
       "data": "2026-12-22T15:44:15+00:00",
       "precoDe": 420.07,
-      "imagem": "assets/img/ofertas/tg-2316.jpg",
-      "asin": "B09RTP5NK7"
+      "asin": "B09RTP5NK7",
+      "imagem": "assets/img/ofertas/tg-2316.jpg"
     },
     {
       "id": "tg-2315",
@@ -63,8 +95,8 @@
       "preco": 491.07,
       "link": "https://link.amazon/B0hj7pF96",
       "data": "2026-12-22T14:43:23+00:00",
-      "imagem": "assets/img/ofertas/tg-2313.jpg",
-      "asin": "B0006AAS7E"
+      "asin": "B0006AAS7E",
+      "imagem": "assets/img/ofertas/tg-2313.jpg"
     },
     {
       "id": "tg-2312",
@@ -84,8 +116,8 @@
       "preco": 481.1,
       "link": "https://link.amazon/B08hSZNa6",
       "data": "2026-12-22T13:42:23+00:00",
-      "imagem": "assets/img/ofertas/tg-2311.jpg",
-      "asin": "B003QFZUOC"
+      "asin": "B003QFZUOC",
+      "imagem": "assets/img/ofertas/tg-2311.jpg"
     },
     {
       "id": "tg-2310",
@@ -209,8 +241,8 @@
       "link": "https://link.amazon/B05P1PNs2",
       "data": "2026-12-22T12:40:12+00:00",
       "precoDe": 449.48,
-      "imagem": "assets/img/ofertas/tg-2300.jpg",
-      "asin": "B0FK2LPF59"
+      "asin": "B0FK2LPF59",
+      "imagem": "assets/img/ofertas/tg-2300.jpg"
     },
     {
       "id": "tg-2299",
@@ -379,17 +411,6 @@
       "cupom": "MELI5L",
       "parcelas": "10x de R$ 54,36 sem juros",
       "imagem": "assets/img/ofertas/tg-2286.jpg"
-    },
-    {
-      "id": "tg-2284",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Masculino Slim Grafite - 2025lua/1a Bisel Azul",
-      "preco": 510.16,
-      "link": "https://meli.la/2myvWrq",
-      "data": "2026-12-21T20:25:13+00:00",
-      "precoDe": 1143,
-      "parcelas": "10x de R$ 51,02 sem juros",
-      "imagem": "assets/img/ofertas/tg-2284.jpg"
     },
     {
       "id": "tg-2282",
@@ -636,27 +657,6 @@
       "data": "2026-12-18T18:26:18+00:00",
       "asin": "B07WP5XP8S",
       "imagem": "assets/img/ofertas/tg-2179.jpg"
-    },
-    {
-      "id": "tg-2177",
-      "loja": "amazon",
-      "titulo": "REF: Seiko Relógio masculino 5 facelift, 10 bares, resistente à água, calendário, mostrador Srpd55K2, preto",
-      "preco": 2583,
-      "link": "https://link.amazon/B034dSJu7",
-      "data": "2026-12-18T18:13:18+00:00",
-      "asin": "B07WGN5VSV",
-      "imagem": "assets/img/ofertas/tg-2177.jpg"
-    },
-    {
-      "id": "tg-2176",
-      "loja": "amazon",
-      "titulo": "REF: Casio Relógio de mergulho masculino - MDV-107D-1A2VDF mostrador multicolorido, pulseira prata, Prata, Esportes",
-      "preco": 559.99,
-      "link": "https://link.amazon/B0hBXWa6e",
-      "data": "2026-12-18T18:11:39+00:00",
-      "precoDe": 594.15,
-      "asin": "B0CG2FBJFF",
-      "imagem": "assets/img/ofertas/tg-2176.jpg"
     }
   ]
 }
