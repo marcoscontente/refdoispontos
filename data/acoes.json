@@ -1,0 +1,42 @@
+[
+  {
+    "codigo": "REF:009",
+    "nome": "Orient “Red Marble”",
+    "complemento": "Orient OS469A715 · edição de véspera de Natal",
+    "descricao": "Natal vermelho no pulso. Orient 3 Estrelas vintage com mostrador customizado marmorizado em vermelho. Automático cal. 46943, dia (espanhol/inglês) e data, caixa tonneau em aço de 36 mm e estojo individual. 100 números. Apuração pela Loteria Federal no primeiro domingo após a venda de todas as cotas; frete por conta do contemplado.",
+    "imagem": "assets/img/acao/ref-009.webp",
+    "imagemAlt": "Arte da ação REF:009: Orient 3 Estrelas vintage com mostrador vermelho marmorizado, o “Red Marble”"
+  },
+  {
+    "codigo": "REF:008",
+    "nome": "Seculus “Solaris”",
+    "complemento": "Seculus 44377G0SVNA2 · Solar Edition · 37 mm",
+    "descricao": "Movido a luz, azul-céu. Carga solar, sem troca de bateria, mostrador azul-claro texturizado, caixa e pulseira em aço, 37 mm unissex e resistência à água de 50 m. 100 números. Apuração pela Loteria Federal no primeiro domingo após a venda de todas as cotas; frete por conta do contemplado.",
+    "imagem": "assets/img/acao/ref-008.webp",
+    "imagemAlt": "Arte da ação REF:008: Seculus Solar Edition em aço com mostrador azul-claro, o “Solaris”"
+  },
+  {
+    "codigo": "REF:007",
+    "nome": "Orient “Boreal”",
+    "complemento": "Orient 3 Estrelas · vintage · cal. 469 automático",
+    "descricao": "Uma aurora boreal no pulso. Orient Tri-Star do fim dos anos 70 a meados dos 80, com mostrador customizado em abalone que muda a cada ângulo de luz. Automático de 21 rubis, dia e data em português, caixa e pulseira em aço de 36 mm e estojo individual. Apuração pela Loteria Federal no primeiro domingo após a venda de todas as cotas; frete por conta do contemplado.",
+    "imagem": "assets/img/acao/ref-007.webp",
+    "imagemAlt": "Arte da ação REF:007: Orient 3 Estrelas vintage com mostrador em abalone, o “Boreal”"
+  },
+  {
+    "codigo": "REF:005",
+    "nome": "Casio “Oak”",
+    "complemento": "Casio G-Shock GA-2100-1A1",
+    "descricao": "Octógono icônico, total black. Caixa com Carbon Core Guard, ana-digi com ponteiros e display, 200 m de resistência à água, hora mundial com 31 fusos e luz LED dupla.",
+    "imagem": "assets/img/acao/ref-005.webp",
+    "imagemAlt": "Arte da ação REF:005: Casio G-Shock GA-2100-1A1 todo preto, o “Casioak”"
+  },
+  {
+    "codigo": "REF:003",
+    "nome": "Orient Strap Monster",
+    "complemento": "Orient Solartech MBSS1492-D2SX",
+    "descricao": "1 relógio, 3 personalidades. Movimento solar, caixa de 40 mm e 100 m de resistência à água, com kit de 3 pulseiras: aço original, NATO khaki e couro marrom.",
+    "imagem": "assets/img/acao/ref-003.webp",
+    "imagemAlt": "Arte da ação REF:003: Orient Solartech MBSS1492-D2SX com pulseiras de aço, NATO khaki e couro marrom"
+  }
+]

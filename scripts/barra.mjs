@@ -15,12 +15,13 @@ const REDES = [
   { nome: "TikTok", icone: "tiktok", link: "https://www.tiktok.com/@refdoispontos" },
 ];
 
-// raiz: caminho até a pasta do site ("", "../", "../../"). ativo: "home" | "promos" | "doacoes" | "quero".
+// raiz: caminho até a pasta do site ("", "../", "../../"). ativo: "home" | "promos" | "acoes" | "doacoes" | "quero".
 export function barra(raiz, ativo) {
   const inicio = raiz || "./";
   const secoes = [
     ["home", inicio, "Home"],
     ["promos", `${raiz}promos/`, "Promos"],
+    ["acoes", `${raiz}acoes/`, "Ações Exclusivas"],
     ["doacoes", `${raiz}doacoes/`, "Indique uma ONG"],
     ["quero", `${raiz}quero/`, "Quero esse relógio"],
   ];
@@ -41,6 +42,7 @@ export function barra(raiz, ativo) {
 export const PAGINAS_A_MAO = [
   { arquivo: "index.html", raiz: "", ativo: "home" },
   { arquivo: "promos/oferta/index.html", raiz: "../../", ativo: "promos" },
+  { arquivo: "acoes/index.html", raiz: "../", ativo: "acoes" },
   { arquivo: "doacoes/index.html", raiz: "../", ativo: "doacoes" },
   { arquivo: "quero/index.html", raiz: "../", ativo: "quero" },
 ];
