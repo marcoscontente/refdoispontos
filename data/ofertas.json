@@ -3,6 +3,113 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2284",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Technos Masculino Slim Grafite - 2025lua/1a Bisel Azul",
+      "preco": 510.16,
+      "link": "https://meli.la/2myvWrq",
+      "data": "2026-12-21T20:25:13+00:00",
+      "precoDe": 1143,
+      "parcelas": "10x de R$ 51,02 sem juros",
+      "imagem": "assets/img/ofertas/tg-2284.jpg"
+    },
+    {
+      "id": "tg-2283",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Condor Prateado Co2025ak/5b Clássico 30m Preto Prateado Branco",
+      "preco": 225.52,
+      "link": "https://meli.la/2KzGvm9",
+      "data": "2026-12-21T20:17:16+00:00",
+      "precoDe": 380,
+      "parcelas": "12x de R$ 22,32",
+      "imagem": "assets/img/ofertas/tg-2283.jpg"
+    },
+    {
+      "id": "tg-2282",
+      "loja": "amazon",
+      "titulo": "REF: INVICTA Mostrador masculino Pro Diver 43 mm, aço inoxidável, dourado, preto, quartzo PC32, Carvão",
+      "preco": 428.52,
+      "link": "https://link.amazon/B0gUFZCL1",
+      "data": "2026-12-21T20:00:42+00:00",
+      "imagem": "assets/img/ofertas/tg-2282.jpg",
+      "asin": "B0DJCLYSTF"
+    },
+    {
+      "id": "tg-2281",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Analógico Silicone Mondaine Estilo Moderno Conforto",
+      "preco": 229,
+      "link": "https://meli.la/2RTJ8Ez",
+      "data": "2026-12-21T19:47:17+00:00",
+      "precoDe": 353.4,
+      "parcelas": "6x de R$ 38,17 sem juros",
+      "imagem": "assets/img/ofertas/tg-2281.jpg"
+    },
+    {
+      "id": "tg-2280",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Standard Mtp-b190gl-7bvdf Analógico",
+      "preco": 498,
+      "link": "https://meli.la/1cMVUNV",
+      "data": "2026-12-21T19:25:13+00:00",
+      "precoDe": 632,
+      "parcelas": "12x de R$ 48,16",
+      "imagem": "assets/img/ofertas/tg-2280.jpg"
+    },
+    {
+      "id": "tg-2279",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Mondaine Clássico 48 Milímetros Metal Prata Analógico com Mostrador Azul Pulseira",
+      "preco": 180.41,
+      "link": "https://meli.la/2T8wDUd",
+      "data": "2026-12-21T19:17:13+00:00",
+      "precoDe": 399,
+      "parcelas": "6x de R$ 31,24 sem juros",
+      "imagem": "assets/img/ofertas/tg-2279.jpg"
+    },
+    {
+      "id": "tg-2278",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Seculus Gmt 77377g0svnq4 Safira 41mm",
+      "preco": 1138,
+      "link": "https://meli.la/1nUjtRo",
+      "data": "2026-12-21T19:15:16+00:00",
+      "precoDe": 1198,
+      "parcelas": "10x de R$ 113,81 sem juros",
+      "imagem": "assets/img/ofertas/tg-2278.jpg"
+    },
+    {
+      "id": "tg-2277",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Masculino Analógico de Aço Inoxidável Prateado",
+      "preco": 498,
+      "link": "https://meli.la/2Srmq96",
+      "data": "2026-12-21T19:05:31+00:00",
+      "precoDe": 632,
+      "parcelas": "12x de R$ 48,16",
+      "imagem": "assets/img/ofertas/tg-2277.jpg"
+    },
+    {
+      "id": "tg-2276",
+      "loja": "amazon",
+      "titulo": "REF: Invicta Relógio masculino vintage de 30 mm de couro, preto (modelo: 46857), Preto, Tendência",
+      "preco": 498.15,
+      "link": "https://link.amazon/B0gcYLBtN",
+      "data": "2026-12-21T18:59:13+00:00",
+      "imagem": "assets/img/ofertas/tg-2276.jpg",
+      "asin": "B0CK2LVTVK"
+    },
+    {
+      "id": "tg-2275",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio MTP-B190D-1BVCF em aço retrô prateado e preto",
+      "preco": 482,
+      "link": "https://meli.la/24bCf2r",
+      "data": "2026-12-21T18:55:10+00:00",
+      "parcelas": "12x de R$ 46,61",
+      "imagem": "assets/img/ofertas/tg-2275.jpg"
+    },
+    {
       "id": "tg-2274",
       "loja": "mercadolivre",
       "titulo": "REF: Relógio Mormaii Steel Analógico Masculino de Aço Inoxidável Prateado com Fundo Azul",
@@ -83,8 +190,8 @@
       "preco": 187.23,
       "link": "https://link.amazon/B05iWboIy",
       "data": "2026-12-21T17:59:12+00:00",
-      "imagem": "assets/img/ofertas/tg-2267.jpg",
-      "asin": "B0DJDJBL6R"
+      "asin": "B0DJDJBL6R",
+      "imagem": "assets/img/ofertas/tg-2267.jpg"
     },
     {
       "id": "tg-2266",
@@ -123,8 +230,8 @@
       "preco": 287.97,
       "link": "https://link.amazon/B0aF2by0m",
       "data": "2026-12-21T16:59:12+00:00",
-      "imagem": "assets/img/ofertas/tg-2263.jpg",
-      "asin": "B008T9QG7K"
+      "asin": "B008T9QG7K",
+      "imagem": "assets/img/ofertas/tg-2263.jpg"
     },
     {
       "id": "tg-2262",
@@ -164,8 +271,8 @@
       "preco": 461.55,
       "link": "https://link.amazon/B0cfJAdKp",
       "data": "2026-12-21T16:03:14+00:00",
-      "imagem": "assets/img/ofertas/tg-2259.jpg",
-      "asin": "B000GX8WAG"
+      "asin": "B000GX8WAG",
+      "imagem": "assets/img/ofertas/tg-2259.jpg"
     },
     {
       "id": "tg-2258",
@@ -175,8 +282,8 @@
       "link": "https://link.amazon/B0635K0A0",
       "data": "2026-12-21T15:59:10+00:00",
       "precoDe": 504.69,
-      "imagem": "assets/img/ofertas/tg-2258.jpg",
-      "asin": "B079D3KBWL"
+      "asin": "B079D3KBWL",
+      "imagem": "assets/img/ofertas/tg-2258.jpg"
     },
     {
       "id": "tg-2257",
@@ -218,8 +325,8 @@
       "preco": 287.71,
       "link": "https://link.amazon/B0gjVb3ln",
       "data": "2026-12-21T15:02:16+00:00",
-      "imagem": "assets/img/ofertas/tg-2253.jpg",
-      "asin": "B0CYCNCG9N"
+      "asin": "B0CYCNCG9N",
+      "imagem": "assets/img/ofertas/tg-2253.jpg"
     },
     {
       "id": "tg-2252",
@@ -229,8 +336,8 @@
       "link": "https://link.amazon/B0d9s5GFu",
       "data": "2026-12-21T14:58:29+00:00",
       "precoDe": 504.69,
-      "imagem": "assets/img/ofertas/tg-2252.jpg",
-      "asin": "B079D3KBWL"
+      "asin": "B079D3KBWL",
+      "imagem": "assets/img/ofertas/tg-2252.jpg"
     },
     {
       "id": "tg-2251",
@@ -296,93 +403,6 @@
       "precoDe": 1322,
       "parcelas": "10x de R$ 105,80 sem juros",
       "imagem": "assets/img/ofertas/tg-2246.jpg"
-    },
-    {
-      "id": "tg-2245",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Skydiver Wt2060ak/1a 40mm",
-      "preco": 798,
-      "link": "https://meli.la/1ujkZ6B",
-      "data": "2026-12-21T13:41:13+00:00",
-      "precoDe": 840,
-      "parcelas": "10x de R$ 79,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-2245.jpg"
-    },
-    {
-      "id": "tg-2244",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Mondaine Masculino Modelo 32850g0mvnc2 Automático Prateado Open Heart Coleção Comemorativa 1954 Preto Branco",
-      "preco": 898,
-      "link": "https://meli.la/13tkiwx",
-      "data": "2026-12-21T13:33:13+00:00",
-      "parcelas": "10x de R$ 89,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-2244.jpg"
-    },
-    {
-      "id": "tg-2243",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Technos Golf Preto Couro Classic 2115mxy/1p",
-      "preco": 414,
-      "link": "https://meli.la/1mRfC2w",
-      "data": "2026-12-21T13:24:12+00:00",
-      "precoDe": 599,
-      "parcelas": "12x de R$ 40,03",
-      "imagem": "assets/img/ofertas/tg-2243.jpg"
-    },
-    {
-      "id": "tg-2242",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Mondaine 70 Anos Masculino Dourado 32888gpmvdc2",
-      "preco": 524.4,
-      "link": "https://meli.la/1vyZ7T8",
-      "data": "2026-12-21T13:15:13+00:00",
-      "precoDe": 552,
-      "parcelas": "10x de R$ 52,44 sem juros",
-      "imagem": "assets/img/ofertas/tg-2242.jpg"
-    },
-    {
-      "id": "tg-2241",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Unissex Automático Open Heart Dourado 32850gpmvdc1 Marrom Dourado",
-      "preco": 777.54,
-      "link": "https://meli.la/1SZHVvy",
-      "data": "2026-12-21T13:13:08+00:00",
-      "precoDe": 1439,
-      "parcelas": "12x de R$ 75,19",
-      "imagem": "assets/img/ofertas/tg-2241.jpg"
-    },
-    {
-      "id": "tg-2240",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Unissex Automático Open Heart Dourado 32850gpmvdc1 Marrom Dourado",
-      "preco": 777.54,
-      "link": "https://meli.la/1SZHVvy",
-      "data": "2026-12-21T13:06:17+00:00",
-      "precoDe": 1439,
-      "parcelas": "12x de R$ 75,19",
-      "imagem": "assets/img/ofertas/tg-2240.jpg"
-    },
-    {
-      "id": "tg-2239",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Masculino Dourado Solar Cronógrafo Safira",
-      "preco": 1168,
-      "link": "https://meli.la/2j1xdaw",
-      "data": "2026-12-21T13:05:25+00:00",
-      "precoDe": 1558,
-      "parcelas": "10x de R$ 116,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-2239.jpg"
-    },
-    {
-      "id": "tg-2238",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Mondaine Retrô 32888g0mvnc6 Masculino 36mm Couro Preto Prateado Branco",
-      "preco": 510.15,
-      "link": "https://meli.la/2yoa8Wi",
-      "data": "2026-12-21T13:01:54+00:00",
-      "precoDe": 537,
-      "parcelas": "10x de R$ 51,02 sem juros",
-      "imagem": "assets/img/ofertas/tg-2238.jpg"
     },
     {
       "id": "tg-2213",
@@ -609,26 +629,6 @@
       "precoDe": 256.25,
       "asin": "B0BK23YLS4",
       "imagem": "assets/img/ofertas/tg-2172.jpg"
-    },
-    {
-      "id": "tg-2167",
-      "loja": "amazon",
-      "titulo": "REF: Relógio Q&Q (Grupo Citizen), Unissex, Fashion, Analógico, Grafite",
-      "preco": 110.6,
-      "link": "https://link.amazon/B0ehHtE7b",
-      "data": "2026-12-18T16:24:17+00:00",
-      "asin": "B00L8KOK3O",
-      "imagem": "assets/img/ofertas/tg-2167.jpg"
-    },
-    {
-      "id": "tg-2166",
-      "loja": "amazon",
-      "titulo": "REF: SEIKO SBTR026 Spirit Relógio cronógrafo de quartzo para homem, enviado do Japão, cronógrafo",
-      "preco": 2136.45,
-      "link": "https://link.amazon/B0aBWK8MR",
-      "data": "2026-12-18T16:12:34+00:00",
-      "asin": "B07JNSDWPY",
-      "imagem": "assets/img/ofertas/tg-2166.jpg"
     }
   ]
 }
