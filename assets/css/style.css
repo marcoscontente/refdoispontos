@@ -360,29 +360,31 @@ summary:focus-visible {
 .passadas-setas button:disabled { opacity: 0.3; cursor: default; }
 
 .passadas-trilho {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: 78%;
-  column-gap: 12px;
+  display: flex;
+  gap: 12px;
   list-style: none;
   margin: 0;
-  padding: 0 var(--margem) 8px;
+  padding: 0 0 8px var(--margem);
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-padding: 0 var(--margem);
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
+/* Espaço no fim da rolagem: o último cartão para alinhado à margem, sem encostar na borda */
+.passadas-trilho::after { content: ""; flex: 0 0 calc(var(--margem) - 12px); }
 .passadas-trilho::-webkit-scrollbar { display: none; }
 
 .passada {
+  flex: 0 0 calc(80% - var(--margem));
+  min-width: 0;
   scroll-snap-align: start;
   display: flex;
   flex-direction: column;
   background: var(--ref-white);
   border: 1px solid var(--linha);
 }
-.passada img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; filter: saturate(0.85); }
+.passada img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; background: var(--ref-white); border-bottom: 1px solid var(--linha); }
 .passada-texto { padding: 14px 16px 18px; }
 .passada .micro { color: var(--ref-red); }
 .passada h3 {
@@ -475,7 +477,10 @@ summary:focus-visible {
 
   .redirect main { padding: 0 22px; }
 
-  .passadas-trilho { grid-auto-columns: calc((100% - 2 * var(--margem) - 2 * 16px) / 3); column-gap: 16px; }
+  /* Três cartões inteiros por vez (quatro a partir de 1100px); mais que isso, rola com as setas */
+  .passadas-trilho { gap: 16px; }
+  .passadas-trilho::after { flex-basis: calc(var(--margem) - 16px); }
+  .passada { flex-basis: calc((100% - var(--margem) - 2 * 16px) / 3); }
 }
 
 @media (min-width: 1100px) {
@@ -483,4 +488,5 @@ summary:focus-visible {
   .abertura .btn { font-size: 15px; letter-spacing: 0.04em; padding: 14px 18px; gap: 12px; }
   .lista-redes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .lista-redes li:nth-child(3) { border-top: 1px solid var(--linha); }
+  .passada { flex-basis: calc((100% - var(--margem) - 3 * 16px) / 4); }
 }
