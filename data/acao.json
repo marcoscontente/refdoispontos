@@ -1,15 +1,15 @@
 {
   "ativa": true,
-  "codigo": "REF:008",
-  "nome": "Seculus “Solaris”",
-  "complemento": "Seculus 44377G0SVNA2 · Solar Edition · 37 mm",
-  "descricao": "Movido a luz, azul-céu. Carga solar, sem troca de bateria, mostrador azul-claro texturizado, caixa e pulseira em aço, 37 mm unissex e resistência à água de 50 m. 100 números. Apuração pela Loteria Federal no primeiro domingo após a venda de todas as cotas; frete por conta do contemplado.",
+  "codigo": "REF:009",
+  "nome": "Orient “Red Marble”",
+  "complemento": "Orient OS469A715 · edição de véspera de Natal",
+  "descricao": "Natal vermelho no pulso. Orient 3 Estrelas vintage com mostrador customizado marmorizado em vermelho. Automático cal. 46943, dia (espanhol/inglês) e data, caixa tonneau em aço de 36 mm e estojo individual. 100 números. Apuração pela Loteria Federal no primeiro domingo após a venda de todas as cotas; frete por conta do contemplado.",
   "detalhes": [
-    { "rotulo": "1 a 9 cotas", "valor": "R$ 6,00" },
-    { "rotulo": "10 ou mais", "valor": "R$ 5,50" }
+    { "rotulo": "1 a 9 cotas", "valor": "R$ 9,00" },
+    { "rotulo": "10 ou mais", "valor": "R$ 8,00" }
   ],
-  "imagem": "assets/img/acao/ref-008.webp",
-  "imagemAlt": "Arte da ação REF:008: Seculus Solar Edition em aço com mostrador azul-claro, o “Solaris”",
+  "imagem": "assets/img/acao/ref-009.webp",
+  "imagemAlt": "Arte da ação REF:009: Orient 3 Estrelas vintage com mostrador vermelho marmorizado, o “Red Marble”",
   "prazo": "",
   "botao": "Entrar no grupo da ação"
 }
