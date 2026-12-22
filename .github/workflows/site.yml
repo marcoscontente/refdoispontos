@@ -43,13 +43,17 @@ jobs:
         continue-on-error: true
         run: node scripts/resolver-amazon.mjs
 
+      # Ação da vez (data/acao.json) entra no histórico (data/acoes.json) da página /acoes/.
+      - name: Arquivar ação da vez
+        run: node scripts/arquivar-acao.mjs
+
       # Páginas de campanha: data/campanhas.json → promos/<slug>/index.html
       - name: Gerar páginas de campanha
         run: node scripts/gerar-campanhas.mjs
 
       - name: Guardar ofertas novas no repositório
         run: |
-          git add -A promos g index.html doacoes/index.html quero/index.html
+          git add -A promos g index.html doacoes/index.html quero/index.html acoes/index.html data/acoes.json
           git add data/ofertas.json assets/img/ofertas 2>/dev/null || git add data/ofertas.json
           if git diff --cached --quiet; then
             echo "Nada novo para guardar."
