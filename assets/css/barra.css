@@ -27,7 +27,8 @@
 .rt-nav a[aria-current="page"]{color:#FAF9F6;border-bottom-color:#E0745F}
 
 @media (min-width:768px){
-  .rt-dentro{padding:0 40px;grid-template-columns:auto 1fr auto;grid-template-areas:"marca nav redes";column-gap:32px}
+  /* Mesma coluna do conteúdo das páginas (1120px + 40px de cada lado) */
+  .rt-dentro{max-width:1200px;padding:0 40px;grid-template-columns:auto 1fr auto;grid-template-areas:"marca nav redes";column-gap:32px}
   .rt-marca{padding:14px 0}
   .rt-marca img{width:40px;height:40px}
   .rt-nome{font-size:22px}
@@ -36,3 +37,13 @@
   .rt-nav a:first-child{margin-left:auto}
   .rt-nav a{display:flex;align-items:center;padding:0;font-size:12.5px;border-bottom-width:3px;border-top:3px solid transparent}
 }
+
+/* Duas linhas no computador: quando os links não cabem numa linha só ao lado da marca
+   (o script da barra mede e põe .rt-duas). Os links quebram linha, nunca rolam. */
+@media (min-width:768px){
+  .rt-barra.rt-duas .rt-dentro{grid-template-columns:auto 1fr;grid-template-areas:"marca redes" "nav nav";column-gap:16px}
+  .rt-barra.rt-duas .rt-nav{flex-wrap:wrap;column-gap:22px;row-gap:0;overflow:visible;border-top:1px solid rgba(250,249,246,.14);align-self:auto}
+  .rt-barra.rt-duas .rt-nav a:first-child{margin-left:0}
+  .rt-barra.rt-duas .rt-nav a{padding:12px 0 10px;border-top:0;border-bottom-width:2px}
+}
+
