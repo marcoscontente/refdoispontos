@@ -3,6 +3,94 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2337",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio Expedition Field unissex de 36 mm - pulseira verde e mostrador prateado",
+      "preco": 443.32,
+      "link": "https://link.amazon/B0ieDCoQs",
+      "data": "2026-12-23T16:09:30+00:00",
+      "precoDe": 639.33,
+      "imagem": "assets/img/ofertas/tg-2337.jpg",
+      "asin": "B0DFQGMBR5"
+    },
+    {
+      "id": "tg-2336",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relogio Condor Masculino Classic Quadrado Social Co2025al/4b Dourado Prateado Branco",
+      "preco": 260.83,
+      "link": "https://meli.la/1uVfzAy",
+      "data": "2026-12-23T15:45:17+00:00",
+      "precoDe": 398.9,
+      "parcelas": "6x de R$ 43,47 sem juros",
+      "imagem": "assets/img/ofertas/tg-2336.jpg"
+    },
+    {
+      "id": "tg-2335",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Seculus Masculino Analógico Couro Marrom 23767g0svnc Preto Prateado Branco",
+      "preco": 556.67,
+      "link": "https://meli.la/2Y6gbFP",
+      "data": "2026-12-23T15:39:09+00:00",
+      "precoDe": 768.9,
+      "cupom": "MELILI",
+      "parcelas": "10x de R$ 59,67 sem juros",
+      "imagem": "assets/img/ofertas/tg-2335.jpg"
+    },
+    {
+      "id": "tg-2334",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio De Pulso Casio Youth W-218H-1AV",
+      "preco": 139,
+      "link": "https://meli.la/2WhXXbG",
+      "data": "2026-12-23T15:29:41+00:00",
+      "precoDe": 259,
+      "imagem": "assets/img/ofertas/tg-2334.jpg"
+    },
+    {
+      "id": "tg-2332",
+      "loja": "amazon",
+      "titulo": "REF: Relógio Masculino Digital Casio Multifunção AE1200WH1BVDF - Preto",
+      "preco": 217.54,
+      "link": "https://link.amazon/B05XrHG7F",
+      "data": "2026-12-23T15:08:29+00:00",
+      "imagem": "assets/img/ofertas/tg-2332.jpg",
+      "asin": "B00A2EQH2E"
+    },
+    {
+      "id": "tg-2331",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Mondaine Casual Analógico Prata Prata Azul",
+      "preco": 229,
+      "link": "https://meli.la/2WqmNCv",
+      "data": "2026-12-23T14:38:33+00:00",
+      "precoDe": 250,
+      "parcelas": "6x de R$ 38,17 sem juros",
+      "imagem": "assets/img/ofertas/tg-2331.jpg"
+    },
+    {
+      "id": "tg-2330",
+      "loja": "mercadolivre",
+      "titulo": "REF: RELÓGIO TECHNOS MASCULINO SKYDIVER PRATA WT2060AM/2V Verde Silicone 40 mm",
+      "preco": 639,
+      "link": "https://meli.la/2MrruKx",
+      "data": "2026-12-23T14:29:22+00:00",
+      "precoDe": 901,
+      "parcelas": "10x de R$ 63,90 sem juros",
+      "imagem": "assets/img/ofertas/tg-2330.jpg"
+    },
+    {
+      "id": "tg-2329",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino Expedition Scout de 40 mm – caixa preta e mostrador",
+      "preco": 299.02,
+      "link": "https://link.amazon/B02pAHu3A",
+      "data": "2026-12-23T14:08:36+00:00",
+      "precoDe": 505.75,
+      "parcelas": "7x de R$ 50,29 sem juros",
+      "imagem": "assets/img/ofertas/tg-2329.jpg",
+      "asin": "B01JO75X6K"
+    },
+    {
       "id": "tg-2327",
       "loja": "mercadolivre",
       "titulo": "REF: Relógio Seculus Masculino Long Life Prata 44263G0SVNA1",
@@ -31,8 +119,8 @@
       "preco": 462.95,
       "link": "https://link.amazon/B0hNf4Vwx",
       "data": "2026-12-23T13:08:41+00:00",
-      "imagem": "assets/img/ofertas/tg-2325.jpg",
-      "asin": "B000GX8WAG"
+      "asin": "B000GX8WAG",
+      "imagem": "assets/img/ofertas/tg-2325.jpg"
     },
     {
       "id": "tg-2324",
@@ -53,8 +141,8 @@
       "link": "https://link.amazon/B0ichlsHw",
       "data": "2026-12-22T18:46:15+00:00",
       "precoDe": 768.65,
-      "imagem": "assets/img/ofertas/tg-2322.jpg",
-      "asin": "B083X4SM2Z"
+      "asin": "B083X4SM2Z",
+      "imagem": "assets/img/ofertas/tg-2322.jpg"
     },
     {
       "id": "tg-2321",
@@ -371,66 +459,6 @@
       "imagem": "assets/img/ofertas/tg-2294.jpg"
     },
     {
-      "id": "tg-2293",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Automático Diver Azul 8205PD/1A 150m Aço",
-      "preco": 859,
-      "link": "https://meli.la/1NWmJBt",
-      "data": "2026-12-22T12:32:52+00:00",
-      "precoDe": 1289,
-      "cupom": "MELI5L",
-      "parcelas": "10x de R$ 89,90 sem juros",
-      "imagem": "assets/img/ofertas/tg-2293.jpg"
-    },
-    {
-      "id": "tg-2292",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Timex Waterbury Chronograph Tw2y18500",
-      "preco": 1782.63,
-      "link": "https://meli.la/2JmnDNo",
-      "data": "2026-12-22T12:31:22+00:00",
-      "precoDe": 2255,
-      "cupom": "MELI5L",
-      "parcelas": "10x de R$ 182,26 sem juros",
-      "imagem": "assets/img/ofertas/tg-2292.jpg"
-    },
-    {
-      "id": "tg-2291",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio G-Shock DW-5600RL-1DR Casio Quadrado Preto para Homem",
-      "preco": 368,
-      "link": "https://meli.la/2QMx4JC",
-      "data": "2026-12-22T12:30:41+00:00",
-      "precoDe": 578,
-      "cupom": "MELI5L",
-      "parcelas": "12x de R$ 39,45",
-      "imagem": "assets/img/ofertas/tg-2291.jpg"
-    },
-    {
-      "id": "tg-2290",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relogio Technos Masculino Prateado Pulseira Silicone Militar Preto Prateado",
-      "preco": 251,
-      "link": "https://meli.la/1DpZ2mg",
-      "data": "2026-12-22T12:29:56+00:00",
-      "precoDe": 509.9,
-      "cupom": "GEMADAHORAA",
-      "parcelas": "12x de R$ 26,44",
-      "imagem": "assets/img/ofertas/tg-2290.jpg"
-    },
-    {
-      "id": "tg-2289",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Seculus Feminino Social de Aço Prateado com Fundo Azul-celeste",
-      "preco": 386.13,
-      "link": "https://meli.la/12q2mWj",
-      "data": "2026-12-22T12:24:13+00:00",
-      "precoDe": 594.41,
-      "cupom": "MELI5L",
-      "parcelas": "8x de R$ 55,50 sem juros",
-      "imagem": "assets/img/ofertas/tg-2289.jpg"
-    },
-    {
       "id": "tg-2282",
       "loja": "amazon",
       "titulo": "REF: INVICTA Mostrador masculino Pro Diver 43 mm, aço inoxidável, dourado, preto, quartzo PC32, Carvão",
@@ -624,37 +652,6 @@
       "data": "2026-12-19T11:43:15+00:00",
       "asin": "B0C788664V",
       "imagem": "assets/img/ofertas/tg-2184.jpg"
-    },
-    {
-      "id": "tg-2183",
-      "loja": "amazon",
-      "titulo": "REF: Timex Expedition Scout 36mm Relógio, Azul/natural | Com tempo militar de doze ou vinte",
-      "preco": 338.22,
-      "link": "https://link.amazon/B08m9NKbr",
-      "data": "2026-12-18T21:14:51+00:00",
-      "precoDe": 504.69,
-      "asin": "B079D3KBWL",
-      "imagem": "assets/img/ofertas/tg-2183.jpg"
-    },
-    {
-      "id": "tg-2182",
-      "loja": "amazon",
-      "titulo": "REF: Casio Relógio clássico, preto, pulseira, Preto, correia",
-      "preco": 743.75,
-      "link": "https://link.amazon/B02htbeQq",
-      "data": "2026-12-18T20:13:21+00:00",
-      "asin": "B00IX3DOVI",
-      "imagem": "assets/img/ofertas/tg-2182.jpg"
-    },
-    {
-      "id": "tg-2181",
-      "loja": "amazon",
-      "titulo": "REF: Relógio de Pulso Casio Feminino Vintage Prata Mini LA670WA-1DF.",
-      "preco": 199.99,
-      "link": "https://link.amazon/B0gv7Y1gg",
-      "data": "2026-12-18T19:12:27+00:00",
-      "asin": "B004MWVOMA",
-      "imagem": "assets/img/ofertas/tg-2181.jpg"
     }
   ]
 }
