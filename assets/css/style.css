@@ -131,10 +131,10 @@ summary:focus-visible {
 
 /* Abertura */
 
-.abertura { padding-top: 34px; padding-bottom: 44px; }
+.abertura { padding-top: 34px; padding-bottom: 28px; }
 .abertura .micro { color: var(--ref-teal); }
 .abertura .display { margin: 14px 0 20px; }
-.abertura .texto { margin-bottom: 26px; max-width: 34ch; }
+.abertura .texto { margin-bottom: 26px; max-width: 60ch; }
 .abertura .nota { margin-top: 12px; color: var(--ref-charcoal); opacity: 0.75; }
 
 /* Cores das próprias plataformas; texto escuro para manter a leitura. */
@@ -174,9 +174,11 @@ summary:focus-visible {
 
 /* Ofertas */
 
-.ofertas { padding-left: 0; padding-right: 0; padding-bottom: 44px; }
+.ofertas { padding-left: 0; padding-right: 0; padding-top: 12px; padding-bottom: 44px; }
 /* A lista é o componente de assets/css/ofertas.css; aqui só o recuo dela na home */
 .ofertas .ofertas-lista { margin: 0 var(--margem); }
+/* "Ofertas recentes" numa linha só, também no celular */
+.ofertas .display-2 { white-space: nowrap; font-size: clamp(24px, 7.6vw, 38px); }
 
 .cabeca {
   display: flex;
@@ -410,7 +412,7 @@ summary:focus-visible {
   .page { max-width: none; box-shadow: none; }
   section { padding-top: 64px; padding-bottom: 64px; }
 
-  .display { font-size: clamp(56px, 7vw, 88px); }
+  .display { font-size: clamp(52px, 6.6vw, 84px); }
   .display span { white-space: nowrap; }
   .display-2 { font-size: clamp(38px, 4.6vw, 56px); }
   .texto { font-size: 18px; }
@@ -423,7 +425,7 @@ summary:focus-visible {
     grid-template-columns: minmax(0, 340px) minmax(0, 340px) minmax(0, 1fr);
     column-gap: 12px;
     padding-top: 56px;
-    padding-bottom: 72px;
+    padding-bottom: 40px;
   }
   .abertura > * { grid-column: 1 / -1; }
   .abertura > .btn { grid-column: auto; }
@@ -431,7 +433,9 @@ summary:focus-visible {
   .abertura .btn { font-size: 13px; letter-spacing: 0.02em; padding: 14px 16px; gap: 10px; }
   .abertura .btn span { white-space: nowrap; }
   .abertura .display { margin: 18px 0 26px; }
-  .abertura .texto { max-width: 44ch; margin-bottom: 32px; }
+  .abertura .texto { max-width: 60ch; margin-bottom: 32px; }
+  .ofertas { padding-top: 16px; }
+  .ofertas .display-2 { font-size: clamp(38px, 4.6vw, 56px); }
 
   /* Ação: arte à esquerda, informações à direita */
   .acao { padding-top: 56px; padding-bottom: 56px; }

@@ -45,7 +45,7 @@ function cartao(item, i, raiz) {
 function blocoOfertasHome(dados) {
   return `      <section class="ofertas" id="ofertas" aria-labelledby="ofertas-titulo">
         <div class="cabeca">
-          <h2 class="display-2" id="ofertas-titulo">Ofertas<br>recentes</h2>
+          <h2 class="display-2" id="ofertas-titulo">Ofertas recentes</h2>
         </div>
         ${listaOfertas(dados, {
           raiz: '', id: 'trilho', extra: '&de=home', minimo: 1,
