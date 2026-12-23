@@ -3,6 +3,60 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2327",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Seculus Masculino Long Life Prata 44263G0SVNA1",
+      "preco": 288.9,
+      "link": "https://meli.la/2caEyVw",
+      "data": "2026-12-23T13:36:53+00:00",
+      "precoDe": 541.43,
+      "parcelas": "6x de R$ 48,15 sem juros",
+      "imagem": "assets/img/ofertas/tg-2327.jpg"
+    },
+    {
+      "id": "tg-2326",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Technos Masculino Automático Prova Dagua 15 Atm Aco Inox Prata Amarelo Catraca Giratoria",
+      "preco": 983.17,
+      "link": "https://meli.la/13SNkvK",
+      "data": "2026-12-23T13:29:17+00:00",
+      "precoDe": 1820,
+      "parcelas": "10x de R$ 98,32 sem juros",
+      "imagem": "assets/img/ofertas/tg-2326.jpg"
+    },
+    {
+      "id": "tg-2325",
+      "loja": "amazon",
+      "titulo": "REF: Invicta Relógio masculino INVICTA-9204 Pro Diver Collection prateado",
+      "preco": 462.95,
+      "link": "https://link.amazon/B0hNf4Vwx",
+      "data": "2026-12-23T13:08:41+00:00",
+      "imagem": "assets/img/ofertas/tg-2325.jpg",
+      "asin": "B000GX8WAG"
+    },
+    {
+      "id": "tg-2324",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio G-shock Masculino Azul - Dw-9052-2dvr Azul Azul Camuflado",
+      "preco": 358,
+      "link": "https://meli.la/2YqsRuJ",
+      "data": "2026-12-23T12:35:23+00:00",
+      "precoDe": 392,
+      "parcelas": "7x de R$ 51,14 sem juros",
+      "imagem": "assets/img/ofertas/tg-2324.jpg"
+    },
+    {
+      "id": "tg-2322",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino Expedition Field com cronógrafo, Blackout/silicone vermelho",
+      "preco": 559.1,
+      "link": "https://link.amazon/B0ichlsHw",
+      "data": "2026-12-22T18:46:15+00:00",
+      "precoDe": 768.65,
+      "imagem": "assets/img/ofertas/tg-2322.jpg",
+      "asin": "B083X4SM2Z"
+    },
+    {
       "id": "tg-2321",
       "loja": "amazon",
       "titulo": "REF: Timex Relógio masculino de 42 mm, pulseira preta, mostrador preto, caixa prateada, Preto",
@@ -377,42 +431,6 @@
       "imagem": "assets/img/ofertas/tg-2289.jpg"
     },
     {
-      "id": "tg-2288",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relogio Technos Masculino Acqua Vermellho Prova Dágua 150m Prateado Preto Vermelho",
-      "preco": 448.52,
-      "link": "https://meli.la/2qxwz7e",
-      "data": "2026-12-22T12:21:40+00:00",
-      "precoDe": 828,
-      "cupom": "MELI5L",
-      "parcelas": "9x de R$ 54,28 sem juros",
-      "imagem": "assets/img/ofertas/tg-2288.jpg"
-    },
-    {
-      "id": "tg-2287",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Orient Submariner Automático 39mm Safira YN6SS023 A1SX",
-      "preco": 1596.18,
-      "link": "https://meli.la/24GEnLa",
-      "data": "2026-12-22T12:21:09+00:00",
-      "precoDe": 1798,
-      "cupom": "MELI5L",
-      "parcelas": "10x de R$ 163,70 sem juros",
-      "imagem": "assets/img/ofertas/tg-2287.jpg"
-    },
-    {
-      "id": "tg-2286",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Casio Analógico em Aço Inoxidável 46 Milímetros com Fundo Preto Dial Luminescente",
-      "preco": 443,
-      "link": "https://meli.la/1k2Cvdh",
-      "data": "2026-12-22T12:17:16+00:00",
-      "precoDe": 789,
-      "cupom": "MELI5L",
-      "parcelas": "10x de R$ 54,36 sem juros",
-      "imagem": "assets/img/ofertas/tg-2286.jpg"
-    },
-    {
       "id": "tg-2282",
       "loja": "amazon",
       "titulo": "REF: INVICTA Mostrador masculino Pro Diver 43 mm, aço inoxidável, dourado, preto, quartzo PC32, Carvão",
@@ -637,26 +655,6 @@
       "data": "2026-12-18T19:12:27+00:00",
       "asin": "B004MWVOMA",
       "imagem": "assets/img/ofertas/tg-2181.jpg"
-    },
-    {
-      "id": "tg-2180",
-      "loja": "amazon",
-      "titulo": "REF: Relógio Masculino Seiko Chronograph Quartz Blue Dial SSB377",
-      "preco": 2299,
-      "link": "https://link.amazon/B0aj92qA2",
-      "data": "2026-12-18T18:57:51+00:00",
-      "asin": "B08DKYKCFT",
-      "imagem": "assets/img/ofertas/tg-2180.jpg"
-    },
-    {
-      "id": "tg-2179",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio masculino Expedition Galatin alimentado por energia solar, Preto/laranja",
-      "preco": 346.55,
-      "link": "https://link.amazon/B09IkaqE6",
-      "data": "2026-12-18T18:26:18+00:00",
-      "asin": "B07WP5XP8S",
-      "imagem": "assets/img/ofertas/tg-2179.jpg"
     }
   ]
 }
