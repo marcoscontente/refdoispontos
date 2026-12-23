@@ -15,6 +15,11 @@ const REDES = [
   { nome: "TikTok", icone: "tiktok", link: "https://www.tiktok.com/@refdoispontos" },
 ];
 
+// Do tablet para cima: se os links não cabem numa linha ao lado da marca, a barra passa para duas
+// linhas (.rt-duas em barra.css). Mede de novo quando a tela muda de tamanho e quando as fontes chegam.
+// No celular a barra já tem duas linhas e os links rolam para o lado, como em app.
+const AJUSTE = `(function(){var b=document.currentScript.previousElementSibling,n=b.querySelector('.rt-nav'),m=matchMedia('(min-width:768px)');function a(){b.classList.remove('rt-duas');if(m.matches&&n.scrollWidth>n.clientWidth+1)b.classList.add('rt-duas')}a();addEventListener('resize',a);if(document.fonts)document.fonts.ready.then(a)})();`;
+
 // raiz: caminho até a pasta do site ("", "../", "../../"). ativo: "home" | "promos" | "acoes" | "doacoes" | "quero".
 export function barra(raiz, ativo) {
   const inicio = raiz || "./";
@@ -35,7 +40,8 @@ export function barra(raiz, ativo) {
     <nav class="rt-nav" aria-label="Seções do site">${links}</nav>
     <ul class="rt-redes">${redes}</ul>
   </div>
-</header>`;
+</header>
+<script>${AJUSTE}</script>`;
 }
 
 // Páginas escritas à mão que recebem a barra entre os marcadores.

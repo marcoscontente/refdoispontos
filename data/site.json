@@ -2,13 +2,8 @@
   "handle": "@refdoispontos",
   "assinatura": "Watches & Culture",
   "abertura": {
-    "titulo": [
-      "PROMOÇÃO",
-      "DE RELÓGIO",
-      "CHEGA ANTES",
-      "NO GRUPO."
-    ],
-    "linhaVermelha": 4,
+    "titulo": ["OFERTAS DE RELÓGIOS", "CHEGAM NO GRUPO"],
+    "linhaVermelha": 2,
     "texto": "Achados da Amazon e do Mercado Livre, garimpados pela REF: e enviados direto no seu WhatsApp ou Telegram.",
     "botao": "REF: PROMOS no WhatsApp",
     "nota": "Gratuito · as mesmas ofertas nos dois",
