@@ -3,14 +3,78 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2377",
+      "loja": "amazon",
+      "titulo": "REF: Timex Relógio masculino Main Street de 38 mm, Marrom, Clássico",
+      "preco": 366.15,
+      "link": "https://link.amazon/B0aP0Dvwq",
+      "data": "2026-12-24T19:07:49+00:00",
+      "precoDe": 532.98,
+      "imagem": "assets/img/ofertas/tg-2377.jpg",
+      "asin": "B0GMRGZQRJ"
+    },
+    {
+      "id": "tg-2376",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Masculino Collection Numeros Romanos Aço Prateado",
+      "preco": 451.46,
+      "link": "https://meli.la/2pQyUZC",
+      "data": "2026-12-24T18:19:57+00:00",
+      "precoDe": 666.42,
+      "parcelas": "9x de R$ 50,16 sem juros",
+      "imagem": "assets/img/ofertas/tg-2376.jpg"
+    },
+    {
+      "id": "tg-2375",
+      "loja": "amazon",
+      "titulo": "REF: Timex Weekender T2N647 Unissex 38 mm Preto Nylon Slip Preto/Creme/Prateado | Mostrador inspirado",
+      "preco": 332.04,
+      "link": "https://link.amazon/B07pUh04U",
+      "data": "2026-12-24T18:07:53+00:00",
+      "precoDe": 452.62,
+      "imagem": "assets/img/ofertas/tg-2375.jpg",
+      "asin": "B01JO761OI"
+    },
+    {
+      "id": "tg-2374",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Masculino Vintage Mtp-b146g-3av Tam 35mm Dourado Verde",
+      "preco": 464,
+      "link": "https://meli.la/32k9FqQ",
+      "data": "2026-12-24T17:19:35+00:00",
+      "precoDe": 689,
+      "parcelas": "9x de R$ 51,56 sem juros",
+      "imagem": "assets/img/ofertas/tg-2374.jpg"
+    },
+    {
+      "id": "tg-2373",
+      "loja": "amazon",
+      "titulo": "REF: Relógio masculino Invicta Pro Diver 8932, aço inoxidável",
+      "preco": 489.83,
+      "link": "https://link.amazon/B08qUh3pO",
+      "data": "2026-12-24T17:07:50+00:00",
+      "imagem": "assets/img/ofertas/tg-2373.jpg",
+      "asin": "B0006AAS7E"
+    },
+    {
+      "id": "tg-2372",
+      "loja": "mercadolivre",
+      "titulo": "REF: Kit de Ferramentas Kapbom Para Relojoeiro 144 Peças Completo",
+      "preco": 54.8,
+      "link": "https://meli.la/33mgisg",
+      "data": "2026-12-24T16:19:20+00:00",
+      "precoDe": 124.99,
+      "imagem": "assets/img/ofertas/tg-2372.jpg"
+    },
+    {
       "id": "tg-2371",
       "loja": "amazon",
       "titulo": "REF: Casio Relógio digital Illuminator Tide Graph Moon Phase 10-Year Battery WS-1700H-1AV, Preto",
       "preco": 280.98,
       "link": "https://link.amazon/B09wr690J",
       "data": "2026-12-24T16:07:50+00:00",
-      "imagem": "assets/img/ofertas/tg-2371.jpg",
-      "asin": "B0CS8DX4J3"
+      "asin": "B0CS8DX4J3",
+      "imagem": "assets/img/ofertas/tg-2371.jpg"
     },
     {
       "id": "tg-2370",
@@ -31,8 +95,8 @@
       "link": "https://link.amazon/B06QiAcgQ",
       "data": "2026-12-24T15:07:34+00:00",
       "precoDe": 1386.3,
-      "imagem": "assets/img/ofertas/tg-2369.jpg",
-      "asin": "B0GDW9W9PM"
+      "asin": "B0GDW9W9PM",
+      "imagem": "assets/img/ofertas/tg-2369.jpg"
     },
     {
       "id": "tg-2367",
@@ -52,8 +116,8 @@
       "link": "https://link.amazon/B0hLpPf7C",
       "data": "2026-12-24T14:07:26+00:00",
       "precoDe": 337.75,
-      "imagem": "assets/img/ofertas/tg-2366.jpg",
-      "asin": "B00IKFO4IG"
+      "asin": "B00IKFO4IG",
+      "imagem": "assets/img/ofertas/tg-2366.jpg"
     },
     {
       "id": "tg-2365",
@@ -72,8 +136,8 @@
       "preco": 557.7,
       "link": "https://link.amazon/B054Bmflz",
       "data": "2026-12-24T13:07:13+00:00",
-      "imagem": "assets/img/ofertas/tg-2364.jpg",
-      "asin": "B0CFVZ75XF"
+      "asin": "B0CFVZ75XF",
+      "imagem": "assets/img/ofertas/tg-2364.jpg"
     },
     {
       "id": "tg-2362",
@@ -160,8 +224,8 @@
       "link": "https://link.amazon/B0cerJDlr",
       "data": "2026-12-23T22:11:30+00:00",
       "precoDe": 510.97,
-      "imagem": "assets/img/ofertas/tg-2354.jpg",
-      "asin": "B07MFPLC4M"
+      "asin": "B07MFPLC4M",
+      "imagem": "assets/img/ofertas/tg-2354.jpg"
     },
     {
       "id": "tg-2353",
@@ -181,8 +245,8 @@
       "link": "https://link.amazon/B0dcZxow9",
       "data": "2026-12-23T21:11:14+00:00",
       "precoDe": 504.69,
-      "imagem": "assets/img/ofertas/tg-2352.jpg",
-      "asin": "B079D3KBWL"
+      "asin": "B079D3KBWL",
+      "imagem": "assets/img/ofertas/tg-2352.jpg"
     },
     {
       "id": "tg-2351",
@@ -202,8 +266,8 @@
       "link": "https://link.amazon/B00R21DTa",
       "data": "2026-12-23T20:11:20+00:00",
       "precoDe": 563.16,
-      "imagem": "assets/img/ofertas/tg-2350.jpg",
-      "asin": "B0BWN1Q7N8"
+      "asin": "B0BWN1Q7N8",
+      "imagem": "assets/img/ofertas/tg-2350.jpg"
     },
     {
       "id": "tg-2349",
@@ -224,8 +288,8 @@
       "link": "https://link.amazon/B0gX54rfk",
       "data": "2026-12-23T19:11:16+00:00",
       "precoDe": 288.74,
-      "imagem": "assets/img/ofertas/tg-2348.jpg",
-      "asin": "B01BY7I1J4"
+      "asin": "B01BY7I1J4",
+      "imagem": "assets/img/ofertas/tg-2348.jpg"
     },
     {
       "id": "tg-2347",
@@ -268,8 +332,8 @@
       "link": "https://link.amazon/B04mOMGxT",
       "data": "2026-12-23T18:10:17+00:00",
       "precoDe": 287.32,
-      "imagem": "assets/img/ofertas/tg-2344.jpg",
-      "asin": "B015ZXPUN8"
+      "asin": "B015ZXPUN8",
+      "imagem": "assets/img/ofertas/tg-2344.jpg"
     },
     {
       "id": "tg-2343",
@@ -301,8 +365,8 @@
       "link": "https://link.amazon/B0gkV2hGn",
       "data": "2026-12-23T17:10:17+00:00",
       "precoDe": 768.65,
-      "imagem": "assets/img/ofertas/tg-2341.jpg",
-      "asin": "B083X4SM2Z"
+      "asin": "B083X4SM2Z",
+      "imagem": "assets/img/ofertas/tg-2341.jpg"
     },
     {
       "id": "tg-2340",
@@ -436,17 +500,6 @@
       "imagem": "assets/img/ofertas/tg-2327.jpg"
     },
     {
-      "id": "tg-2326",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Masculino Automático Prova Dagua 15 Atm Aco Inox Prata Amarelo Catraca Giratoria",
-      "preco": 983.17,
-      "link": "https://meli.la/13SNkvK",
-      "data": "2026-12-23T13:29:17+00:00",
-      "precoDe": 1820,
-      "parcelas": "10x de R$ 98,32 sem juros",
-      "imagem": "assets/img/ofertas/tg-2326.jpg"
-    },
-    {
       "id": "tg-2325",
       "loja": "amazon",
       "titulo": "REF: Invicta Relógio masculino INVICTA-9204 Pro Diver Collection prateado",
@@ -455,17 +508,6 @@
       "data": "2026-12-23T13:08:41+00:00",
       "asin": "B000GX8WAG",
       "imagem": "assets/img/ofertas/tg-2325.jpg"
-    },
-    {
-      "id": "tg-2324",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio G-shock Masculino Azul - Dw-9052-2dvr Azul Azul Camuflado",
-      "preco": 358,
-      "link": "https://meli.la/2YqsRuJ",
-      "data": "2026-12-23T12:35:23+00:00",
-      "precoDe": 392,
-      "parcelas": "7x de R$ 51,14 sem juros",
-      "imagem": "assets/img/ofertas/tg-2324.jpg"
     },
     {
       "id": "tg-2322",
@@ -487,17 +529,6 @@
       "data": "2026-12-22T17:46:20+00:00",
       "asin": "B0DFQGFZGQ",
       "imagem": "assets/img/ofertas/tg-2321.jpg"
-    },
-    {
-      "id": "tg-2320",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Seculus Masculino Aço Prateado Com Calendário",
-      "preco": 204,
-      "link": "https://meli.la/2wTZKKD",
-      "data": "2026-12-22T17:02:22+00:00",
-      "precoDe": 389.88,
-      "parcelas": "6x de R$ 34,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-2320.jpg"
     },
     {
       "id": "tg-2319",
@@ -612,38 +643,6 @@
       "precoDe": 504.69,
       "asin": "B079D3KBWL",
       "imagem": "assets/img/ofertas/tg-2258.jpg"
-    },
-    {
-      "id": "tg-2253",
-      "loja": "amazon",
-      "titulo": "REF: Timex Relógio digital clássico unissex de 36 mm - pulseira azul, mostrador digital, caixa",
-      "preco": 287.71,
-      "link": "https://link.amazon/B0gjVb3ln",
-      "data": "2026-12-21T15:02:16+00:00",
-      "asin": "B0CYCNCG9N",
-      "imagem": "assets/img/ofertas/tg-2253.jpg"
-    },
-    {
-      "id": "tg-2252",
-      "loja": "amazon",
-      "titulo": "REF: Timex Expedition Scout 36mm Relógio, Azul/natural | Com tempo militar de doze ou vinte",
-      "preco": 338.22,
-      "link": "https://link.amazon/B0d9s5GFu",
-      "data": "2026-12-21T14:58:29+00:00",
-      "precoDe": 504.69,
-      "asin": "B079D3KBWL",
-      "imagem": "assets/img/ofertas/tg-2252.jpg"
-    },
-    {
-      "id": "tg-2213",
-      "loja": "amazon",
-      "titulo": "REF: Invicta Relógio automático masculino 8926 Pro Diver Collection",
-      "preco": 667.38,
-      "link": "https://link.amazon/B0fCWNjQ9",
-      "data": "2026-12-19T19:49:57+00:00",
-      "precoDe": 940.36,
-      "asin": "B001E96DHA",
-      "imagem": "assets/img/ofertas/tg-2213.jpg"
     }
   ]
 }
