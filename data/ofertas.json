@@ -3,6 +3,51 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2383",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Technos Masculino Racer Premium de Aço Prata com Mostrador Azul",
+      "preco": 412,
+      "link": "https://meli.la/1YaB9hE",
+      "data": "2026-12-26T15:25:19+00:00",
+      "precoDe": 900,
+      "cupom": "MELI8W",
+      "parcelas": "9x de R$ 50,22 sem juros",
+      "imagem": "assets/img/ofertas/tg-2383.jpg"
+    },
+    {
+      "id": "tg-2382",
+      "loja": "mercadolivre",
+      "titulo": "REF: RELÓGIO TECHNOS MASCULINO SKYDIVER PRATA WT2060AM/2V Verde Silicone 40 mm",
+      "preco": 596.99,
+      "link": "https://meli.la/2CT4DsB",
+      "data": "2026-12-26T12:35:01+00:00",
+      "precoDe": 879.99,
+      "parcelas": "10x de R$ 59,70 sem juros",
+      "imagem": ""
+    },
+    {
+      "id": "tg-2381",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Technos Masculino Skydiver Prata - Wt2060ab/1y Prata Amarelo",
+      "preco": 599,
+      "link": "https://meli.la/1Vdfj1F",
+      "data": "2026-12-26T12:34:51+00:00",
+      "precoDe": 840,
+      "parcelas": "12x de R$ 57,92",
+      "imagem": ""
+    },
+    {
+      "id": "tg-2380",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine Masculino Analógico 99834g0mvne1 Prateado Fundo Preto Pulseira Aço Inoxidável Brilha No Escuro",
+      "preco": 211.99,
+      "link": "https://meli.la/1eSAzzj",
+      "data": "2026-12-26T12:33:00+00:00",
+      "precoDe": 448.88,
+      "parcelas": "6x de R$ 35,33 sem juros",
+      "imagem": "assets/img/ofertas/tg-2380.jpg"
+    },
+    {
       "id": "tg-2377",
       "loja": "amazon",
       "titulo": "REF: Timex Relógio masculino Main Street de 38 mm, Marrom, Clássico",
@@ -10,8 +55,8 @@
       "link": "https://link.amazon/B0aP0Dvwq",
       "data": "2026-12-24T19:07:49+00:00",
       "precoDe": 532.98,
-      "imagem": "assets/img/ofertas/tg-2377.jpg",
-      "asin": "B0GMRGZQRJ"
+      "asin": "B0GMRGZQRJ",
+      "imagem": "assets/img/ofertas/tg-2377.jpg"
     },
     {
       "id": "tg-2376",
@@ -32,8 +77,8 @@
       "link": "https://link.amazon/B07pUh04U",
       "data": "2026-12-24T18:07:53+00:00",
       "precoDe": 452.62,
-      "imagem": "assets/img/ofertas/tg-2375.jpg",
-      "asin": "B01JO761OI"
+      "asin": "B01JO761OI",
+      "imagem": "assets/img/ofertas/tg-2375.jpg"
     },
     {
       "id": "tg-2374",
@@ -53,8 +98,8 @@
       "preco": 489.83,
       "link": "https://link.amazon/B08qUh3pO",
       "data": "2026-12-24T17:07:50+00:00",
-      "imagem": "assets/img/ofertas/tg-2373.jpg",
-      "asin": "B0006AAS7E"
+      "asin": "B0006AAS7E",
+      "imagem": "assets/img/ofertas/tg-2373.jpg"
     },
     {
       "id": "tg-2372",
@@ -435,16 +480,6 @@
       "imagem": "assets/img/ofertas/tg-2335.jpg"
     },
     {
-      "id": "tg-2334",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio De Pulso Casio Youth W-218H-1AV",
-      "preco": 139,
-      "link": "https://meli.la/2WhXXbG",
-      "data": "2026-12-23T15:29:41+00:00",
-      "precoDe": 259,
-      "imagem": "assets/img/ofertas/tg-2334.jpg"
-    },
-    {
       "id": "tg-2332",
       "loja": "amazon",
       "titulo": "REF: Relógio Masculino Digital Casio Multifunção AE1200WH1BVDF - Preto",
@@ -453,28 +488,6 @@
       "data": "2026-12-23T15:08:29+00:00",
       "asin": "B00A2EQH2E",
       "imagem": "assets/img/ofertas/tg-2332.jpg"
-    },
-    {
-      "id": "tg-2331",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Mondaine Casual Analógico Prata Prata Azul",
-      "preco": 229,
-      "link": "https://meli.la/2WqmNCv",
-      "data": "2026-12-23T14:38:33+00:00",
-      "precoDe": 250,
-      "parcelas": "6x de R$ 38,17 sem juros",
-      "imagem": "assets/img/ofertas/tg-2331.jpg"
-    },
-    {
-      "id": "tg-2330",
-      "loja": "mercadolivre",
-      "titulo": "REF: RELÓGIO TECHNOS MASCULINO SKYDIVER PRATA WT2060AM/2V Verde Silicone 40 mm",
-      "preco": 639,
-      "link": "https://meli.la/2MrruKx",
-      "data": "2026-12-23T14:29:22+00:00",
-      "precoDe": 901,
-      "parcelas": "10x de R$ 63,90 sem juros",
-      "imagem": "assets/img/ofertas/tg-2330.jpg"
     },
     {
       "id": "tg-2329",
@@ -487,17 +500,6 @@
       "parcelas": "7x de R$ 50,29 sem juros",
       "asin": "B01JO75X6K",
       "imagem": "assets/img/ofertas/tg-2329.jpg"
-    },
-    {
-      "id": "tg-2327",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Seculus Masculino Long Life Prata 44263G0SVNA1",
-      "preco": 288.9,
-      "link": "https://meli.la/2caEyVw",
-      "data": "2026-12-23T13:36:53+00:00",
-      "precoDe": 541.43,
-      "parcelas": "6x de R$ 48,15 sem juros",
-      "imagem": "assets/img/ofertas/tg-2327.jpg"
     },
     {
       "id": "tg-2325",
