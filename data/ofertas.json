@@ -3,6 +3,114 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2394",
+      "loja": "mercadolivre",
+      "titulo": "REF: Caixa Porta Relógios Joias Acessórios Organizadora 12lugares Preto",
+      "preco": 67,
+      "link": "https://meli.la/1g4SqEF",
+      "data": "2026-12-27T15:57:28+00:00",
+      "precoDe": 89.48,
+      "imagem": "assets/img/ofertas/tg-2394.jpg"
+    },
+    {
+      "id": "tg-2393",
+      "loja": "mercadolivre",
+      "titulo": "REF: Kit Relojoeiro 149 Peças Para Reparo De Relógios, Abridor De Tampa, Removedor De Elos",
+      "preco": 60.62,
+      "link": "https://meli.la/2nLdmvz",
+      "data": "2026-12-27T15:27:07+00:00",
+      "precoDe": 124.99,
+      "imagem": "assets/img/ofertas/tg-2393.jpg"
+    },
+    {
+      "id": "tg-2392",
+      "loja": "mercadolivre",
+      "titulo": "REF: Manta Antiestática Magnética Silicone 45x30cm 500°C Bancada Manutenção Celular Smartphone Notebook Tablet Estação Trabalho",
+      "preco": 38.7,
+      "link": "https://meli.la/2dkwqMm",
+      "data": "2026-12-27T14:56:38+00:00",
+      "precoDe": 69.9,
+      "imagem": "assets/img/ofertas/tg-2392.jpg"
+    },
+    {
+      "id": "tg-2391",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Technos Prateado Masculino Riviera 2350ai/1a Azul",
+      "preco": 349,
+      "link": "https://meli.la/1AscNJ7",
+      "data": "2026-12-27T14:41:13+00:00",
+      "precoDe": 899,
+      "parcelas": "12x de R$ 34,14",
+      "imagem": "assets/img/ofertas/tg-2391.jpg"
+    },
+    {
+      "id": "tg-2390",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Prata Original Analógico Unissex Pequeno Aço Prateado Preto",
+      "preco": 283.46,
+      "link": "https://meli.la/1ipaNjU",
+      "data": "2026-12-27T14:26:18+00:00",
+      "precoDe": 373.08,
+      "parcelas": "12x de R$ 27,73",
+      "imagem": "assets/img/ofertas/tg-2390.jpg"
+    },
+    {
+      "id": "tg-2389",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Citizen Bi5000-87a Tamanho 39mm Original Prateado Branco Prateado",
+      "preco": 769.23,
+      "link": "https://meli.la/2mrWM2C",
+      "data": "2026-12-27T14:17:29+00:00",
+      "precoDe": 999,
+      "parcelas": "10x de R$ 76,92 sem juros",
+      "imagem": "assets/img/ofertas/tg-2389.jpg"
+    },
+    {
+      "id": "tg-2388",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine Masculino Analógico Bicolor Silicone 99836g Dourado Preto",
+      "preco": 258.93,
+      "link": "https://meli.la/2Zcvp3Y",
+      "data": "2026-12-27T14:14:16+00:00",
+      "precoDe": 476.52,
+      "parcelas": "6x de R$ 43,16 sem juros",
+      "imagem": "assets/img/ofertas/tg-2388.jpg"
+    },
+    {
+      "id": "tg-2387",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine Analógico Masculino Prata E Dourado",
+      "preco": 207.99,
+      "link": "https://meli.la/1hk8tDx",
+      "data": "2026-12-27T14:11:18+00:00",
+      "precoDe": 476.52,
+      "parcelas": "6x de R$ 34,67 sem juros",
+      "imagem": "assets/img/ofertas/tg-2387.jpg"
+    },
+    {
+      "id": "tg-2385",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio MTP-B190D-1BVCF em aço retrô prateado e preto",
+      "preco": 442,
+      "link": "https://meli.la/24bCf2r",
+      "data": "2026-12-26T16:56:18+00:00",
+      "precoDe": 482,
+      "cupom": "MELI8W",
+      "parcelas": "12x de R$ 46,61",
+      "imagem": "assets/img/ofertas/tg-2385.jpg"
+    },
+    {
+      "id": "tg-2384",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Casio Masculino Aço Inox Utp-1302pd-7avdf Prateado Branco",
+      "preco": 347.7,
+      "link": "https://meli.la/1aFwtds",
+      "data": "2026-12-26T15:40:17+00:00",
+      "precoDe": 366,
+      "parcelas": "6x de R$ 57,95 sem juros",
+      "imagem": "assets/img/ofertas/tg-2384.jpg"
+    },
+    {
       "id": "tg-2383",
       "loja": "mercadolivre",
       "titulo": "REF: Relógio Technos Masculino Racer Premium de Aço Prata com Mostrador Azul",
@@ -337,39 +445,6 @@
       "imagem": "assets/img/ofertas/tg-2348.jpg"
     },
     {
-      "id": "tg-2347",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Classic Slim Gl22ap/1x Masculino Dourado",
-      "preco": 380.57,
-      "link": "https://meli.la/2tU7AZ4",
-      "data": "2026-12-23T18:45:59+00:00",
-      "precoDe": 726.99,
-      "parcelas": "7x de R$ 54,37 sem juros",
-      "imagem": "assets/img/ofertas/tg-2347.jpg"
-    },
-    {
-      "id": "tg-2346",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Analógico Pulseira Couro Marrom Casual",
-      "preco": 296,
-      "link": "https://meli.la/1bEhfAV",
-      "data": "2026-12-23T18:41:22+00:00",
-      "precoDe": 510,
-      "parcelas": "6x de R$ 49,33 sem juros",
-      "imagem": "assets/img/ofertas/tg-2346.jpg"
-    },
-    {
-      "id": "tg-2345",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio De Pulso Orient Mbss1525-t2sx Com Corria De Aço Inoxidável Cor Prata - Fondo",
-      "preco": 589.99,
-      "link": "https://meli.la/1W4k4ws",
-      "data": "2026-12-23T18:33:12+00:00",
-      "precoDe": 699,
-      "parcelas": "10x de R$ 59,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-2345.jpg"
-    },
-    {
       "id": "tg-2344",
       "loja": "amazon",
       "titulo": "REF: Casio Relógio de pulso LTP-V007L-9EUDF, Mix, Movimento de quartzo",
@@ -379,28 +454,6 @@
       "precoDe": 287.32,
       "asin": "B015ZXPUN8",
       "imagem": "assets/img/ofertas/tg-2344.jpg"
-    },
-    {
-      "id": "tg-2343",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Quadrado Executive Pulseira Couro Legitimo Marrom-escuro Azul 35mm",
-      "preco": 419.99,
-      "link": "https://meli.la/2bGHhKs",
-      "data": "2026-12-23T17:45:19+00:00",
-      "precoDe": 619,
-      "parcelas": "8x de R$ 52,50 sem juros",
-      "imagem": "assets/img/ofertas/tg-2343.jpg"
-    },
-    {
-      "id": "tg-2342",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Seculus Aço Inox 77371g0svnu2 Auto S300 Prateado Preto",
-      "preco": 1649,
-      "link": "https://meli.la/2LjXNNu",
-      "data": "2026-12-23T17:31:56+00:00",
-      "precoDe": 2000,
-      "parcelas": "10x de R$ 164,90 sem juros",
-      "imagem": "assets/img/ofertas/tg-2342.jpg"
     },
     {
       "id": "tg-2341",
@@ -414,38 +467,6 @@
       "imagem": "assets/img/ofertas/tg-2341.jpg"
     },
     {
-      "id": "tg-2340",
-      "loja": "mercadolivre",
-      "titulo": "REF: Manta Magnética Anti Estática Profissional Bancada Concertos Azul",
-      "preco": 25.2,
-      "link": "https://meli.la/24pS5Tm",
-      "data": "2026-12-23T16:45:21+00:00",
-      "precoDe": 39.9,
-      "imagem": "assets/img/ofertas/tg-2340.jpg"
-    },
-    {
-      "id": "tg-2339",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Prata Original Analógico Unissex Pequeno Aço Prateado Preto",
-      "preco": 283.46,
-      "link": "https://meli.la/1ipaNjU",
-      "data": "2026-12-23T16:39:32+00:00",
-      "precoDe": 373.08,
-      "parcelas": "12x de R$ 27,73",
-      "imagem": "assets/img/ofertas/tg-2339.jpg"
-    },
-    {
-      "id": "tg-2338",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio G-Shock G-Squad Masculino Digital de Resina Verde-limão Com Bluetooth",
-      "preco": 722,
-      "link": "https://meli.la/1GKnuLH",
-      "data": "2026-12-23T16:29:48+00:00",
-      "precoDe": 959,
-      "parcelas": "10x de R$ 72,20 sem juros",
-      "imagem": "assets/img/ofertas/tg-2338.jpg"
-    },
-    {
       "id": "tg-2337",
       "loja": "amazon",
       "titulo": "REF: Timex Relógio Expedition Field unissex de 36 mm - pulseira verde e mostrador prateado",
@@ -455,29 +476,6 @@
       "precoDe": 639.33,
       "asin": "B0DFQGMBR5",
       "imagem": "assets/img/ofertas/tg-2337.jpg"
-    },
-    {
-      "id": "tg-2336",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relogio Condor Masculino Classic Quadrado Social Co2025al/4b Dourado Prateado Branco",
-      "preco": 260.83,
-      "link": "https://meli.la/1uVfzAy",
-      "data": "2026-12-23T15:45:17+00:00",
-      "precoDe": 398.9,
-      "parcelas": "6x de R$ 43,47 sem juros",
-      "imagem": "assets/img/ofertas/tg-2336.jpg"
-    },
-    {
-      "id": "tg-2335",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Seculus Masculino Analógico Couro Marrom 23767g0svnc Preto Prateado Branco",
-      "preco": 556.67,
-      "link": "https://meli.la/2Y6gbFP",
-      "data": "2026-12-23T15:39:09+00:00",
-      "precoDe": 768.9,
-      "cupom": "MELILI",
-      "parcelas": "10x de R$ 59,67 sem juros",
-      "imagem": "assets/img/ofertas/tg-2335.jpg"
     },
     {
       "id": "tg-2332",
