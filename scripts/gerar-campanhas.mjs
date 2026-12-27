@@ -122,7 +122,7 @@ function pagina(c, dados) {
   // Com menos de 3 ofertas, ficam os cartões fixos da campanha.
   const ofertasHtml = c.ofertas ? listaOfertas(dados, {
     raiz, id: 'ofertas-lista', quantas: Number(c.ofertas), dica: true,
-    fim: { titulo: 'As próximas chegam no grupo', texto: 'Entrar no REF: PROMOS →', href: `${raiz}g/promos/?o=campanha` },
+    fim: { titulo: 'As próximas chegam no grupo', texto: 'Entrar no REF: PROMOS →', href: `${raiz}g/promos/` },
   }) : '';
   const listaAchados = ofertasHtml || `<p class="disclaimer aviso-amazon">${AVISO_AMAZON}</p>
     <div class="cards" id="cards">
