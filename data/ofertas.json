@@ -3,14 +3,112 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2414",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine 32948g0mvno3 Fases Da Lua Preto Prateado Branco",
+      "preco": 455.44,
+      "link": "https://meli.la/1uC5Gyb",
+      "data": "2026-12-28T15:57:32+00:00",
+      "precoDe": 532.05,
+      "parcelas": "10x de R$ 50,54 sem juros",
+      "imagem": "assets/img/ofertas/tg-2414.jpg"
+    },
+    {
+      "id": "tg-2413",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine Masculino Esportivo Prata Aço Prata",
+      "preco": 192.53,
+      "link": "https://meli.la/1QzqyBt",
+      "data": "2026-12-28T15:27:37+00:00",
+      "precoDe": 447.75,
+      "parcelas": "6x de R$ 32,09 sem juros",
+      "imagem": "assets/img/ofertas/tg-2413.jpg"
+    },
+    {
+      "id": "tg-2412",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Mondaine Casual Preto 32549gpmvpe9",
+      "preco": 201,
+      "link": "https://meli.la/2PaeNgr",
+      "data": "2026-12-28T14:56:43+00:00",
+      "precoDe": 356.01,
+      "parcelas": "6x de R$ 33,50 sem juros",
+      "imagem": "assets/img/ofertas/tg-2412.jpg"
+    },
+    {
+      "id": "tg-2411",
+      "loja": "mercadolivre",
+      "titulo": "REF: Porta Caixa Estojo Para 6 Relógios E 4 Óculos Organizador Preto",
+      "preco": 74.69,
+      "link": "https://meli.la/1oWPSkf",
+      "data": "2026-12-28T14:26:34+00:00",
+      "precoDe": 150.99,
+      "imagem": "assets/img/ofertas/tg-2411.jpg"
+    },
+    {
+      "id": "tg-2410",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Condor Prateado Co2025ak/5b Clássico 30m  Preto Prateado Branco",
+      "preco": 208,
+      "link": "https://meli.la/2f1W8dE",
+      "data": "2026-12-28T13:56:30+00:00",
+      "precoDe": 380,
+      "parcelas": "12x de R$ 20,59",
+      "imagem": "assets/img/ofertas/tg-2410.jpg"
+    },
+    {
+      "id": "tg-2409",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Technos Skydiver Wt2060ab/1v Prata Prateado Preto Verde",
+      "preco": 616.61,
+      "link": "https://meli.la/2s5qoTt",
+      "data": "2026-12-28T13:53:29+00:00",
+      "precoDe": 1222,
+      "parcelas": "12x de R$ 59,63",
+      "imagem": "assets/img/ofertas/tg-2409.jpg"
+    },
+    {
+      "id": "tg-2408",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Casio 46 Milímetros em Aço Inoxidável com Fundo Prata Dial Luminescente Calendário",
+      "preco": 547.84,
+      "link": "https://meli.la/2m7Ar1e",
+      "data": "2026-12-28T13:50:21+00:00",
+      "precoDe": 899.6,
+      "parcelas": "12x de R$ 52,98",
+      "imagem": "assets/img/ofertas/tg-2408.jpg"
+    },
+    {
+      "id": "tg-2407",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relogio Mondaine Masculino Calendário 32888G0MVNC3 Prateado Coleção 1954 Pulseira de Couro",
+      "preco": 438,
+      "link": "https://meli.la/2GPhryb",
+      "data": "2026-12-28T13:46:26+00:00",
+      "precoDe": 618.9,
+      "parcelas": "8x de R$ 54,75 sem juros",
+      "imagem": "assets/img/ofertas/tg-2407.jpg"
+    },
+    {
+      "id": "tg-2406",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine Masculino Analógico Com Calendário Original",
+      "preco": 247.99,
+      "link": "https://meli.la/2Yn7MU8",
+      "data": "2026-12-28T13:41:45+00:00",
+      "precoDe": 410.4,
+      "parcelas": "6x de R$ 41,33 sem juros",
+      "imagem": "assets/img/ofertas/tg-2406.jpg"
+    },
+    {
       "id": "tg-2400",
       "loja": "amazon",
       "titulo": "REF: Invicta Relógio masculino INVICTA-9204 Pro Diver Collection prateado",
       "preco": 456.41,
       "link": "https://link.amazon/B00Mvv2TG",
       "data": "2026-12-27T18:42:33+00:00",
-      "imagem": "assets/img/ofertas/tg-2400.jpg",
-      "asin": "B000GX8WAG"
+      "asin": "B000GX8WAG",
+      "imagem": "assets/img/ofertas/tg-2400.jpg"
     },
     {
       "id": "tg-2399",
@@ -20,8 +118,8 @@
       "link": "https://link.amazon/B0dYD5iEl",
       "data": "2026-12-27T17:41:57+00:00",
       "precoDe": 289.66,
-      "imagem": "assets/img/ofertas/tg-2399.jpg",
-      "asin": "B0C4VSWBHJ"
+      "asin": "B0C4VSWBHJ",
+      "imagem": "assets/img/ofertas/tg-2399.jpg"
     },
     {
       "id": "tg-2398",
@@ -42,8 +140,8 @@
       "link": "https://link.amazon/B06UdQC8e",
       "data": "2026-12-27T16:39:30+00:00",
       "precoDe": 287.32,
-      "imagem": "assets/img/ofertas/tg-2397.jpg",
-      "asin": "B015ZXPUN8"
+      "asin": "B015ZXPUN8",
+      "imagem": "assets/img/ofertas/tg-2397.jpg"
     },
     {
       "id": "tg-2395",
@@ -327,16 +425,6 @@
       "imagem": "assets/img/ofertas/tg-2366.jpg"
     },
     {
-      "id": "tg-2365",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Standard Mtp-b190gl-7bvdf Analógico",
-      "preco": 518,
-      "link": "https://meli.la/1cMVUNV",
-      "data": "2026-12-24T13:17:56+00:00",
-      "parcelas": "10x de R$ 51,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-2365.jpg"
-    },
-    {
       "id": "tg-2364",
       "loja": "amazon",
       "titulo": "REF: Timex Relógio masculino Expedition Camper de 40 mm - mostrador preto com mostrador branco",
@@ -345,83 +433,6 @@
       "data": "2026-12-24T13:07:13+00:00",
       "asin": "B0CFVZ75XF",
       "imagem": "assets/img/ofertas/tg-2364.jpg"
-    },
-    {
-      "id": "tg-2362",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Technos Skydiver Wt2060ab/1v Prata Prateado Preto Verde",
-      "preco": 576.61,
-      "link": "https://meli.la/2s5qoTt",
-      "data": "2026-12-24T12:26:35+00:00",
-      "precoDe": 1222,
-      "cupom": "MELI8W",
-      "parcelas": "12x de R$ 59,63",
-      "imagem": "assets/img/ofertas/tg-2362.jpg"
-    },
-    {
-      "id": "tg-2361",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Technos Skydiver Amarelo Chronoalarm 150m Preto Prateado Amarelo",
-      "preco": 640.25,
-      "link": "https://meli.la/2wuGeFt",
-      "data": "2026-12-24T12:23:17+00:00",
-      "precoDe": 1700,
-      "cupom": "MELI8W",
-      "parcelas": "12x de R$ 65,78",
-      "imagem": "assets/img/ofertas/tg-2361.jpg"
-    },
-    {
-      "id": "tg-2360",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio AE-1200WHD-1 Masculino Word Time Prata Quadrado Cor da correia Prateado",
-      "preco": 250,
-      "link": "https://meli.la/1y1nRCQ",
-      "data": "2026-12-24T12:19:28+00:00",
-      "precoDe": 452.96,
-      "parcelas": "12x de R$ 24,46",
-      "imagem": "assets/img/ofertas/tg-2360.jpg"
-    },
-    {
-      "id": "tg-2359",
-      "loja": "mercadolivre",
-      "titulo": "REF: Estação de trabalho Manta Antiestática Magnética 45x30cm Silicone Solda Manutenção Celular - CONTATY",
-      "preco": 40.75,
-      "link": "https://meli.la/2ZUYp9i",
-      "data": "2026-12-24T12:17:53+00:00",
-      "precoDe": 42.9,
-      "imagem": "assets/img/ofertas/tg-2359.jpg"
-    },
-    {
-      "id": "tg-2358",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio AE-1200WHD-1 Masculino Word Time Prata Quadrado Cor da correia Prateado",
-      "preco": 250,
-      "link": "https://meli.la/1y1nRCQ",
-      "data": "2026-12-24T12:15:12+00:00",
-      "precoDe": 452.96,
-      "parcelas": "12x de R$ 24,46",
-      "imagem": "assets/img/ofertas/tg-2358.jpg"
-    },
-    {
-      "id": "tg-2357",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio AE-1200WH-1A Masculino Mundial Quadrado 5 Alarmes Cor da correia Preto",
-      "preco": 210,
-      "link": "https://meli.la/2YDoj2o",
-      "data": "2026-12-24T12:12:20+00:00",
-      "precoDe": 299,
-      "parcelas": "12x de R$ 20,79",
-      "imagem": "assets/img/ofertas/tg-2357.jpg"
-    },
-    {
-      "id": "tg-2355",
-      "loja": "mercadolivre",
-      "titulo": "REF: Kit Relojoeiro 149pcs Ferramentas Reparo Conserto Relógios",
-      "preco": 73.62,
-      "link": "https://meli.la/2jmdS5C",
-      "data": "2026-12-23T22:46:22+00:00",
-      "precoDe": 138,
-      "imagem": "assets/img/ofertas/tg-2355.jpg"
     },
     {
       "id": "tg-2354",
@@ -433,16 +444,6 @@
       "precoDe": 510.97,
       "asin": "B07MFPLC4M",
       "imagem": "assets/img/ofertas/tg-2354.jpg"
-    },
-    {
-      "id": "tg-2353",
-      "loja": "mercadolivre",
-      "titulo": "REF: Porta Caixa Estojo Para 6 Relógios E 4 Óculos Organizador Preto",
-      "preco": 74.69,
-      "link": "https://meli.la/1oWPSkf",
-      "data": "2026-12-23T21:46:21+00:00",
-      "precoDe": 150.99,
-      "imagem": "assets/img/ofertas/tg-2353.jpg"
     },
     {
       "id": "tg-2352",
