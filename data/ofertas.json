@@ -3,6 +3,125 @@
   "guardarPorLoja": 30,
   "ofertas": [
     {
+      "id": "tg-2488",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Orient Solartech Neo Sports Exclusivo Azul Aço MBSS1546D2SX",
+      "preco": 824,
+      "link": "https://meli.la/2QjVGJX",
+      "data": "2027-01-02T15:47:20+00:00",
+      "precoDe": 1099,
+      "parcelas": "10x de R$ 82,40 sem juros",
+      "imagem": "assets/img/ofertas/tg-2488.jpg"
+    },
+    {
+      "id": "tg-2487",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Orient Eternal Masculino Branco",
+      "preco": 248.99,
+      "link": "https://meli.la/2kp8E1o",
+      "data": "2027-01-02T15:26:23+00:00",
+      "precoDe": 458,
+      "parcelas": "6x de R$ 41,50 sem juros",
+      "imagem": "assets/img/ofertas/tg-2487.jpg"
+    },
+    {
+      "id": "tg-2486",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Seculus Couro Chronograph 77372g0svnc1",
+      "preco": 645,
+      "link": "https://meli.la/1E99yPU",
+      "data": "2027-01-02T15:06:15+00:00",
+      "precoDe": 860,
+      "parcelas": "10x de R$ 64,50 sem juros",
+      "imagem": "assets/img/ofertas/tg-2486.jpg"
+    },
+    {
+      "id": "tg-2485",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Unissex Seculus Analógico Solaris Prata 44377g0svna",
+      "preco": 387.03,
+      "link": "https://meli.la/24Vshrf",
+      "data": "2027-01-02T14:45:58+00:00",
+      "precoDe": 599,
+      "parcelas": "7x de R$ 55,29 sem juros",
+      "imagem": "assets/img/ofertas/tg-2485.jpg"
+    },
+    {
+      "id": "tg-2484",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Technos Masculino Skydiver Prata - Wt2060ae/2l Preto Laranja",
+      "preco": 649,
+      "link": "https://meli.la/1Hek1uy",
+      "data": "2027-01-02T14:25:18+00:00",
+      "precoDe": 1141,
+      "parcelas": "10x de R$ 64,90 sem juros",
+      "imagem": "assets/img/ofertas/tg-2484.jpg"
+    },
+    {
+      "id": "tg-2483",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Masculino Seculus 77374gpsvdc2 Slim Dourado Couro",
+      "preco": 387,
+      "link": "https://meli.la/2SoQe8d",
+      "data": "2027-01-02T14:05:16+00:00",
+      "precoDe": 675,
+      "parcelas": "7x de R$ 55,29 sem juros",
+      "imagem": "assets/img/ofertas/tg-2483.jpg"
+    },
+    {
+      "id": "tg-2481",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine 70 Anos Masculino Dourado 32888gpmvdc1",
+      "preco": 418.75,
+      "link": "https://meli.la/1NRVDuc",
+      "data": "2027-01-02T13:50:16+00:00",
+      "precoDe": 619,
+      "parcelas": "12x de R$ 40,49",
+      "imagem": "assets/img/ofertas/tg-2481.jpg"
+    },
+    {
+      "id": "tg-2480",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio De Pulso Casio Youth W-218H-1AV",
+      "preco": 163.9,
+      "link": "https://meli.la/2WhXXbG",
+      "data": "2027-01-02T13:42:13+00:00",
+      "precoDe": 227.44,
+      "imagem": "assets/img/ofertas/tg-2480.jpg"
+    },
+    {
+      "id": "tg-2479",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Mondaine M1 Cronógrafo 33055g0mvnc2 Edição 1954 42mm Marrom Prateado Branco",
+      "preco": 923,
+      "link": "https://meli.la/2qEPCat",
+      "data": "2027-01-02T13:34:18+00:00",
+      "precoDe": 1059,
+      "imagem": "assets/img/ofertas/tg-2479.jpg"
+    },
+    {
+      "id": "tg-2478",
+      "loja": "mercadolivre",
+      "titulo": "REF: Relógio Orient Masculino Solar Solartech Mbss1492 Azul Aço Correia Prateado Bisel Prateado",
+      "preco": 359.55,
+      "link": "https://meli.la/1jGswp5",
+      "data": "2027-01-02T13:30:49+00:00",
+      "precoDe": 799,
+      "parcelas": "7x de R$ 51,36 sem juros",
+      "imagem": "assets/img/ofertas/tg-2478.jpg"
+    },
+    {
+      "id": "tg-2477",
+      "loja": "mercadolivre",
+      "titulo": "REF: RELÓGIO TECHNOS MASCULINO SKYDIVER PRATA WT2060AM/2V Verde Silicone 40 mm",
+      "preco": 596.99,
+      "link": "https://meli.la/2MrruKx",
+      "data": "2027-01-02T13:20:27+00:00",
+      "precoDe": 879.99,
+      "parcelas": "10x de R$ 59,70 sem juros",
+      "imagem": "assets/img/ofertas/tg-2477.jpg"
+    },
+    {
       "id": "tg-2471",
       "loja": "mercadolivre",
       "titulo": "REF: Relógio Casio MTP-B190D-1BVCF em aço retrô prateado e preto",
@@ -207,17 +326,6 @@
       "imagem": "assets/img/ofertas/tg-2452.jpg"
     },
     {
-      "id": "tg-2450",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Mondaine Clássico 48 Milímetros Metal Prata Analógico com Mostrador Azul Pulseira",
-      "preco": 173,
-      "link": "https://meli.la/2T8wDUd",
-      "data": "2026-12-30T13:13:39+00:00",
-      "precoDe": 399,
-      "parcelas": "12x de R$ 17,10",
-      "imagem": "assets/img/ofertas/tg-2450.jpg"
-    },
-    {
       "id": "tg-2449",
       "loja": "amazon",
       "titulo": "REF: Timex Relógio digital clássico unissex de 36 mm - pulseira azul, mostrador digital, caixa",
@@ -226,28 +334,6 @@
       "data": "2026-12-30T13:08:13+00:00",
       "asin": "B0CYCNCG9N",
       "imagem": "assets/img/ofertas/tg-2449.jpg"
-    },
-    {
-      "id": "tg-2448",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Timex Trend Harborside Coast Tw2y05300 Correia Preto Bisel Preto Fundo Verde-escuro",
-      "preco": 787.99,
-      "link": "https://meli.la/1mJAhDk",
-      "data": "2026-12-30T12:52:43+00:00",
-      "precoDe": 1199,
-      "parcelas": "10x de R$ 78,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-2448.jpg"
-    },
-    {
-      "id": "tg-2447",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Q Timex Continental Day Date Tw2y35100 Dourado",
-      "preco": 1197,
-      "link": "https://meli.la/1aH1jh1",
-      "data": "2026-12-30T12:30:55+00:00",
-      "precoDe": 1199,
-      "parcelas": "10x de R$ 119,70 sem juros",
-      "imagem": "assets/img/ofertas/tg-2447.jpg"
     },
     {
       "id": "tg-2445",
@@ -300,93 +386,6 @@
       "precoDe": 504.11,
       "asin": "B09RTQGH4W",
       "imagem": "assets/img/ofertas/tg-2440.jpg"
-    },
-    {
-      "id": "tg-2439",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Seculus 44395g0svnt2 Automático Titânio Preto 41mm",
-      "preco": 1939,
-      "link": "https://meli.la/2sWCa6i",
-      "data": "2026-12-29T17:54:28+00:00",
-      "precoDe": 1999,
-      "parcelas": "10x de R$ 193,90 sem juros",
-      "imagem": "assets/img/ofertas/tg-2439.jpg"
-    },
-    {
-      "id": "tg-2438",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Technos Skydiver Masculino Em Aço Prateado",
-      "preco": 582.35,
-      "link": "https://meli.la/1Db4FcT",
-      "data": "2026-12-29T17:33:21+00:00",
-      "precoDe": 613,
-      "parcelas": "10x de R$ 58,24 sem juros",
-      "imagem": "assets/img/ofertas/tg-2438.jpg"
-    },
-    {
-      "id": "tg-2437",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Seculus Long Life 77368g0svna1 Safira 40mm",
-      "preco": 425.6,
-      "link": "https://meli.la/2GEWPnr",
-      "data": "2026-12-29T17:13:22+00:00",
-      "precoDe": 448,
-      "parcelas": "8x de R$ 53,20 sem juros",
-      "imagem": "assets/img/ofertas/tg-2437.jpg"
-    },
-    {
-      "id": "tg-2436",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio masculino Seiko Steel Chronograph!!!!! Malha prateada, moldura prateada, fundo azul escuro",
-      "preco": 1897,
-      "link": "https://meli.la/2pPokp9",
-      "data": "2026-12-29T16:53:00+00:00",
-      "precoDe": 2650,
-      "parcelas": "10x de R$ 189,70 sem juros",
-      "imagem": "assets/img/ofertas/tg-2436.jpg"
-    },
-    {
-      "id": "tg-2435",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Casio Edifice Cronógrafo Aço Inoxidável Vidro Safira",
-      "preco": 1130,
-      "link": "https://meli.la/2XV6UBk",
-      "data": "2026-12-29T16:31:58+00:00",
-      "precoDe": 1999,
-      "parcelas": "10x de R$ 113,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-2435.jpg"
-    },
-    {
-      "id": "tg-2434",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Mondaine M1 Cronógrafo 33055g0mvnc2 Edição 1954 42mm Marrom Prateado Branco",
-      "preco": 1059,
-      "link": "https://meli.la/2qEPCat",
-      "data": "2026-12-29T16:11:08+00:00",
-      "parcelas": "10x de R$ 105,90 sem juros",
-      "imagem": "assets/img/ofertas/tg-2434.jpg"
-    },
-    {
-      "id": "tg-2433",
-      "loja": "mercadolivre",
-      "titulo": "REF: Relógio Masculino Casio Gshock Grande 45 Milímetros Carbono Digital Azul Resina Funcionalidades Mostrador Negativo",
-      "preco": 698,
-      "link": "https://meli.la/1zCKwvD",
-      "data": "2026-12-29T15:50:15+00:00",
-      "precoDe": 1029,
-      "parcelas": "10x de R$ 69,80 sem juros",
-      "imagem": "assets/img/ofertas/tg-2433.jpg"
-    },
-    {
-      "id": "tg-2432",
-      "loja": "mercadolivre",
-      "titulo": "REF: Diver Automático S300 Seculus Pulseira Extra Amarela",
-      "preco": 1640,
-      "link": "https://meli.la/2p3LB8f",
-      "data": "2026-12-29T15:29:22+00:00",
-      "precoDe": 1999,
-      "parcelas": "10x de R$ 164,00 sem juros",
-      "imagem": "assets/img/ofertas/tg-2432.jpg"
     },
     {
       "id": "tg-2400",
